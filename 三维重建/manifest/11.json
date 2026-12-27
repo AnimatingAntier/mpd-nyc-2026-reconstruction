@@ -1,0 +1,310 @@
+{
+ "shot": "11",
+ "file": "scenes/11.blend",
+ "size": 562366,
+ "scene": "11  •  浮动篮球与纽约霓虹",
+ "timeline": [
+  1,
+  29
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 58,
+ "camera": "CAM  •  11  •  浮动篮球与纽约霓虹",
+ "objects": 603,
+ "by_type": {
+  "CAMERA": 1,
+  "EMPTY": 54,
+  "LIGHT": 24,
+  "MESH": 464,
+  "CURVE": 60
+ },
+ "parented": 562,
+ "actions": 58,
+ "curves": 85,
+ "keyframes": 452,
+ "mesh_data": 370,
+ "shape_keys": 0,
+ "vertices": 45472,
+ "polygons": 43120,
+ "placed_polygons": 58832,
+ "materials": [
+  "Alloy",
+  "Ball trim",
+  "Basket leather",
+  "Basket rib",
+  "Black paint",
+  "Cable key",
+  "Cast iron",
+  "Chrome",
+  "Concrete",
+  "Cut stone",
+  "Idle reflector",
+  "Neon loop  01",
+  "Neon loop  02",
+  "Neon loop  03",
+  "Neon loop  04",
+  "Neon loop  05",
+  "Neon loop  06",
+  "Neon loop  07",
+  "Neon loop  08",
+  "Neon loop  09",
+  "Neon loop  10",
+  "Neon loop  11",
+  "Neon loop  12",
+  "Neon loop  13",
+  "Neon loop  14",
+  "Neon loop  15",
+  "Neon loop  16",
+  "NYC core",
+  "Pitch",
+  "Rib edge",
+  "Roof tar",
+  "Side bars",
+  "Steel"
+ ],
+ "assets": [],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 1
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 12
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 24
+  },
+  {
+   "name": "01    ·    霓虹招牌与楼顶",
+   "count": 456
+  },
+  {
+   "name": "02    ·    架空线缆与灯罩",
+   "count": 2
+  },
+  {
+   "name": "03    ·    篮球与移动机位",
+   "count": 108
+  }
+ ],
+ "anchors": [
+  "Sawn parapet   /   屋檐",
+  "NYC   /   连续霓虹管",
+  "Loop  01   /   回弯灯管",
+  "Loop  02   /   回弯灯管",
+  "Loop  03   /   回弯灯管",
+  "Loop  04   /   回弯灯管",
+  "Loop  05   /   回弯灯管",
+  "Loop  06   /   回弯灯管",
+  "Loop  07   /   回弯灯管",
+  "Loop  08   /   回弯灯管",
+  "Loop  09   /   回弯灯管",
+  "Loop  10   /   回弯灯管",
+  "Loop  11   /   回弯灯管",
+  "Loop  12   /   回弯灯管",
+  "Loop  13   /   回弯灯管",
+  "Loop  14   /   回弯灯管",
+  "Loop  15   /   回弯灯管",
+  "Loop  16   /   回弯灯管",
+  "Y   /  return",
+  "Floating basketball   00",
+  "Floating basketball   01",
+  "Floating basketball   02",
+  "Floating basketball   03",
+  "Street shade 00",
+  "Street shade 01",
+  "Street shade 02",
+  "Street shade 03",
+  "Rim follow",
+  "Rim follow.001",
+  "Rim follow.002",
+  "Rim follow.003"
+ ],
+ "fx": [
+  {
+   "name": "Sky",
+   "parent": null,
+   "settings": {
+    "fx_type": "sky",
+    "screen_space": 1,
+    "near": 7.012,
+    "fall": 6.37,
+    "cold": 0.046,
+    "hot": 0.264,
+    "amount": 0.7298529744148254,
+    "use_coverage": 1,
+    "edge": 0.00183,
+    "seed": 793,
+    "speed": 0.17,
+    "spread": 0.182
+   }
+  },
+  {
+   "name": "Mist",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 4.917,
+    "h": 2.349,
+    "seed": 193,
+    "spread": 0.283,
+    "speed": 0.25,
+    "amount": 0.11299999803304672
+   }
+  },
+  {
+   "name": "Window glow",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 0.842,
+    "h": 0.661,
+    "seed": 33,
+    "spread": 0.082,
+    "amount": 0.1764560043811798
+   }
+  },
+  {
+   "name": "NYC diffusion",
+   "parent": "NYC   /   连续霓虹管",
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.094,
+    "amount": 0.07400000095367432
+   }
+  },
+  {
+   "name": "Fill behind",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 2.453,
+    "h": 1.231,
+    "seed": 6,
+    "spread": 0.223,
+    "white": 0.553,
+    "occlusion": 0.571,
+    "amount": 0.09660126268863678
+   }
+  },
+  {
+   "name": "After-image",
+   "parent": "Floating basketball   00",
+   "settings": {
+    "fx_type": "shred",
+    "w": 0.673,
+    "h": 0.201,
+    "seed": 311,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Frame tear",
+   "parent": "Floating basketball   00",
+   "settings": {
+    "fx_type": "ripple",
+    "w": 0.478,
+    "h": 0.133,
+    "seed": 217,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "After-image.001",
+   "parent": "Floating basketball   01",
+   "settings": {
+    "fx_type": "shred",
+    "w": 0.673,
+    "h": 0.201,
+    "seed": 378,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Frame tear.001",
+   "parent": "Floating basketball   01",
+   "settings": {
+    "fx_type": "ripple",
+    "w": 0.478,
+    "h": 0.133,
+    "seed": 248,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "After-image.002",
+   "parent": "Floating basketball   02",
+   "settings": {
+    "fx_type": "shred",
+    "w": 0.673,
+    "h": 0.201,
+    "seed": 445,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Frame tear.002",
+   "parent": "Floating basketball   02",
+   "settings": {
+    "fx_type": "ripple",
+    "w": 0.478,
+    "h": 0.133,
+    "seed": 279,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Haze glass",
+   "parent": null,
+   "settings": {
+    "fx_type": "diffusion",
+    "screen_space": 1,
+    "radius": 0.00157,
+    "soft": 0.426,
+    "halo": 0.167,
+    "flare": 0.097,
+    "amount": 0.7880522012710571
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 446,
+  "source_last": 474,
+  "timeline_info": "首帧为样片第 446 帧（从零计）。时长 29 帧。",
+  "exposure": -0.36141732335090637,
+  "haze": 0.0,
+  "grain": 0.586,
+  "glare": 1.127,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.149,
+  "vignette": 0.401,
+  "streaks": 0.27
+ },
+ "view_frame": 17,
+ "markers": [
+  {
+   "f": 1,
+   "name": "Dark"
+  },
+  {
+   "f": 7,
+   "name": "Ghost"
+  },
+  {
+   "f": 10,
+   "name": "NYC"
+  },
+  {
+   "f": 18,
+   "name": "Flight"
+  }
+ ]
+}

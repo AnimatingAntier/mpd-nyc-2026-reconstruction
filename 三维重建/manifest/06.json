@@ -1,0 +1,261 @@
+{
+ "shot": "06",
+ "file": "scenes/06.blend",
+ "size": 756008,
+ "scene": "06  •  栏杆与车灯",
+ "timeline": [
+  1,
+  24
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 61,
+ "camera": "CAM  •  06  •  栏杆与车灯",
+ "objects": 2135,
+ "by_type": {
+  "CAMERA": 1,
+  "EMPTY": 100,
+  "LIGHT": 9,
+  "MESH": 1796,
+  "FONT": 105,
+  "CURVE": 124
+ },
+ "parented": 1808,
+ "actions": 17,
+ "curves": 37,
+ "keyframes": 672,
+ "mesh_data": 193,
+ "shape_keys": 0,
+ "vertices": 31460,
+ "polygons": 27742,
+ "placed_polygons": 101652,
+ "materials": [
+  "Alloy",
+  "Black paint",
+  "Bone",
+  "Cast iron",
+  "Chrome",
+  "Chrome wet",
+  "Coachwork",
+  "Dark glass",
+  "Far pin",
+  "Flecked black",
+  "Gunmetal trim",
+  "Ink",
+  "Interior light",
+  "Main beam",
+  "Oxide",
+  "Pitch",
+  "Plaster",
+  "Reflector",
+  "Route illuminated",
+  "Rubber",
+  "Running lights",
+  "Steel",
+  "Tinted glass",
+  "Wheel sidewall",
+  "Windshield glass",
+  "Worn leather",
+  "Worn tread"
+ ],
+ "assets": [
+  {
+   "name": "Fira Mono Bold",
+   "kind": "font",
+   "file": "FiraMono-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Bold",
+   "kind": "font",
+   "file": "FiraSans-Bold.otf",
+   "packed": true,
+   "ok": true
+  }
+ ],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 1
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 7
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 9
+  },
+  {
+   "name": "11    ·    巴士总控／前轴作为原点",
+   "count": 1
+  },
+  {
+   "name": "12    ·    转向与车轮",
+   "count": 1069
+  },
+  {
+   "name": "13    ·    车头与双灯组",
+   "count": 157
+  },
+  {
+   "name": "14    ·    驾驶室与风挡",
+   "count": 115
+  },
+  {
+   "name": "15    ·    车身与乘客舱",
+   "count": 460
+  },
+  {
+   "name": "01    ·    前景栏杆与斜撑",
+   "count": 316
+  }
+ ],
+ "anchors": [
+  "School bus   /   动画总控",
+  "Ladder frame   /   悬挂和底盘",
+  "Left front   /   轮组",
+  "Right front   /   轮组",
+  "Left rear   /   轮组",
+  "Right rear   /   轮组",
+  "Bonnet    /    引擎盖和散热格栅",
+  "Cab    /    司机室",
+  "Passenger cabin    /    客舱",
+  "Port   /   车窗",
+  "Starboard   /   车窗"
+ ],
+ "fx": [
+  {
+   "name": "Headlight cone",
+   "parent": "Near    •    车头灯",
+   "settings": {
+    "fx_type": "shaft",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "radius": 0.081,
+    "slope": 0.074,
+    "reach": 3.74,
+    "seed": 62,
+    "soft": 0.46,
+    "amount": 1.5526012182235718,
+    "mask": 0.798
+   }
+  },
+  {
+   "name": "Beam tracking   /   左车灯",
+   "parent": "Near    •    车头灯",
+   "settings": {
+    "fx_type": "monitor",
+    "ink": 1,
+    "width": 0.022,
+    "label": "BUS_LGT\nF_LEFT",
+    "above": 1,
+    "seed": 410,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Headlight cone.001",
+   "parent": "Far    •    车头灯",
+   "settings": {
+    "fx_type": "shaft",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "radius": 0.053,
+    "slope": 0.08,
+    "reach": 3.74,
+    "seed": 64,
+    "soft": 0.46,
+    "amount": 1.5526012182235718,
+    "mask": 0.673
+   }
+  },
+  {
+   "name": "Front bloom",
+   "parent": "Near    •    车头灯",
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.038,
+    "amount": 0.5022919774055481
+   }
+  },
+  {
+   "name": "Cutoff ray",
+   "parent": "Near    •    车头灯",
+   "settings": {
+    "fx_type": "shaft",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "radius": 0.041,
+    "slope": 0.061,
+    "reach": 3.317,
+    "soft": 0.43,
+    "seed": 26,
+    "amount": 1.1859629154205322
+   }
+  },
+  {
+   "name": "Backlight scatter",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 2.89,
+    "h": 1.41,
+    "seed": 3,
+    "amount": 0.07598832994699478,
+    "spread": 0.346,
+    "speed": 0.23
+   }
+  },
+  {
+   "name": "Rack focus",
+   "parent": null,
+   "settings": {
+    "fx_type": "diffusion",
+    "screen_space": 1,
+    "radius": 0.00467,
+    "soft": 0.691,
+    "threshold": 0.416,
+    "halo": 0.056,
+    "flare": 0.0,
+    "amount": 0.4970000088214874
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 240,
+  "source_last": 263,
+  "timeline_info": "首帧为样片第 240 帧（从零计）。时长 24 帧。",
+  "exposure": -0.35609373450279236,
+  "haze": 0.0,
+  "grain": 0.559,
+  "glare": 0.793,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.129,
+  "vignette": 0.493
+ },
+ "view_frame": 18,
+ "markers": [
+  {
+   "f": 1,
+   "name": "Defocus"
+  },
+  {
+   "f": 15,
+   "name": "Beam"
+  },
+  {
+   "f": 21,
+   "name": "Cab clears post"
+  }
+ ]
+}

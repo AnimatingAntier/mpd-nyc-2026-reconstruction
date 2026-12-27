@@ -1,0 +1,2723 @@
+{
+ "shot": "05",
+ "file": "scenes/05.blend",
+ "size": 1666967,
+ "scene": "05  •  消防梯与追踪线",
+ "timeline": [
+  1,
+  53
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 60,
+ "camera": "CAM  •  05  •  消防梯与追踪线",
+ "objects": 3070,
+ "by_type": {
+  "CAMERA": 1,
+  "EMPTY": 134,
+  "LIGHT": 29,
+  "MESH": 1515,
+  "CURVE": 1376,
+  "FONT": 15
+ },
+ "parented": 3043,
+ "actions": 251,
+ "curves": 462,
+ "keyframes": 4535,
+ "mesh_data": 539,
+ "shape_keys": 0,
+ "vertices": 29477,
+ "polygons": 20785,
+ "placed_polygons": 64172,
+ "materials": [
+  "Alloy",
+  "Ash wet",
+  "Black paint",
+  "Blade bank 0",
+  "Blade bank 1",
+  "Blade bank 2",
+  "Blade bank 3",
+  "Blade bank 4",
+  "Blade bank 5",
+  "Bone",
+  "Cantilever",
+  "Cast iron",
+  "Chrome",
+  "Concrete",
+  "Dark glass",
+  "Dark rails",
+  "Ditch",
+  "Dull",
+  "Enamel",
+  "Fire iron",
+  "Flint",
+  "Focus led",
+  "Gasket",
+  "Grate chase",
+  "Grit",
+  "High-voltage streak",
+  "Hot foot",
+  "Infrared 0",
+  "Infrared 1",
+  "Ink",
+  "Lacquer wire",
+  "Last step",
+  "Lift edge",
+  "Limestone",
+  "Marker soot",
+  "Neon left strike",
+  "Neon palm",
+  "Neon right strike",
+  "Neon wrist",
+  "Paint transfer",
+  "Paper",
+  "Peeling enamel",
+  "Pitch",
+  "Relay 1",
+  "Relay 2",
+  "Relay 3",
+  "Return grille",
+  "Rising damp",
+  "Scanner lamps 0",
+  "Scanner lamps 1",
+  "Side swage",
+  "Smoked plate",
+  "Soot",
+  "Spalling",
+  "Steel",
+  "Steel wet edge",
+  "Step glint",
+  "Travelling lift",
+  "Warning strip",
+  "Washed ink",
+  "Weather chalk",
+  "Weather shadow",
+  "Weather wash",
+  "West crossbeam",
+  "Zinc sheen",
+  "Zinc sheet",
+  "回梯 · 金属余光",
+  "巷口漫反射",
+  "收光缝 0",
+  "收光缝 1",
+  "收光缝 2",
+  "收光缝 3",
+  "滑槽前缘 · 00",
+  "滑槽前缘 · 01",
+  "滑槽前缘 · 02",
+  "滑槽前缘 · 03",
+  "滑槽前缘 · 04",
+  "滑槽前缘 · 05",
+  "滑槽前缘 · 06",
+  "滑槽前缘 · 07",
+  "西栅下 · 冷反射",
+  "铬内缘",
+  "锁孔 · 亮边",
+  "镜面 · 下回光"
+ ],
+ "assets": [
+  {
+   "name": "Fira Mono Bold",
+   "kind": "font",
+   "file": "FiraMono-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Bold",
+   "kind": "font",
+   "file": "FiraSans-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Heavy",
+   "kind": "font",
+   "file": "FiraSans-Heavy.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Medium",
+   "kind": "font",
+   "file": "FiraSans-Medium.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Montserrat Black",
+   "kind": "font",
+   "file": "Montserrat-Black.otf",
+   "packed": true,
+   "ok": true
+  }
+ ],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 1
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 17
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 29
+  },
+  {
+   "name": "01    ·    整体与墙体    /    Blocks",
+   "count": 9
+  },
+  {
+   "name": "02    ·    东楼    /    Facing",
+   "count": 571
+  },
+  {
+   "name": "03    ·    西楼    /    Light well",
+   "count": 311
+  },
+  {
+   "name": "11    ·    远处栈桥    /    Grille",
+   "count": 223
+  },
+  {
+   "name": "12    ·    近处栈桥    /    East",
+   "count": 277
+  },
+  {
+   "name": "13    ·    上层梯段    /    Lift",
+   "count": 210
+  },
+  {
+   "name": "14    ·    下层支架    /    Return",
+   "count": 31
+  },
+  {
+   "name": "20    ·    配电与墙漆    /    Utility",
+   "count": 611
+  },
+  {
+   "name": "21    ·    墙画与雨蚀    /    Painted relief",
+   "count": 299
+  },
+  {
+   "name": "22    ·    监控探头    /    Observe",
+   "count": 60
+  },
+  {
+   "name": "23    ·    手势与双闪电    /    Neon",
+   "count": 40
+  },
+  {
+   "name": "24    ·    跨街管线    /    Lines",
+   "count": 6
+  },
+  {
+   "name": "15    ·    梯板与折光筋    /    Upper flight",
+   "count": 129
+  },
+  {
+   "name": "16    ·    西楼暗部    /    Shaded landing",
+   "count": 64
+  },
+  {
+   "name": "17    ·    水渍与破损    /    Wear",
+   "count": 40
+  },
+  {
+   "name": "30    ·    下层多次曝光    /    Step printing",
+   "count": 45
+  },
+  {
+   "name": "31    ·    轮廓扫描    /    Moving scan",
+   "count": 57
+  },
+  {
+   "name": "34    ·    侧翼亮带    /    Flashes",
+   "count": 19
+  },
+  {
+   "name": "32    ·    跟踪点与测距    /    Tracking",
+   "count": 17
+  },
+  {
+   "name": "33    ·    测量连线    /    Connections",
+   "count": 4
+  }
+ ],
+ "anchors": [
+  "东楼 · 主立面",
+  "东侧 · 主平台滑座",
+  "西楼 · 近端平台",
+  "配电箱 · 底架",
+  "灯箱 · 基准",
+  "墙画 · 旧漆层",
+  "西楼 · 墙体",
+  "前沿 · 栏杆",
+  "下层 · 测绘原点",
+  "远墙 · 灰泥",
+  "西楼 · 内层槽钢",
+  "西层 · 下平台",
+  "立挺 · 托架 00",
+  "立挺 · 托架 01",
+  "立挺 · 托架 02",
+  "接板 · 贴墙端",
+  "接板 · 层架",
+  "悬板 · 转盘",
+  "升降梯 · 滑座",
+  "近侧 · 下行梯",
+  "Service box    /    高压柜",
+  "Plate   /   可改警告字",
+  "Emergency light  /  灯罩",
+  "43 · 下探头支架",
+  "Street camera  /   机壳",
+  "Yaw head",
+  "Street camera  /   机壳.001",
+  "Yaw head.001",
+  "Street camera  /   机壳.002",
+  "Yaw head.002",
+  "44 · 上探头支架",
+  "Street camera  /   机壳.003",
+  "Yaw head.003",
+  "西侧机架",
+  "Street camera  /   机壳.004",
+  "Yaw head.004",
+  "ROCK    /    霓虹灯",
+  "手势光 · 回照",
+  "手势光 · 背板",
+  "遮挡梁 · 动支座",
+  "竖杆 · 支座",
+  "上引线 · 0",
+  "上引线 · 1",
+  "踏面 · 摆臂 1",
+  "踏面 · 摆臂 2",
+  "踏面 · 摆臂 3",
+  "踏面 · 摆臂 4",
+  "踏面 · 摆臂 5",
+  "踏面 · 摆臂 6",
+  "踏面 · 摆臂 7",
+  "踏面 · 摆臂 8",
+  "西平台 · 托架",
+  "回梯 · 支架",
+  "回梯 · 支撑",
+  "回梯 · 下挂",
+  "西楼 · 钥匙孔",
+  "辅助线 · 套准支点",
+  "踏板 · 测头",
+  "升降梯 · 标识孔",
+  "栏杆 · 三角规",
+  "铰点 · 量角仪",
+  "底板 · 反光",
+  "三角撑 · 圆规"
+ ],
+ "fx": [
+  {
+   "name": "光路 · corner",
+   "parent": "Service box    /    高压柜",
+   "settings": {
+    "fx_type": "fire_throw",
+    "role": "corner",
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "光路 · side",
+   "parent": "Service box    /    高压柜",
+   "settings": {
+    "fx_type": "fire_throw",
+    "role": "side",
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "光路 · rear",
+   "parent": "Service box    /    高压柜",
+   "settings": {
+    "fx_type": "fire_throw",
+    "role": "rear",
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "光路 · top",
+   "parent": "Service box    /    高压柜",
+   "settings": {
+    "fx_type": "fire_throw",
+    "role": "top",
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "光路 · origin",
+   "parent": "东楼 · 主立面",
+   "settings": {
+    "fx_type": "fire_throw",
+    "role": "origin",
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "光路 · up",
+   "parent": "东楼 · 主立面",
+   "settings": {
+    "fx_type": "fire_throw",
+    "role": "up",
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "光路 · right",
+   "parent": "东楼 · 主立面",
+   "settings": {
+    "fx_type": "fire_throw",
+    "role": "right",
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "光路 · key",
+   "parent": "01 · 东墙探照",
+   "settings": {
+    "fx_type": "fire_throw",
+    "role": "key",
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "光学基点 · arc",
+   "parent": "ROCK    /    霓虹灯",
+   "settings": {
+    "fx_type": "fire_pin",
+    "role": "arc",
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "光学基点 · flood",
+   "parent": "Emergency light  /  灯罩",
+   "settings": {
+    "fx_type": "fire_pin",
+    "role": "flood",
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "光学基点 · edge",
+   "parent": "东侧 · 主平台滑座",
+   "settings": {
+    "fx_type": "fire_pin",
+    "role": "edge",
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "光学基点 · front",
+   "parent": "前沿 · 栏杆",
+   "settings": {
+    "fx_type": "fire_pin",
+    "role": "front",
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "光学基点 · west",
+   "parent": "西楼 · 近端平台",
+   "settings": {
+    "fx_type": "fire_pin",
+    "role": "west",
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "光学基点 · door",
+   "parent": "Service box    /    高压柜",
+   "settings": {
+    "fx_type": "fire_pin",
+    "role": "door",
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "光学基点 · paint",
+   "parent": "墙画 · 旧漆层",
+   "settings": {
+    "fx_type": "fire_pin",
+    "role": "paint",
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "光学基点 · canopy",
+   "parent": "接板 · 贴墙端",
+   "settings": {
+    "fx_type": "fire_pin",
+    "role": "canopy",
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "05    /    暗房",
+   "parent": null,
+   "settings": {
+    "fx_type": "escape_gate",
+    "screen_space": 1,
+    "sweep": 1.0,
+    "metal": 1.0,
+    "arc": 1.0,
+    "filament": 1.0,
+    "wires": 1.0,
+    "echo": 1.0,
+    "bloom": 1.0,
+    "film": 1.0,
+    "shadow": 0.917,
+    "penumbra": 3.24,
+    "links": 1.0,
+    "readouts": 1.0,
+    "readout_focus": 0.796,
+    "grate": 1.0,
+    "hood": 1.0,
+    "weather": 1.0,
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "起笔 · 水平刻度",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.66,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "首阶 · 斜扫 1",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.73,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "首阶 · 斜扫 2",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.73,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "首阶 · 斜扫 3",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.73,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "首阶 · 斜扫 4",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.73,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "首阶 · 折角",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.57,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "次阶 · 反扫 1",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.84,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "次阶 · 反扫 2",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.84,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "次阶 · 反扫 3",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.84,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "次阶 · 反扫 4",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.84,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.026000000536441803,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "垂线 · 插销 1",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.66,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.13699999451637268,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "垂线 · 插销 2",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.66,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "垂线 · 插销 3",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.78,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.13099999725818634,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "垂线 · 插销 4",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.78,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.16300000250339508,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "垂线 · 插销 5",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.78,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "引入 · 交叉斜线 1",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.683,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.09200000017881393,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "引入 · 交叉斜线 2",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.683,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "引入 · 交叉斜线 3",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.683,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.16599999368190765,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "引入 · 交叉斜线 4",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.683,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.1509999930858612,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "下层 A · 断面线",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.61,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.19520099461078644,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "下层 A · 上弦",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.56,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.10086654871702194,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "下层 A · 横梁",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.72,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.2098979949951172,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "下层 A · 中心刻度",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.632,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.2070000022649765,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "下层 B · 断面线",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.61,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "下层 B · 收边",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.67,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "下层 B · 上弦",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.56,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "下层 B · 横梁",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.72,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "下层 B · 虚线",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.593,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "下层 C · 断面线",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.61,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "下层 C · 收边",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.67,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "下层 C · 上弦",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.56,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "下层 C · 横梁",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.72,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "下层 C · 轴测",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.56,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "下层 D · 收边",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.67,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.3437100052833557,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "下层 D · 上弦",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.56,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.25957798957824707,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "下层 D · 横梁",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.72,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.3467879891395569,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "下层 D · 折面",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.607,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.32148000597953796,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "合拢 · A",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.623,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "合拢 · B",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.623,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.3009999990463257,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "合拢 · C",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.623,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "合拢 · D",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.623,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.13899999856948853,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "落点 · 1",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.11,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "落点 · 2",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.11,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.0,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "落点 · 3",
+   "parent": "辅助线 · 套准支点",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.11,
+    "filled": 0,
+    "memory": 0,
+    "fade": 0.27,
+    "loss": 0.69,
+    "amount": 0.34200000762939453,
+    "register": 202,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "踏板 · 试亮 1",
+   "parent": "踏板 · 测头",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.4,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "踏板 · 试亮 2",
+   "parent": "踏板 · 测头",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.4,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "踏板 · 试亮 3",
+   "parent": "踏板 · 测头",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.4,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "踏板 · 试亮 4",
+   "parent": "踏板 · 测头",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.4,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "踏板 · 试亮 5",
+   "parent": "踏板 · 测头",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.4,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "踏板 · 细缝",
+   "parent": "踏板 · 测头",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.3,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "踏板 · 后沿",
+   "parent": "踏板 · 测头",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.26,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "定位孔 · 第1排",
+   "parent": "升降梯 · 标识孔",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.61,
+    "filled": 0,
+    "memory": 3,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.2786666750907898,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "定位孔 · 第2排",
+   "parent": "升降梯 · 标识孔",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.61,
+    "filled": 0,
+    "memory": 3,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.2786666750907898,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "滑轨 · 上止点",
+   "parent": "升降梯 · 标识孔",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.04,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "标记 · 短闪",
+   "parent": "栏杆 · 三角规",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.44,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "标记 · 下沿",
+   "parent": "栏杆 · 三角规",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.3,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "标记 · 探针",
+   "parent": "栏杆 · 三角规",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.38,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "标记 · 定位",
+   "parent": "栏杆 · 三角规",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.48,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "量角仪 · 轮廓",
+   "parent": "铰点 · 量角仪",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.39,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "量角仪 · 延伸",
+   "parent": "铰点 · 量角仪",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.38,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "铰点 · 内折 1",
+   "parent": "铰点 · 量角仪",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.25,
+    "filled": 0,
+    "memory": 4,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "铰点 · 内折 2",
+   "parent": "铰点 · 量角仪",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.25,
+    "filled": 0,
+    "memory": 4,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "铰点 · 内折 3",
+   "parent": "铰点 · 量角仪",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.25,
+    "filled": 0,
+    "memory": 4,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "铰点 · 内折 4",
+   "parent": "铰点 · 量角仪",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.25,
+    "filled": 0,
+    "memory": 4,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "铰点 · 内折 5",
+   "parent": "铰点 · 量角仪",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.25,
+    "filled": 0,
+    "memory": 4,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "铰点 · 外折 1",
+   "parent": "铰点 · 量角仪",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.51,
+    "filled": 0,
+    "memory": 3,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "铰点 · 外折 2",
+   "parent": "铰点 · 量角仪",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.51,
+    "filled": 0,
+    "memory": 3,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.019999999552965164,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "铰点 · 外折 3",
+   "parent": "铰点 · 量角仪",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.51,
+    "filled": 0,
+    "memory": 3,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.15000000596046448,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "铰点 · 外折 4",
+   "parent": "铰点 · 量角仪",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.51,
+    "filled": 0,
+    "memory": 3,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.25,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "栅格 · 光带 01",
+   "parent": "底板 · 反光",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 2.08,
+    "filled": 0,
+    "memory": 1,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "栅格 · 柳钉 01",
+   "parent": "底板 · 反光",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.71,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.09399999678134918,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "栅格 · 光带 02",
+   "parent": "底板 · 反光",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 2.08,
+    "filled": 0,
+    "memory": 1,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "栅格 · 柳钉 02",
+   "parent": "底板 · 反光",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.71,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.2750000059604645,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "栅格 · 光带 03",
+   "parent": "底板 · 反光",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 2.08,
+    "filled": 0,
+    "memory": 1,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "栅格 · 柳钉 03",
+   "parent": "底板 · 反光",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.71,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.5899999737739563,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "栅格 · 光带 04",
+   "parent": "底板 · 反光",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 2.08,
+    "filled": 0,
+    "memory": 1,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.061000000685453415,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "栅格 · 柳钉 04",
+   "parent": "底板 · 反光",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.71,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.8999999761581421,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "栅格 · 光带 05",
+   "parent": "底板 · 反光",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 2.08,
+    "filled": 0,
+    "memory": 1,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.25999999046325684,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "栅格 · 柳钉 05",
+   "parent": "底板 · 反光",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.71,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.6600000262260437,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "栅格 · 光带 06",
+   "parent": "底板 · 反光",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 2.08,
+    "filled": 0,
+    "memory": 1,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.8100000023841858,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "栅格 · 柳钉 06",
+   "parent": "底板 · 反光",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.71,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.4699999988079071,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "栅格 · 光带 07",
+   "parent": "底板 · 反光",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 2.08,
+    "filled": 0,
+    "memory": 1,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.9900000095367432,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "栅格 · 柳钉 07",
+   "parent": "底板 · 反光",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.71,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.12999999523162842,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "栅格 · 光带 08",
+   "parent": "底板 · 反光",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 2.08,
+    "filled": 0,
+    "memory": 1,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 1.0800000429153442,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "栅格 · 柳钉 08",
+   "parent": "底板 · 反光",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.71,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "栅格 · 光带 09",
+   "parent": "底板 · 反光",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 2.08,
+    "filled": 0,
+    "memory": 1,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.5400000214576721,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "栅格 · 柳钉 09",
+   "parent": "底板 · 反光",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.71,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "栅格 · 光带 10",
+   "parent": "底板 · 反光",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 2.08,
+    "filled": 0,
+    "memory": 1,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.18000000715255737,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "栅格 · 柳钉 10",
+   "parent": "底板 · 反光",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.71,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "圆规 · 活端",
+   "parent": "三角撑 · 圆规",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.74,
+    "filled": 0,
+    "memory": 3,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 1.2799999713897705,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "圆规 · 折线",
+   "parent": "三角撑 · 圆规",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.71,
+    "filled": 0,
+    "memory": 3,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.11999999731779099,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "圆规 · 上弦",
+   "parent": "三角撑 · 圆规",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.38,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.9380000233650208,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "圆规 · 高频",
+   "parent": "三角撑 · 圆规",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.47,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.5600000023841858,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "圆规 · 索线",
+   "parent": "三角撑 · 圆规",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 0.785,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "末次 · 短划",
+   "parent": "三角撑 · 圆规",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.56,
+    "filled": 0,
+    "memory": 2,
+    "fade": 0.32,
+    "loss": 0.63,
+    "amount": 0.0,
+    "channel": "diagram"
+   }
+  },
+  {
+   "name": "滑轨 · 回光 0",
+   "parent": "悬板 00",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "glint",
+    "line_weight": 1.0,
+    "filled": 1,
+    "memory": 1,
+    "fade": 0.135,
+    "loss": 0.69,
+    "amount": 0.01496859174221754,
+    "channel": "flash"
+   }
+  },
+  {
+   "name": "滑轨 · 狭缝 0",
+   "parent": "悬板 00",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "glint",
+    "line_weight": 2.18,
+    "filled": 0,
+    "memory": 1,
+    "fade": 0.211,
+    "loss": 0.69,
+    "amount": 0.01496859174221754,
+    "channel": "flash"
+   }
+  },
+  {
+   "name": "滑轨 · 回光 1",
+   "parent": "悬板 01",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "glint",
+    "line_weight": 1.0,
+    "filled": 1,
+    "memory": 1,
+    "fade": 0.135,
+    "loss": 0.69,
+    "amount": 0.019735412672162056,
+    "channel": "flash"
+   }
+  },
+  {
+   "name": "滑轨 · 狭缝 1",
+   "parent": "悬板 01",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "glint",
+    "line_weight": 2.18,
+    "filled": 0,
+    "memory": 1,
+    "fade": 0.211,
+    "loss": 0.69,
+    "amount": 0.033620789647102356,
+    "channel": "flash"
+   }
+  },
+  {
+   "name": "滑轨 · 回光 2",
+   "parent": "悬板 02",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "glint",
+    "line_weight": 1.0,
+    "filled": 1,
+    "memory": 1,
+    "fade": 0.135,
+    "loss": 0.69,
+    "amount": 0.03368210047483444,
+    "channel": "flash"
+   }
+  },
+  {
+   "name": "滑轨 · 狭缝 2",
+   "parent": "悬板 02",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "glint",
+    "line_weight": 2.18,
+    "filled": 0,
+    "memory": 1,
+    "fade": 0.211,
+    "loss": 0.69,
+    "amount": 0.05312635004520416,
+    "channel": "flash"
+   }
+  },
+  {
+   "name": "滑轨 · 回光 3",
+   "parent": "悬板 03",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "glint",
+    "line_weight": 1.0,
+    "filled": 1,
+    "memory": 1,
+    "fade": 0.135,
+    "loss": 0.69,
+    "amount": 0.0512530542910099,
+    "channel": "flash"
+   }
+  },
+  {
+   "name": "滑轨 · 狭缝 3",
+   "parent": "悬板 03",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "glint",
+    "line_weight": 2.18,
+    "filled": 0,
+    "memory": 1,
+    "fade": 0.211,
+    "loss": 0.69,
+    "amount": 0.07526146620512009,
+    "channel": "flash"
+   }
+  },
+  {
+   "name": "滑轨 · 回光 4",
+   "parent": "悬板 04",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "glint",
+    "line_weight": 1.0,
+    "filled": 1,
+    "memory": 1,
+    "fade": 0.135,
+    "loss": 0.69,
+    "amount": 0.07197042554616928,
+    "channel": "flash"
+   }
+  },
+  {
+   "name": "滑轨 · 狭缝 4",
+   "parent": "悬板 04",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "glint",
+    "line_weight": 2.18,
+    "filled": 0,
+    "memory": 1,
+    "fade": 0.211,
+    "loss": 0.69,
+    "amount": 0.0988604724407196,
+    "channel": "flash"
+   }
+  },
+  {
+   "name": "滑轨 · 回光 5",
+   "parent": "悬板 05",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "glint",
+    "line_weight": 1.0,
+    "filled": 1,
+    "memory": 1,
+    "fade": 0.135,
+    "loss": 0.69,
+    "amount": 0.0951371043920517,
+    "channel": "flash"
+   }
+  },
+  {
+   "name": "滑轨 · 狭缝 5",
+   "parent": "悬板 05",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "glint",
+    "line_weight": 2.18,
+    "filled": 0,
+    "memory": 1,
+    "fade": 0.211,
+    "loss": 0.69,
+    "amount": 0.12275755405426025,
+    "channel": "flash"
+   }
+  },
+  {
+   "name": "升降座 · 反光 0",
+   "parent": "接板 · 贴墙端",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "glint",
+    "line_weight": 1.0,
+    "filled": 1,
+    "memory": 2,
+    "fade": 0.22,
+    "loss": 0.69,
+    "amount": 0.8654824495315552,
+    "channel": "flash"
+   }
+  },
+  {
+   "name": "升降座 · 反光 1",
+   "parent": "接板 · 贴墙端",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "glint",
+    "line_weight": 1.0,
+    "filled": 1,
+    "memory": 2,
+    "fade": 0.22,
+    "loss": 0.69,
+    "amount": 0.8654824495315552,
+    "channel": "flash"
+   }
+  },
+  {
+   "name": "升降座 · 反光 2",
+   "parent": "接板 · 贴墙端",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "glint",
+    "line_weight": 1.0,
+    "filled": 1,
+    "memory": 2,
+    "fade": 0.22,
+    "loss": 0.69,
+    "amount": 0.8654824495315552,
+    "channel": "flash"
+   }
+  },
+  {
+   "name": "升降座 · 反光 3",
+   "parent": "接板 · 贴墙端",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "glint",
+    "line_weight": 1.0,
+    "filled": 1,
+    "memory": 2,
+    "fade": 0.22,
+    "loss": 0.69,
+    "amount": 0.8654824495315552,
+    "channel": "flash"
+   }
+  },
+  {
+   "name": "灯罩 · 镜边 0",
+   "parent": "Emergency light  /  灯罩",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.726,
+    "filled": 0,
+    "memory": 1,
+    "fade": 0.176,
+    "loss": 0.69,
+    "amount": 0.32970985770225525,
+    "channel": "flash"
+   }
+  },
+  {
+   "name": "灯罩 · 镜边 1",
+   "parent": "Emergency light  /  灯罩",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.726,
+    "filled": 0,
+    "memory": 1,
+    "fade": 0.176,
+    "loss": 0.69,
+    "amount": 0.32970985770225525,
+    "channel": "flash"
+   }
+  },
+  {
+   "name": "灯罩 · 镜边 2",
+   "parent": "Emergency light  /  灯罩",
+   "settings": {
+    "fx_type": "pen_trace",
+    "style": "line",
+    "line_weight": 1.726,
+    "filled": 0,
+    "memory": 1,
+    "fade": 0.176,
+    "loss": 0.69,
+    "amount": 0.32970985770225525,
+    "channel": "flash"
+   }
+  },
+  {
+   "name": "01 · 楼梯高度",
+   "parent": "前沿 · 栏杆",
+   "settings": {
+    "fx_type": "fire_scope",
+    "role": "stair",
+    "amount": 1.0,
+    "ink": 1,
+    "width": 60.82283020019531,
+    "size": 1.0,
+    "box": 1.0,
+    "mark": 1.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "dial": 42.99789810180664,
+    "display": 1.0,
+    "weight": 1.0,
+    "text": "STAIRS.|HEIGHT|APR_55M",
+    "letters": 4.0,
+    "tone": 1.0,
+    "chip": 1.0,
+    "dash": 1.0,
+    "left": 1.0,
+    "right": 1.0,
+    "shade": 1.0
+   }
+  },
+  {
+   "name": "02 · 远端高度",
+   "parent": "西楼 · 近端平台",
+   "settings": {
+    "fx_type": "fire_scope",
+    "role": "mezz",
+    "amount": 1.0,
+    "ink": 1,
+    "width": 39.759796142578125,
+    "size": 1.0,
+    "box": 1.0,
+    "mark": 1.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "dial": 27.896484375,
+    "display": 1.0,
+    "weight": 1.0,
+    "text": "33m",
+    "letters": 3.0,
+    "chip": 1.0
+   }
+  },
+  {
+   "name": "03 · 地铁标高",
+   "parent": null,
+   "settings": {
+    "fx_type": "fire_scope",
+    "role": "subway",
+    "amount": 1.0,
+    "ink": 1,
+    "width": 30.0,
+    "size": 1.0,
+    "box": 1.0,
+    "mark": 1.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "dial": 0.0,
+    "display": 1.0,
+    "weight": 1.0,
+    "text": "SUBWAY|_ST.0M",
+    "letters": 4.0
+   }
+  },
+  {
+   "name": "04 · 下层标高",
+   "parent": null,
+   "settings": {
+    "fx_type": "fire_scope",
+    "role": "low",
+    "amount": 1.0,
+    "ink": 1,
+    "width": 31.0,
+    "size": 1.0,
+    "box": 1.0,
+    "mark": 1.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "dial": 1.4999995231628418,
+    "display": 1.0,
+    "weight": 1.0,
+    "text": "10m",
+    "letters": 3.0
+   }
+  },
+  {
+   "name": "05 · 低位监视器",
+   "parent": "43 · 下探头支架",
+   "settings": {
+    "fx_type": "fire_scope",
+    "role": "cam22",
+    "amount": 1.0,
+    "ink": 2,
+    "width": 40.51637268066406,
+    "size": 1.0,
+    "box": 1.0,
+    "mark": 1.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "dial": 35.82304382324219,
+    "display": 1.0,
+    "weight": 1.0,
+    "text": "CAM_SURV|_22_NYC",
+    "letters": 0.0,
+    "spot": 1.0,
+    "paper": 0.0
+   }
+  },
+  {
+   "name": "06 · 高位监视器",
+   "parent": "44 · 上探头支架",
+   "settings": {
+    "fx_type": "fire_scope",
+    "role": "cam44",
+    "amount": 1.0,
+    "ink": 2,
+    "width": 44.234092712402344,
+    "size": 1.0,
+    "box": 1.0,
+    "mark": 1.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "dial": 49.0,
+    "display": 1.0,
+    "weight": 1.0,
+    "text": "CAM_SURV|_44_NYC",
+    "letters": 4.0,
+    "spot": 1.0,
+    "paper": 0.0,
+    "cross": 1.0
+   }
+  },
+  {
+   "name": "07 · 高压警告",
+   "parent": "Service box    /    高压柜",
+   "settings": {
+    "fx_type": "fire_scope",
+    "role": "danger",
+    "amount": 1.0,
+    "ink": 2,
+    "width": 64.0,
+    "size": 1.0,
+    "box": 1.0,
+    "mark": 1.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "dial": 44.80609893798828,
+    "display": 1.0,
+    "weight": 1.0,
+    "text": "DNGR|HIGH_VOLT|DEATH",
+    "letters": 5.0,
+    "target": 0.5509999990463257,
+    "tag": 0.8619999885559082,
+    "point_size": 0.9700000286102295,
+    "tint": 0.9929999709129333,
+    "paper": 0.0,
+    "spot": 1.0,
+    "fault": 0.0,
+    "cross": 0.0
+   }
+  },
+  {
+   "name": "08 · 变压器检修签",
+   "parent": "Service box    /    高压柜",
+   "settings": {
+    "fx_type": "fire_scope",
+    "role": "seal",
+    "amount": 1.0,
+    "ink": 2,
+    "width": 44.0,
+    "size": 1.0,
+    "box": 1.0,
+    "mark": 1.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "dial": 64.94902801513672,
+    "display": 1.0,
+    "weight": 1.0
+   }
+  },
+  {
+   "name": "标尺 · 4",
+   "parent": "东侧 · 主平台滑座",
+   "settings": {
+    "fx_type": "fire_scope",
+    "role": "tick0",
+    "amount": 1.0,
+    "ink": 1,
+    "width": 42.0,
+    "size": 1.0,
+    "box": 1.0,
+    "mark": 1.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "dial": 0.0,
+    "display": 1.0,
+    "weight": 1.0,
+    "text": "st.04",
+    "side": -1,
+    "letters": 0.0
+   }
+  },
+  {
+   "name": "标尺 · 5",
+   "parent": "东侧 · 主平台滑座",
+   "settings": {
+    "fx_type": "fire_scope",
+    "role": "tick1",
+    "amount": 1.0,
+    "ink": 1,
+    "width": 42.0,
+    "size": 1.0,
+    "box": 1.0,
+    "mark": 1.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "dial": 0.0,
+    "display": 1.0,
+    "weight": 1.0,
+    "text": "",
+    "side": -1,
+    "letters": 0
+   }
+  },
+  {
+   "name": "标尺 · 6",
+   "parent": "东侧 · 主平台滑座",
+   "settings": {
+    "fx_type": "fire_scope",
+    "role": "tick2",
+    "amount": 1.0,
+    "ink": 1,
+    "width": 42.0,
+    "size": 1.0,
+    "box": 1.0,
+    "mark": 1.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "dial": 0.0,
+    "display": 1.0,
+    "weight": 1.0,
+    "text": "st.06",
+    "side": -1,
+    "letters": 5.0
+   }
+  },
+  {
+   "name": "标尺 · 7",
+   "parent": "东侧 · 主平台滑座",
+   "settings": {
+    "fx_type": "fire_scope",
+    "role": "tick3",
+    "amount": 1.0,
+    "ink": 1,
+    "width": 42.0,
+    "size": 1.0,
+    "box": 1.0,
+    "mark": 1.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "dial": 0.0,
+    "display": 1.0,
+    "weight": 1.0,
+    "text": "",
+    "side": -1,
+    "letters": 0
+   }
+  },
+  {
+   "name": "标尺 · 8",
+   "parent": "东侧 · 主平台滑座",
+   "settings": {
+    "fx_type": "fire_scope",
+    "role": "tick4",
+    "amount": 1.0,
+    "ink": 1,
+    "width": 42.0,
+    "size": 1.0,
+    "box": 1.0,
+    "mark": 1.0,
+    "dx": 0.0,
+    "dy": 0.0,
+    "dial": 0.0,
+    "display": 1.0,
+    "weight": 1.0,
+    "text": "st.08",
+    "side": -1,
+    "letters": 5.0
+   }
+  },
+  {
+   "name": "固定标尺 · 1",
+   "parent": null,
+   "settings": {
+    "fx_type": "fire_scope",
+    "screen_space": 1,
+    "role": "rear0",
+    "amount": 1.0,
+    "text": "st.01",
+    "side": 1,
+    "letters": 4.0
+   }
+  },
+  {
+   "name": "固定标尺 · 2",
+   "parent": null,
+   "settings": {
+    "fx_type": "fire_scope",
+    "screen_space": 1,
+    "role": "rear1",
+    "amount": 1.0,
+    "text": "",
+    "side": 1,
+    "letters": 0
+   }
+  },
+  {
+   "name": "固定标尺 · 3",
+   "parent": null,
+   "settings": {
+    "fx_type": "fire_scope",
+    "screen_space": 1,
+    "role": "rear2",
+    "amount": 1.0,
+    "text": "st.02",
+    "side": 1,
+    "letters": 5.0
+   }
+  },
+  {
+   "name": "固定标尺 · 4",
+   "parent": null,
+   "settings": {
+    "fx_type": "fire_scope",
+    "screen_space": 1,
+    "role": "rear3",
+    "amount": 1.0,
+    "text": "",
+    "side": 1,
+    "letters": 0
+   }
+  },
+  {
+   "name": "地铁 → 楼梯",
+   "parent": "03 · 地铁标高",
+   "settings": {
+    "fx_type": "fire_link",
+    "src": "subway",
+    "dest": "stair",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "amount": 1.0,
+    "travel": 1.0,
+    "arrow": 0,
+    "dial": 0.0,
+    "width": 0.592,
+    "flash": 0.0
+   }
+  },
+  {
+   "name": "西楼 → 楼梯",
+   "parent": "02 · 远端高度",
+   "settings": {
+    "fx_type": "fire_link",
+    "src": "mezz",
+    "dest": "stair",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "amount": 1.0,
+    "travel": 1.0,
+    "arrow": 0,
+    "dial": 0.0,
+    "width": 0.65,
+    "flash": 0.0
+   }
+  },
+  {
+   "name": "楼梯 → 配电箱",
+   "parent": "01 · 楼梯高度",
+   "settings": {
+    "fx_type": "fire_link",
+    "src": "stair",
+    "dest": "danger",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "amount": 1.0,
+    "travel": 1.0,
+    "arrow": 1,
+    "dial": 0.4009999930858612,
+    "width": 0.643,
+    "flash": 1.0
+   }
+  },
+  {
+   "name": "楼梯 → 上探头",
+   "parent": "01 · 楼梯高度",
+   "settings": {
+    "fx_type": "fire_link",
+    "src": "stair",
+    "dest": "cam44",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "amount": 1.0,
+    "travel": 1.0,
+    "arrow": 1,
+    "dial": 0.5809999704360962,
+    "width": 0.61,
+    "flash": 1.0
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 187,
+  "source_last": 239,
+  "timeline_info": "首帧为样片第 187 帧（从零计）。时长 53 帧。",
+  "exposure": -0.24199670553207397,
+  "haze": 0.0,
+  "grain": 0.858,
+  "glare": 0.828,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.184,
+  "vignette": 0.226
+ },
+ "view_frame": 30,
+ "markers": [
+  {
+   "f": 1,
+   "name": "开门光"
+  },
+  {
+   "f": 4,
+   "name": "钢板短闪"
+  },
+  {
+   "f": 7,
+   "name": "追踪"
+  },
+  {
+   "f": 11,
+   "name": "第一次跨接"
+  },
+  {
+   "f": 14,
+   "name": "下层分解"
+  },
+  {
+   "f": 18,
+   "name": "接通霓虹"
+  },
+  {
+   "f": 25,
+   "name": "反相"
+  },
+  {
+   "f": 29,
+   "name": "复位"
+  },
+  {
+   "f": 32,
+   "name": "电弧"
+  },
+  {
+   "f": 36,
+   "name": "消隐"
+  },
+  {
+   "f": 45,
+   "name": "末段"
+  }
+ ]
+}

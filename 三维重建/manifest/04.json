@@ -1,0 +1,223 @@
+{
+ "shot": "04",
+ "file": "scenes/04.blend",
+ "size": 385260,
+ "scene": "04  •  桥面流光",
+ "timeline": [
+  1,
+  47
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 56,
+ "camera": "CAM  •  04  •  桥面流光",
+ "objects": 2939,
+ "by_type": {
+  "CAMERA": 1,
+  "EMPTY": 48,
+  "LIGHT": 19,
+  "MESH": 2869,
+  "CURVE": 2
+ },
+ "parented": 1797,
+ "actions": 50,
+ "curves": 130,
+ "keyframes": 696,
+ "mesh_data": 179,
+ "shape_keys": 0,
+ "vertices": 7634,
+ "polygons": 6827,
+ "placed_polygons": 100323,
+ "materials": [
+  "Aged footing",
+  "Alloy",
+  "Aluminium",
+  "Black paint",
+  "Blacktop",
+  "Cast iron",
+  "Cold rim",
+  "Concrete",
+  "Corrugated trim",
+  "Crossbeam scallops",
+  "Dark glass",
+  "Dull",
+  "Flashing fillet",
+  "Guard lighting",
+  "Headlights",
+  "Lamp echo",
+  "Lamp trail",
+  "North light",
+  "Oak",
+  "Rubber",
+  "Steel",
+  "Stone blocks",
+  "Suspended glint",
+  "Tar lines",
+  "Underlight",
+  "Wet rail"
+ ],
+ "assets": [],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 1
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 3
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 19
+  },
+  {
+   "name": "01    ·    钢梁与桥面   /   DECK",
+   "count": 552
+  },
+  {
+   "name": "02    ·    铆接钢构   /   TRUSS",
+   "count": 648
+  },
+  {
+   "name": "03    ·    吊索   /   HANGERS",
+   "count": 302
+  },
+  {
+   "name": "04    ·    砖石桥墩   /   PIERS",
+   "count": 60
+  },
+  {
+   "name": "05    ·    横向联结   /   CROSS BEAMS",
+   "count": 440
+  },
+  {
+   "name": "06    ·    交通   /   RUNS",
+   "count": 243
+  },
+  {
+   "name": "07    ·    光斑   /   CAUSTIC",
+   "count": 404
+  },
+  {
+   "name": "08    ·    引桥上层与高架投影",
+   "count": 267
+  }
+ ],
+ "anchors": [
+  "Deck   /   钢桥总控",
+  "South",
+  "North",
+  "Main catenary",
+  "Main catenary.001",
+  "South tower",
+  "North tower",
+  "Vehicles   /   车队",
+  "Car 01",
+  "Shutter trace",
+  "Shutter trace.001",
+  "Car 02",
+  "Shutter trace.002",
+  "Shutter trace.003",
+  "Car 03",
+  "Shutter trace.004",
+  "Shutter trace.005",
+  "Car 04",
+  "Shutter trace.006",
+  "Shutter trace.007",
+  "Car 05",
+  "Shutter trace.008",
+  "Shutter trace.009",
+  "Car 06",
+  "Shutter trace.010",
+  "Shutter trace.011",
+  "Car 07",
+  "Shutter trace.012",
+  "Shutter trace.013",
+  "Car 08",
+  "Shutter trace.014",
+  "Shutter trace.015",
+  "Car 09",
+  "Shutter trace.016",
+  "Shutter trace.017",
+  "Car 10",
+  "Shutter trace.018",
+  "Shutter trace.019",
+  "Car 11",
+  "Shutter trace.020",
+  "Shutter trace.021"
+ ],
+ "fx": [
+  {
+   "name": "Long shutter",
+   "parent": null,
+   "settings": {
+    "fx_type": "diffusion",
+    "screen_space": 1,
+    "radius": 0.00149,
+    "soft": 0.469,
+    "threshold": 0.409,
+    "halo": 0.137,
+    "flare": 0.071,
+    "amount": 0.6934444904327393
+   }
+  },
+  {
+   "name": "Headlight haze",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 4.947,
+    "h": 2.31,
+    "seed": 702,
+    "amount": 0.13802404701709747,
+    "speed": 0.37,
+    "spread": 0.237,
+    "occlusion": 0.85
+   }
+  },
+  {
+   "name": "Mist over the Brooklyn tower",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 3.2,
+    "h": 3.2,
+    "seed": 215,
+    "amount": 0.038,
+    "spread": 0.411
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 140,
+  "source_last": 186,
+  "timeline_info": "首帧为样片第 140 帧（从零计）。时长 47 帧。",
+  "exposure": -0.19650262594223022,
+  "haze": 0.0,
+  "grain": 0.688,
+  "glare": 1.164,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.237,
+  "vignette": 0.616
+ },
+ "view_frame": 24,
+ "markers": [
+  {
+   "f": 1,
+   "name": "Pitch"
+  },
+  {
+   "f": 24,
+   "name": "Crossing"
+  },
+  {
+   "f": 45,
+   "name": "Push"
+  }
+ ]
+}

@@ -1,0 +1,1257 @@
+{
+ "shot": "09",
+ "file": "scenes/09.blend",
+ "size": 10020457,
+ "scene": "09  •  巴士入地／街口",
+ "timeline": [
+  1,
+  48
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 34,
+ "camera": "CAM  •  09  •  巴士入地／街口",
+ "objects": 5972,
+ "by_type": {
+  "CAMERA": 1,
+  "EMPTY": 636,
+  "LIGHT": 38,
+  "MESH": 4723,
+  "FONT": 201,
+  "CURVE": 373
+ },
+ "parented": 5400,
+ "actions": 110,
+ "curves": 748,
+ "keyframes": 9098,
+ "mesh_data": 1355,
+ "shape_keys": 0,
+ "vertices": 285523,
+ "polygons": 398671,
+ "placed_polygons": 550705,
+ "materials": [
+  "09    /    AIR TIME",
+  "09    /    FESTIVAL",
+  "09    /    RIPS",
+  "Alloy",
+  "Aluminium",
+  "Black façades",
+  "Black paint",
+  "Blackened brick",
+  "Bone",
+  "Casing",
+  "Cast iron",
+  "Chalk gray",
+  "Chrome",
+  "Chrome wet",
+  "Coachwork",
+  "Concrete",
+  "Dark glass",
+  "Drier stone",
+  "Dull",
+  "Faded stripe",
+  "Flecked black",
+  "Frosted far sash",
+  "Gunmetal trim",
+  "Ink",
+  "Interior light",
+  "Lamp opal",
+  "Main beam",
+  "Oil on tar",
+  "Old print",
+  "Oxide",
+  "Pale camera housing",
+  "Patch",
+  "Pitch",
+  "Pitted gutter",
+  "Plaster",
+  "Poster ink",
+  "Poster lamp",
+  "Puddle",
+  "Reflector",
+  "Road tiles",
+  "Route illuminated",
+  "Rubber",
+  "Running lights",
+  "Small retrofit",
+  "Steel",
+  "Tinted glass",
+  "Tower lights 0",
+  "Tower lights 1",
+  "Tower lights 2",
+  "Tower lights 3",
+  "Tower lights 4",
+  "Wet stone",
+  "Wheel sidewall",
+  "White",
+  "Windshield glass",
+  "Wire",
+  "Worn leather",
+  "Worn tread"
+ ],
+ "assets": [
+  {
+   "name": "Fira Mono Bold",
+   "kind": "font",
+   "file": "FiraMono-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Bold",
+   "kind": "font",
+   "file": "FiraSans-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Heavy",
+   "kind": "font",
+   "file": "FiraSans-Heavy.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Medium",
+   "kind": "font",
+   "file": "FiraSans-Medium.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "05_AirTime.png",
+   "kind": "image",
+   "file": "05_AirTime.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "06_Rock.png",
+   "kind": "image",
+   "file": "06_Rock.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "07_Torn.png",
+   "kind": "image",
+   "file": "07_Torn.png",
+   "packed": true,
+   "ok": true
+  }
+ ],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 1
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 69
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 38
+  },
+  {
+   "name": "11    ·    巴士总控／前轴作为原点",
+   "count": 1
+  },
+  {
+   "name": "12    ·    转向与车轮",
+   "count": 1069
+  },
+  {
+   "name": "13    ·    车头与双灯组",
+   "count": 157
+  },
+  {
+   "name": "14    ·    驾驶室与风挡",
+   "count": 115
+  },
+  {
+   "name": "15    ·    车身与乘客舱",
+   "count": 459
+  },
+  {
+   "name": "01    ·    路口与两侧地铁",
+   "count": 1687
+  },
+  {
+   "name": "02    ·    摇臂灯、监控杆与电缆",
+   "count": 461
+  },
+  {
+   "name": "03    ·    砖墙、画报与攀梯",
+   "count": 221
+  },
+  {
+   "name": "04    ·    夜空与楼群",
+   "count": 621
+  },
+  {
+   "name": "05    ·    指示灯与引导线",
+   "count": 420
+  },
+  {
+   "name": "06    ·    街头张贴与地面光",
+   "count": 634
+  },
+  {
+   "name": "07    ·    对岸栏杆与缆索",
+   "count": 19
+  }
+ ],
+ "anchors": [
+  "School bus   /   动画总控",
+  "Ladder frame   /   悬挂和底盘",
+  "Left front   /   轮组",
+  "Right front   /   轮组",
+  "Left rear   /   轮组",
+  "Right rear   /   轮组",
+  "Bonnet    /    引擎盖和散热格栅",
+  "Cab    /    司机室",
+  "Passenger cabin    /    客舱",
+  "Port   /   车窗",
+  "Starboard   /   车窗",
+  "City block    /    城市路口",
+  "Street   /   反射与斑马线",
+  "Subway    /    地铁围栏与楼梯",
+  "South    /    栏杆",
+  "North    /    栏杆",
+  "Bus Terminal Station   /   站牌",
+  "Bus Terminal Station   /   站牌.001",
+  "Bus Terminal Station   /   站牌.002",
+  "Subway    /    地铁围栏与楼梯.001",
+  "South    /    栏杆.001",
+  "North    /    栏杆.001",
+  "Bus Terminal Station   /   站牌.003",
+  "Bus Terminal Station   /   站牌.004",
+  "Bus Terminal Station   /   站牌.005",
+  "Switcher   /   多摄像头灯杆",
+  "Street camera  /   机壳",
+  "Yaw head",
+  "Street camera  /   机壳.001",
+  "Yaw head.001",
+  "Street camera  /   机壳.002",
+  "Yaw head.002",
+  "Street camera  /   机壳.003",
+  "Yaw head.003",
+  "Street camera  /   机壳.004",
+  "Yaw head.004",
+  "Street camera  /   机壳.005",
+  "Yaw head.005",
+  "Street camera  /   机壳.006",
+  "Yaw head.006",
+  "Street camera  /   机壳.007",
+  "Yaw head.007",
+  "Street camera  /   机壳.008",
+  "Yaw head.008",
+  "Street camera  /   机壳.009",
+  "Yaw head.009",
+  "Street camera  /   机壳.010",
+  "Yaw head.010",
+  "Street camera  /   机壳.011",
+  "Yaw head.011",
+  "Pedestrian head / 行人灯",
+  "Waste basket / 路边垃圾筒",
+  "Swivel   /   柔性灯杆",
+  "Swivel   /   柔性灯杆.001",
+  "Swivel   /   柔性灯杆.002",
+  "Swivel   /   柔性灯杆.003",
+  "Back signal",
+  "Pedestrian head / 行人灯.001",
+  "Track barrier",
+  "Track barrier.001",
+  "Track barrier.002",
+  "Track barrier.003",
+  "Manhole / 铸铁井盖",
+  "Manhole / 铸铁井盖.001",
+  "Manhole / 铸铁井盖.002",
+  "Tag",
+  "Tag.001",
+  "Tag.002",
+  "Tag.003",
+  "Tag.004",
+  "Tag.005",
+  "Tag.006",
+  "Tag.007",
+  "Tag.008",
+  "Tag.009",
+  "Tag.010",
+  "Tag.011",
+  "Tag.012",
+  "Tag.013",
+  "Tag.014",
+  "Midtown    /    城市纵深",
+  "Tower  226",
+  "Tower  523",
+  "Tower  687",
+  "Spire",
+  "Gantry  /   高架指路牌",
+  "Indicator   /   旋转加号",
+  "Plus   01 • 04",
+  "Plus   01 • 05",
+  "Plus   01 • 06",
+  "Plus   02 • 04",
+  "Plus   02 • 05",
+  "Plus   02 • 06",
+  "Plus   03 • 04",
+  "Plus   03 • 05",
+  "Plus   03 • 06",
+  "Plus   07 • 04",
+  "Plus   07 • 05",
+  "Plus   07 • 06",
+  "Plus   08 • 04",
+  "Plus   08 • 05",
+  "Plus   08 • 06",
+  "Plus   09 • 04",
+  "Plus   09 • 05",
+  "Plus   09 • 06",
+  "Close signal",
+  "Octagon  /   近灯",
+  "Indicator   /   旋转加号.001",
+  "Plus   01 • 04.001",
+  "Plus   01 • 05.001",
+  "Plus   01 • 06.001",
+  "Plus   02 • 04.001",
+  "Plus   02 • 05.001",
+  "Plus   02 • 06.001",
+  "Plus   03 • 04.001",
+  "Plus   03 • 05.001",
+  "Plus   03 • 06.001",
+  "Plus   07 • 04.001",
+  "Plus   07 • 05.001",
+  "Plus   07 • 06.001",
+  "Plus   08 • 04.001",
+  "Plus   08 • 05.001",
+  "Plus   08 • 06.001",
+  "Plus   09 • 04.001",
+  "Plus   09 • 05.001",
+  "Plus   09 • 06.001",
+  "Cone   /   交通锥",
+  "Cone   /   交通锥.001",
+  "Barrier   /   锯木架路障",
+  "Barrier   /   锯木架路障.001",
+  "09    /    M+ D",
+  "09    /    ANIMATION",
+  "Projection    /    竖灯箱",
+  "Pavement flotsam",
+  "Remote cross",
+  "Pedestrian head / 行人灯.002",
+  "Across the block",
+  "Square fence"
+ ],
+ "fx": [
+  {
+   "name": "Headlight cone",
+   "parent": "Near    •    车头灯",
+   "settings": {
+    "fx_type": "shaft",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "radius": 0.098,
+    "slope": 0.164,
+    "reach": 3.74,
+    "seed": 62,
+    "soft": 0.46,
+    "amount": 0.39,
+    "mask": 0.647
+   }
+  },
+  {
+   "name": "Beam tracking   /   左车灯",
+   "parent": "Near    •    车头灯",
+   "settings": {
+    "fx_type": "monitor",
+    "ink": 1,
+    "width": 0.022,
+    "label": "BUS_LGT\nF_LEFT",
+    "above": 1,
+    "seed": 410,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Headlight cone.001",
+   "parent": "Far    •    车头灯",
+   "settings": {
+    "fx_type": "shaft",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "radius": 0.098,
+    "slope": 0.164,
+    "reach": 3.74,
+    "seed": 64,
+    "soft": 0.46,
+    "amount": 0.39,
+    "mask": 0.647
+   }
+  },
+  {
+   "name": "Lamp sync",
+   "parent": "Swivel   /   柔性灯杆",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 0.37,
+    "h": 0.661,
+    "cell": 0.711,
+    "seed": 72,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Lamp monitor",
+   "parent": "Swivel   /   柔性灯杆",
+   "settings": {
+    "fx_type": "monitor",
+    "width": 0.013,
+    "ink": 2,
+    "label": "LGT",
+    "seed": 18,
+    "amount": 0.59
+   }
+  },
+  {
+   "name": "Lamp monitor.001",
+   "parent": "Swivel   /   柔性灯杆.001",
+   "settings": {
+    "fx_type": "monitor",
+    "width": 0.013,
+    "ink": 2,
+    "label": "",
+    "seed": 18,
+    "amount": 0.59
+   }
+  },
+  {
+   "name": "Lamp sync.001",
+   "parent": "Swivel   /   柔性灯杆.002",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 0.37,
+    "h": 0.661,
+    "cell": 0.711,
+    "seed": 72,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Lamp monitor.002",
+   "parent": "Swivel   /   柔性灯杆.002",
+   "settings": {
+    "fx_type": "monitor",
+    "width": 0.013,
+    "ink": 2,
+    "label": "LGT",
+    "seed": 48,
+    "amount": 0.59
+   }
+  },
+  {
+   "name": "Lamp monitor.003",
+   "parent": "Swivel   /   柔性灯杆.003",
+   "settings": {
+    "fx_type": "monitor",
+    "width": 0.013,
+    "ink": 2,
+    "label": "",
+    "seed": 48,
+    "amount": 0.59
+   }
+  },
+  {
+   "name": "Wheel jet",
+   "parent": "School bus   /   动画总控",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.231,
+    "vx": -0.653,
+    "vy": -0.767,
+    "vz": 0.59,
+    "chaos": 1.164,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Door vapour",
+   "parent": "School bus   /   动画总控",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.213,
+    "vx": 0.91,
+    "vy": -0.409,
+    "vz": 1.13,
+    "chaos": 1.126,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Shaft pressure",
+   "parent": null,
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.269,
+    "vx": -2.367,
+    "vy": -0.17,
+    "vz": 0.91,
+    "chaos": 1.483,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "West jet",
+   "parent": null,
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.209,
+    "vx": 2.417,
+    "vy": -0.32,
+    "vz": 0.942,
+    "chaos": 1.483,
+    "amount": 0.46700000762939453
+   }
+  },
+  {
+   "name": "Wheel jet.001",
+   "parent": "School bus   /   动画总控",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.231,
+    "vx": -0.653,
+    "vy": 0.767,
+    "vz": 0.59,
+    "chaos": 1.164,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Door vapour.001",
+   "parent": "School bus   /   动画总控",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.213,
+    "vx": 0.91,
+    "vy": 0.409,
+    "vz": 1.13,
+    "chaos": 1.126,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Shaft pressure.001",
+   "parent": null,
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.269,
+    "vx": -2.367,
+    "vy": 0.17,
+    "vz": 0.91,
+    "chaos": 1.483,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "West jet.001",
+   "parent": null,
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.209,
+    "vx": 2.417,
+    "vy": 0.32,
+    "vz": 0.942,
+    "chaos": 1.483,
+    "amount": 0.46700000762939453
+   }
+  },
+  {
+   "name": "Cold start – bumper",
+   "parent": "School bus   /   动画总控",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.282,
+    "vx": -1.357,
+    "vy": -0.341,
+    "vz": 0.422,
+    "chaos": 1.737,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Side relief valve",
+   "parent": "School bus   /   动画总控",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.288,
+    "vx": 0.941,
+    "vy": -0.647,
+    "vz": 1.334,
+    "chaos": 1.546,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Cold start – bumper.001",
+   "parent": "School bus   /   动画总控",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.282,
+    "vx": -1.357,
+    "vy": 0.341,
+    "vz": 0.422,
+    "chaos": 1.737,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Side relief valve.001",
+   "parent": "School bus   /   动画总控",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.288,
+    "vx": 0.941,
+    "vy": 0.647,
+    "vz": 1.334,
+    "chaos": 1.546,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Windscreen wisp",
+   "parent": "School bus   /   动画总控",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.194,
+    "vx": 1.018,
+    "vy": -0.736,
+    "vz": 0.739,
+    "chaos": 2.1,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Roof pressure",
+   "parent": "School bus   /   动画总控",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.337,
+    "vx": 0.569,
+    "vy": -0.317,
+    "vz": 1.28,
+    "chaos": 1.337,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Nozzle above step",
+   "parent": "School bus   /   动画总控",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.341,
+    "vx": 0.199,
+    "vy": -0.427,
+    "vz": 1.63,
+    "chaos": 1.62,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Door line",
+   "parent": "School bus   /   动画总控",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.311,
+    "vx": 0.68,
+    "vy": -0.433,
+    "vz": 0.971,
+    "chaos": 1.76,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Warm layer",
+   "parent": null,
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.558,
+    "vx": 0.421,
+    "vy": -0.493,
+    "vz": 0.128,
+    "chaos": 1.774,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Street draught",
+   "parent": null,
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.527,
+    "vx": 3.17,
+    "vy": 0.244,
+    "vz": 0.421,
+    "chaos": 1.63,
+    "amount": 0.11155829578638077
+   }
+  },
+  {
+   "name": "At pavement",
+   "parent": null,
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.429,
+    "vx": -1.23,
+    "vy": -1.315,
+    "vz": 0.611,
+    "chaos": 1.897,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Lower jet",
+   "parent": null,
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.373,
+    "vx": 0.92,
+    "vy": -0.581,
+    "vz": 0.439,
+    "chaos": 1.628,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Rear axle",
+   "parent": "School bus   /   动画总控",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.347,
+    "vx": 0.81,
+    "vy": -0.697,
+    "vz": 0.8,
+    "chaos": 1.221,
+    "amount": 0.26947468519210815
+   }
+  },
+  {
+   "name": "West portal",
+   "parent": null,
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.547,
+    "vx": 3.019,
+    "vy": -0.793,
+    "vz": 0.436,
+    "chaos": 1.5,
+    "amount": 0.055920012295246124
+   }
+  },
+  {
+   "name": "Wheel enveloping jet",
+   "parent": "School bus   /   动画总控",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.337,
+    "vx": -0.957,
+    "vy": -0.341,
+    "vz": 1.486,
+    "chaos": 1.471,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Front counterflow",
+   "parent": null,
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.438,
+    "vx": -1.343,
+    "vy": -0.793,
+    "vz": 1.581,
+    "chaos": 1.816,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Door upper flow",
+   "parent": "School bus   /   动画总控",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.268,
+    "vx": 0.687,
+    "vy": -0.42,
+    "vz": 1.951,
+    "chaos": 2.251,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "West cross wind",
+   "parent": null,
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.559,
+    "vx": 3.341,
+    "vy": -0.137,
+    "vz": 0.728,
+    "chaos": 2.23,
+    "amount": 0.19603268802165985
+   }
+  },
+  {
+   "name": "West return flow",
+   "parent": null,
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.592,
+    "vx": -2.917,
+    "vy": -0.399,
+    "vz": 0.896,
+    "chaos": 1.632,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Volume control    /    蒸汽明暗",
+   "parent": null,
+   "settings": {
+    "fx_type": "steam_settings",
+    "density": 1.387,
+    "detail": 0.825,
+    "advect": 0.86,
+    "light": 0.6263879537582397,
+    "amount": 0.6381934881210327
+   }
+  },
+  {
+   "name": "Overhead light",
+   "parent": null,
+   "settings": {
+    "fx_type": "micro",
+    "screen_space": 1,
+    "ink": 1,
+    "amount": 0.653,
+    "label": "+.33"
+   }
+  },
+  {
+   "name": "Traffic detection",
+   "parent": "Octagon  /   近灯",
+   "settings": {
+    "fx_type": "monitor",
+    "width": 0.027,
+    "ink": 2,
+    "seed": 66,
+    "amount": 0.873,
+    "bar": 42
+   }
+  },
+  {
+   "name": "Barrier detection",
+   "parent": null,
+   "settings": {
+    "fx_type": "monitor",
+    "width": 0.019,
+    "ink": 2,
+    "seed": 111,
+    "label": "STR _CONE",
+    "amount": 0.82
+   }
+  },
+  {
+   "name": "Overhead",
+   "parent": "Gantry  /   高架指路牌",
+   "settings": {
+    "fx_type": "monitor",
+    "width": 0.026,
+    "ink": 2,
+    "seed": 56,
+    "label": "SIGN",
+    "amount": 0.677
+   }
+  },
+  {
+   "name": "Station",
+   "parent": null,
+   "settings": {
+    "fx_type": "monitor",
+    "width": 0.013,
+    "ink": 2,
+    "seed": 132,
+    "amount": 0.682
+   }
+  },
+  {
+   "name": "Angle",
+   "parent": "Octagon  /   近灯",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "ink": 2,
+    "amount": 0.61
+   }
+  },
+  {
+   "name": "Diagonal",
+   "parent": "Octagon  /   近灯",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "ink": 2,
+    "amount": 0.61
+   }
+  },
+  {
+   "name": "Cable",
+   "parent": "Gantry  /   高架指路牌",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "ink": 2,
+    "amount": 0.61
+   }
+  },
+  {
+   "name": "Marker.024",
+   "parent": null,
+   "settings": {
+    "fx_type": "pin",
+    "width": 0.0023,
+    "ink": 2,
+    "amount": 0.58
+   }
+  },
+  {
+   "name": "Marker.025",
+   "parent": null,
+   "settings": {
+    "fx_type": "pin",
+    "width": 0.0023,
+    "ink": 2,
+    "amount": 0.58
+   }
+  },
+  {
+   "name": "Marker.026",
+   "parent": null,
+   "settings": {
+    "fx_type": "pin",
+    "width": 0.0023,
+    "ink": 2,
+    "amount": 0.58
+   }
+  },
+  {
+   "name": "Marker.027",
+   "parent": null,
+   "settings": {
+    "fx_type": "pin",
+    "width": 0.0023,
+    "ink": 2,
+    "amount": 0.58
+   }
+  },
+  {
+   "name": "Marker.028",
+   "parent": null,
+   "settings": {
+    "fx_type": "pin",
+    "width": 0.0023,
+    "ink": 2,
+    "amount": 0.58
+   }
+  },
+  {
+   "name": "Bus index",
+   "parent": null,
+   "settings": {
+    "fx_type": "readout",
+    "label": "SUB_STR",
+    "ink": 0,
+    "size": 12.0,
+    "amount": 0.75
+   }
+  },
+  {
+   "name": "Gantry",
+   "parent": "Gantry  /   高架指路牌",
+   "settings": {
+    "fx_type": "readout",
+    "label": "SIGN LFT, 06_YET",
+    "ink": 0,
+    "size": 13.0,
+    "amount": 0.8
+   }
+  },
+  {
+   "name": "Cutover",
+   "parent": "Octagon  /   近灯",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 0.732,
+    "h": 1.041,
+    "amount": 0.2938998341560364,
+    "seed": 67
+   }
+  },
+  {
+   "name": "Smoke tear",
+   "parent": null,
+   "settings": {
+    "fx_type": "breakup",
+    "w": 2.036,
+    "h": 1.032,
+    "seed": 21,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Western lamps",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 2.361,
+    "h": 3.263,
+    "seed": 47,
+    "spread": 0.443,
+    "speed": 0.357,
+    "amount": 0.139
+   }
+  },
+  {
+   "name": "Rushing mist",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 3.741,
+    "h": 2.446,
+    "seed": 57,
+    "spread": 0.752,
+    "speed": 0.611,
+    "amount": 0.14236384630203247
+   }
+  },
+  {
+   "name": "Lock • distant",
+   "parent": null,
+   "settings": {
+    "fx_type": "monitor",
+    "width": 0.0091,
+    "ink": 1,
+    "amount": 0.827,
+    "seed": 789
+   }
+  },
+  {
+   "name": "Vehicle feedback",
+   "parent": null,
+   "settings": {
+    "fx_type": "breakup",
+    "w": 0.949,
+    "h": 1.267,
+    "seed": 87,
+    "amount": 1.0870000123977661
+   }
+  },
+  {
+   "name": "Vehicle break",
+   "parent": null,
+   "settings": {
+    "fx_type": "breakup",
+    "w": 2.319,
+    "h": 0.877,
+    "seed": 911,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Rim lights",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 5.341,
+    "h": 5.123,
+    "white": 0.458,
+    "seed": 347,
+    "amount": 0.181,
+    "spread": 0.687,
+    "speed": 0.507
+   }
+  },
+  {
+   "name": "Bus wake",
+   "parent": null,
+   "settings": {
+    "fx_type": "breakup",
+    "w": 2.863,
+    "h": 1.929,
+    "seed": 376,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Dissolve at curb",
+   "parent": null,
+   "settings": {
+    "fx_type": "shred",
+    "w": 3.166,
+    "h": 1.393,
+    "seed": 128,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Street    /    反光纹理",
+   "parent": null,
+   "settings": {
+    "fx_type": "street_reflection",
+    "screen_space": 1,
+    "top": 0.838,
+    "distance": 32.0,
+    "amount": 1.315,
+    "seed": 721,
+    "glint": 0.427,
+    "glint_u": 0.594,
+    "glint_w": 0.153,
+    "pitch": 383.0,
+    "polarize": 0.91,
+    "floor": 0.124
+   }
+  },
+  {
+   "name": "Low clouds",
+   "parent": null,
+   "settings": {
+    "fx_type": "sky",
+    "screen_space": 1,
+    "near": 41.97464370727539,
+    "fall": 20.641,
+    "hot": 0.612,
+    "cold": 0.446,
+    "amount": 0.948,
+    "seed": 90,
+    "speed": 0.37,
+    "bokeh": 0.000872,
+    "spread": 1.184
+   }
+  },
+  {
+   "name": "Drifting vapour",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 6.84,
+    "h": 5.911,
+    "white": 0.728,
+    "seed": 0,
+    "amount": 0.174,
+    "spread": 0.714,
+    "speed": 0.32
+   }
+  },
+  {
+   "name": "Drifting vapour.001",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 6.84,
+    "h": 5.911,
+    "white": 0.728,
+    "seed": 134,
+    "amount": 0.174,
+    "spread": 0.714,
+    "speed": 0.32
+   }
+  },
+  {
+   "name": "Drifting vapour.002",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 6.84,
+    "h": 5.911,
+    "white": 0.728,
+    "seed": 268,
+    "amount": 0.174,
+    "spread": 0.714,
+    "speed": 0.32
+   }
+  },
+  {
+   "name": "Fog bank",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 5.172,
+    "h": 7.233,
+    "white": 0.644,
+    "seed": 431,
+    "amount": 0.374,
+    "spread": 0.397,
+    "speed": 0.28
+   }
+  },
+  {
+   "name": "Backdraft",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 3.764,
+    "h": 2.617,
+    "white": 0.922,
+    "seed": 923,
+    "amount": 0.12983249127864838,
+    "spread": 0.794,
+    "speed": 0.581
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 348,
+  "source_last": 395,
+  "timeline_info": "首帧为样片第 348 帧（从零计）。时长 48 帧。",
+  "exposure": -0.496,
+  "haze": 0.0,
+  "grain": 0.981,
+  "glare": 0.897,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.112,
+  "vignette": 0.322
+ },
+ "view_frame": 16,
+ "markers": [
+  {
+   "f": 1,
+   "name": "Level street"
+  },
+  {
+   "f": 10,
+   "name": "Nose dives"
+  },
+  {
+   "f": 28,
+   "name": "Towards portal"
+  },
+  {
+   "f": 38,
+   "name": "Cleared"
+  },
+  {
+   "f": 44,
+   "name": "Smear"
+  }
+ ]
+}

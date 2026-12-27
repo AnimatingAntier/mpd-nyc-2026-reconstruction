@@ -1,0 +1,662 @@
+{
+  "width": 1452,
+  "height": 655.66875,
+  "x": 725.5,
+  "y": 326.5,
+  "white": 0.811,
+  "softness": 0.89,
+  "halation": 0.83,
+  "grain": 0.54,
+  "slates": [
+    {
+      "id": 49,
+      "first": 1677,
+      "last": 1752,
+      "opacity": [
+        [
+          1677,
+          0.158
+        ],
+        [
+          1678,
+          0.342
+        ],
+        [
+          1679,
+          0.526
+        ],
+        [
+          1680,
+          0.722
+        ],
+        [
+          1681,
+          0.934
+        ],
+        [
+          1683,
+          0.985
+        ],
+        [
+          1684,
+          1
+        ],
+        [
+          1736,
+          1
+        ],
+        [
+          1739,
+          0.959
+        ],
+        [
+          1742,
+          0.844
+        ],
+        [
+          1744,
+          0.708
+        ],
+        [
+          1746,
+          0.51
+        ],
+        [
+          1748,
+          0.294
+        ],
+        [
+          1750,
+          0.128
+        ],
+        [
+          1752,
+          0.023
+        ]
+      ],
+      "zoom": [
+        [
+          1677,
+          0.97723
+        ],
+        [
+          1707,
+          1.0
+        ],
+        [
+          1752,
+          1.034155
+        ]
+      ],
+      "layers": [
+        {
+          "name": "49_With",
+          "x": 689,
+          "y": 224,
+          "width": 60.6,
+          "height": 22.7,
+          "opacity": 0.933,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "49_With.svg",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "49_Render_Network",
+          "x": 232,
+          "y": 331,
+          "width": 310,
+          "height": 39.6,
+          "opacity": 1.0,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "49_Render_Network.svg",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "rule_1",
+          "x": 611.5,
+          "y": 321.6,
+          "width": 0.744,
+          "height": 55.9,
+          "opacity": 0.747,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "49_Adobe",
+          "x": 676.5,
+          "y": 311.5,
+          "width": 90,
+          "height": 80.1,
+          "opacity": 1.0,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "49_Adobe.svg",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "rule_2",
+          "x": 834.3,
+          "y": 321.6,
+          "width": 0.744,
+          "height": 55.9,
+          "opacity": 0.747,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "49_Runway",
+          "x": 949.4,
+          "y": 332.5,
+          "width": 182.8,
+          "height": 42.2,
+          "opacity": 1.0,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "49_Runway.svg",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "first": 1753,
+      "last": 1834,
+      "opacity": [
+        [
+          1753,
+          0.037
+        ],
+        [
+          1755,
+          0.126
+        ],
+        [
+          1757,
+          0.312
+        ],
+        [
+          1759,
+          0.505
+        ],
+        [
+          1761,
+          0.719
+        ],
+        [
+          1764,
+          0.89
+        ],
+        [
+          1767,
+          0.985
+        ],
+        [
+          1769,
+          1
+        ],
+        [
+          1819,
+          1
+        ],
+        [
+          1822,
+          0.917
+        ],
+        [
+          1825,
+          0.745
+        ],
+        [
+          1827,
+          0.552
+        ],
+        [
+          1829,
+          0.33
+        ],
+        [
+          1831,
+          0.165
+        ],
+        [
+          1834,
+          0.002
+        ]
+      ],
+      "zoom": [
+        [
+          1753,
+          0.962805
+        ],
+        [
+          1796,
+          1.0
+        ],
+        [
+          1834,
+          1.03287
+        ]
+      ],
+      "layers": [
+        {
+          "name": "50_In_partnership",
+          "x": 612,
+          "y": 90.6,
+          "width": 222.6,
+          "height": 23.4,
+          "opacity": 0.94,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "50_In_partnership.svg",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "50_Smode",
+          "x": 433,
+          "y": 188.1,
+          "width": 183.2,
+          "height": 48.6,
+          "opacity": 1.0,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "50_Smode.svg",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "rule_1",
+          "x": 726.2,
+          "y": 184.4,
+          "width": 0.744,
+          "height": 60.5,
+          "opacity": 0.747,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "50_17mars",
+          "x": 837.1,
+          "y": 189.7,
+          "width": 211.3,
+          "height": 43.1,
+          "opacity": 1.0,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "50_17mars.svg",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "50_UMD",
+          "x": 338,
+          "y": 332.5,
+          "width": 136,
+          "height": 67.6,
+          "opacity": 1.0,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "50_UMD.svg",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "rule_2",
+          "x": 574.4,
+          "y": 326.1,
+          "width": 0.744,
+          "height": 61.3,
+          "opacity": 0.747,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "50_Studio_River",
+          "x": 684,
+          "y": 303.8,
+          "width": 88.8,
+          "height": 119.8,
+          "opacity": 1.0,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "50_Studio_River.svg",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "rule_3",
+          "x": 877.7,
+          "y": 326.1,
+          "width": 0.744,
+          "height": 61.3,
+          "opacity": 0.747,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "50_GMK",
+          "x": 1001.5,
+          "y": 314.6,
+          "width": 107.7,
+          "height": 84.4,
+          "opacity": 1.0,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "50_GMK.svg",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "50_Brave",
+          "x": 640.3,
+          "y": 495.4,
+          "width": 173.3,
+          "height": 56.1,
+          "opacity": 1.0,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "50_Brave.svg",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "first": 1835,
+      "last": 1915,
+      "opacity": [
+        [
+          1835,
+          0.043
+        ],
+        [
+          1837,
+          0.159
+        ],
+        [
+          1839,
+          0.32
+        ],
+        [
+          1841,
+          0.56
+        ],
+        [
+          1843,
+          0.731
+        ],
+        [
+          1846,
+          0.918
+        ],
+        [
+          1850,
+          1
+        ],
+        [
+          1899,
+          1
+        ],
+        [
+          1902,
+          0.947
+        ],
+        [
+          1905,
+          0.835
+        ],
+        [
+          1908,
+          0.629
+        ],
+        [
+          1910,
+          0.39
+        ],
+        [
+          1912,
+          0.201
+        ],
+        [
+          1915,
+          0.03
+        ]
+      ],
+      "zoom": [
+        [
+          1835,
+          0.96983
+        ],
+        [
+          1870,
+          1.0
+        ],
+        [
+          1915,
+          1.03879
+        ]
+      ],
+      "layers": [
+        {
+          "name": "51_With_support",
+          "x": 613,
+          "y": 152.4,
+          "width": 226,
+          "height": 23.21,
+          "opacity": 0.927,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "51_With_support.svg",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "51_Motionographer",
+          "x": 247.4,
+          "y": 275,
+          "width": 278,
+          "height": 38.1,
+          "opacity": 1.0,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "51_Motionographer.svg",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "rule_1",
+          "x": 585.8,
+          "y": 257,
+          "width": 0.744,
+          "height": 60.3,
+          "opacity": 0.747,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "51_Stash",
+          "x": 639.5,
+          "y": 268,
+          "width": 182.5,
+          "height": 38.2,
+          "opacity": 1.0,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "51_Stash.svg",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "rule_2",
+          "x": 861.6,
+          "y": 257,
+          "width": 0.744,
+          "height": 60.3,
+          "opacity": 0.747,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "51_Aescripts",
+          "x": 920.7,
+          "y": 276.7,
+          "width": 274.8,
+          "height": 30.39,
+          "opacity": 1.0,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "51_Aescripts.svg",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "51_Club",
+          "x": 339.3,
+          "y": 387.4,
+          "width": 173.1,
+          "height": 64.4,
+          "opacity": 1.0,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "51_Club.svg",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "rule_3",
+          "x": 587.6,
+          "y": 397.8,
+          "width": 0.744,
+          "height": 60.8,
+          "opacity": 0.747,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "51_Names",
+          "x": 686.36,
+          "y": 378.03,
+          "width": 89.11,
+          "height": 95.56,
+          "opacity": 1.0,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "51_Names.svg",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "rule_4",
+          "x": 863.3,
+          "y": 397.8,
+          "width": 0.744,
+          "height": 60.8,
+          "opacity": 0.747,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        },
+        {
+          "name": "51_VA",
+          "x": 925.6,
+          "y": 386.1,
+          "width": 156.6,
+          "height": 72.1,
+          "opacity": 1.0,
+          "rotation": 0.0,
+          "visible": true,
+          "file": "51_VA.svg",
+          "dx": [],
+          "dy": [],
+          "magnification": [],
+          "opacity_keys": []
+        }
+      ]
+    }
+  ]
+}

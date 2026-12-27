@@ -1,0 +1,395 @@
+{
+ "shot": "43",
+ "file": "scenes/43.blend",
+ "size": 1037447,
+ "scene": "43  •  火炬灯箱",
+ "timeline": [
+  1,
+  14
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 51,
+ "camera": "CAM  •  43  •  火炬灯箱",
+ "objects": 845,
+ "by_type": {
+  "CAMERA": 1,
+  "EMPTY": 84,
+  "LIGHT": 23,
+  "MESH": 621,
+  "CURVE": 111,
+  "FONT": 5
+ },
+ "parented": 805,
+ "actions": 138,
+ "curves": 385,
+ "keyframes": 3559,
+ "mesh_data": 242,
+ "shape_keys": 0,
+ "vertices": 57924,
+ "polygons": 35690,
+ "placed_polygons": 66438,
+ "materials": [
+  "05_Atlas",
+  "07_Lady",
+  "08_Proof",
+  "09_Supra",
+  "10_Store",
+  "11_Twelve",
+  "12_Pollen",
+  "Actuator reflector",
+  "Alloy",
+  "Aluminium",
+  "Black paint",
+  "Cable way",
+  "Cast iron",
+  "Dim type",
+  "Finned casting",
+  "Flicker",
+  "Forged iron",
+  "Galvanised steel",
+  "Ground case",
+  "Lantern trim 0",
+  "Lantern trim 1",
+  "Lantern trim 2",
+  "Lantern trim 3",
+  "Lantern trim 4",
+  "Louver",
+  "Off Louver",
+  "Office lamp 0",
+  "Office lamp 1",
+  "Office lamp 2",
+  "Office lamp 3",
+  "Office lamp 4",
+  "Paper",
+  "Reflection  Distant strip",
+  "Reflection  Lamp rim",
+  "Retroreflective",
+  "Rubber",
+  "Screen ink",
+  "Stainless edge",
+  "Sticker",
+  "Tar sticker",
+  "Test white",
+  "White",
+  "Wire",
+  "Zinc coat"
+ ],
+ "assets": [
+  {
+   "name": "Fira Sans Bold",
+   "kind": "font",
+   "file": "FiraSans-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Heavy",
+   "kind": "font",
+   "file": "FiraSans-Heavy.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "05_Atlas.png",
+   "kind": "image",
+   "file": "05_Atlas.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "07_Lady.png",
+   "kind": "image",
+   "file": "07_Lady.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "08_Proof.png",
+   "kind": "image",
+   "file": "08_Proof.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "09_Supra.png",
+   "kind": "image",
+   "file": "09_Supra.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "10_Store.png",
+   "kind": "image",
+   "file": "10_Store.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "11_Twelve.png",
+   "kind": "image",
+   "file": "11_Twelve.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "12_Pollen.png",
+   "kind": "image",
+   "file": "12_Pollen.png",
+   "packed": true,
+   "ok": true
+  }
+ ],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 1
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 10
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 23
+  },
+  {
+   "name": "01    ·    立杆与滑动轴承",
+   "count": 483
+  },
+  {
+   "name": "02    ·    垃圾桶与反光纸片",
+   "count": 153
+  },
+  {
+   "name": "03    ·    路灯反射与光带",
+   "count": 2
+  },
+  {
+   "name": "04    ·    隔街窗口与景深",
+   "count": 173
+  }
+ ],
+ "anchors": [
+  "Programmable crossing   /   火炬组",
+  "Electrical switch unit   /   信号箱",
+  "Blades   /   街牌",
+  "Driver module",
+  "Driver module.001",
+  "Driver module.002",
+  "Driver module.003",
+  "Support 00  /  联动连杆",
+  "Support 01  /  联动连杆",
+  "Support 02  /  联动连杆",
+  "Support 03  /  联动连杆",
+  "Support 04  /  联动连杆",
+  "Support 05  /  联动连杆",
+  "Head   •   01   /   滑架",
+  "Bearing 00   /   回转轴",
+  "Lantern 00   /   防雨外壳",
+  "LED array   /   第 1 块",
+  "Head   •   02   /   滑架",
+  "Bearing 01   /   回转轴",
+  "Lantern 01   /   防雨外壳",
+  "LED array   /   第 2 块",
+  "Head   •   03   /   滑架",
+  "Bearing 02   /   回转轴",
+  "Lantern 02   /   防雨外壳",
+  "LED array   /   第 3 块",
+  "Head   •   04   /   滑架",
+  "Bearing 03   /   回转轴",
+  "Lantern 03   /   防雨外壳",
+  "LED array   /   第 4 块",
+  "Head   •   05   /   滑架",
+  "Bearing 04   /   回转轴",
+  "Lantern 04   /   防雨外壳",
+  "LED array   /   第 5 块",
+  "Dustbin  /  不锈钢垃圾筒",
+  "Distant focal plane   /   虚焦灯光",
+  "Nested carriage  01",
+  "Nested carriage  02",
+  "Nested carriage  03",
+  "Nested carriage  04"
+ ],
+ "fx": [
+  {
+   "name": "Mist",
+   "parent": null,
+   "settings": {
+    "fx_type": "sky",
+    "screen_space": 1,
+    "w": 0.747,
+    "h": 0.916,
+    "hot": 0.311,
+    "cold": 0.024,
+    "spread": 0.219,
+    "seed": 65,
+    "amount": 0.941,
+    "near": 6.597,
+    "fall": 2.116,
+    "bokeh": 0.0058,
+    "speed": 0.133,
+    "use_coverage": 1
+   }
+  },
+  {
+   "name": "Diffused background",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "screen_space": 1,
+    "w": 0.204,
+    "h": 0.101,
+    "white": 0.691,
+    "depth": 7.3,
+    "softness": 0.3,
+    "occlusion": 1.0,
+    "speed": 0.17,
+    "spread": 0.284,
+    "seed": 183,
+    "amount": 0.3096593916416168
+   }
+  },
+  {
+   "name": "Diffused background.001",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "screen_space": 1,
+    "w": 0.204,
+    "h": 0.101,
+    "white": 0.691,
+    "depth": 7.3,
+    "softness": 0.3,
+    "occlusion": 1.0,
+    "speed": 0.17,
+    "spread": 0.284,
+    "seed": 184,
+    "amount": 0.3096593916416168
+   }
+  },
+  {
+   "name": "Diffused background.002",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "screen_space": 1,
+    "w": 0.204,
+    "h": 0.101,
+    "white": 0.691,
+    "depth": 7.3,
+    "softness": 0.3,
+    "occlusion": 1.0,
+    "speed": 0.17,
+    "spread": 0.284,
+    "seed": 185,
+    "amount": 0.3096593916416168
+   }
+  },
+  {
+   "name": "Diffused background.003",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "screen_space": 1,
+    "w": 0.204,
+    "h": 0.101,
+    "white": 0.691,
+    "depth": 7.3,
+    "softness": 0.3,
+    "occlusion": 1.0,
+    "speed": 0.17,
+    "spread": 0.284,
+    "seed": 186,
+    "amount": 0.3096593916416168
+   }
+  },
+  {
+   "name": "Lacquer • edge",
+   "parent": "Electrical switch unit   /   信号箱",
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.058,
+    "amount": 0.377
+   }
+  },
+  {
+   "name": "Blade • flare",
+   "parent": "Blades   /   街牌",
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.071,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Cabinet • rim",
+   "parent": "Electrical switch unit   /   信号箱",
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.077,
+    "amount": 0.2815830111503601
+   }
+  },
+  {
+   "name": "Storefront diffusion",
+   "parent": null,
+   "settings": {
+    "fx_type": "diffusion",
+    "screen_space": 1,
+    "threshold": 0.517,
+    "soft": 0.163,
+    "radius": 0.00143,
+    "halo": 0.194,
+    "flare": 0.01,
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "Vertical sample • drag",
+   "parent": null,
+   "settings": {
+    "fx_type": "scanline",
+    "screen_space": 1,
+    "w": 0.196,
+    "h": 0.553,
+    "seed": 128,
+    "burn": 1.491,
+    "span": 1.063,
+    "amount": 0.9160000085830688
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 1480,
+  "source_last": 1493,
+  "timeline_info": "首帧为样片第 1480 帧（从零计）。时长 14 帧。",
+  "exposure": -0.617,
+  "haze": 0.0,
+  "grain": 0.883,
+  "glare": 0.887,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.551,
+  "vignette": 0.243
+ },
+ "view_frame": 8,
+ "markers": [
+  {
+   "f": 1,
+   "name": "Lock the masks"
+  },
+  {
+   "f": 5,
+   "name": "Rail engages"
+  },
+  {
+   "f": 12,
+   "name": "Smear"
+  }
+ ]
+}

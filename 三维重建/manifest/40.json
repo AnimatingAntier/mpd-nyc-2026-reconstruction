@@ -1,0 +1,953 @@
+{
+ "shot": "40",
+ "file": "scenes/40.blend",
+ "size": 648613,
+ "scene": "40  •  屋顶追光",
+ "timeline": [
+  1,
+  69
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 47,
+ "camera": "CAM  •  40  •  屋顶追光",
+ "objects": 2766,
+ "by_type": {
+  "CAMERA": 1,
+  "MESH": 2041,
+  "EMPTY": 629,
+  "LIGHT": 46,
+  "CURVE": 49
+ },
+ "parented": 2693,
+ "actions": 94,
+ "curves": 226,
+ "keyframes": 2573,
+ "mesh_data": 254,
+ "shape_keys": 0,
+ "vertices": 36003,
+ "polygons": 31984,
+ "placed_polygons": 144548,
+ "materials": [
+  "Alloy",
+  "Aluminium",
+  "Aperture",
+  "Bitumen",
+  "Black paint",
+  "Cast iron",
+  "Cover light",
+  "Dark glass",
+  "Elbow porcelain",
+  "Finned casting",
+  "Gray boiler plate",
+  "Neon bar",
+  "Pilot",
+  "Radome",
+  "Receiver",
+  "Reflection  Barrel rim",
+  "Reflection  Leak",
+  "Reflection  Reservoir",
+  "Reflection  Wet wall",
+  "Salt",
+  "Sealed zinc",
+  "Spalled stone",
+  "Stainless edge",
+  "Stamped",
+  "Steel",
+  "Terra",
+  "Vanished",
+  "Wet cedar0",
+  "Wet cedar1",
+  "Wet cedar2",
+  "Wet cedar3",
+  "Wire",
+  "Zinc coat"
+ ],
+ "assets": [],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 8
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 53
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 46
+  },
+  {
+   "name": "10    ·    东侧水塔",
+   "count": 411
+  },
+  {
+   "name": "11    ·    西侧水塔",
+   "count": 358
+  },
+  {
+   "name": "12    ·    第三座水塔",
+   "count": 350
+  },
+  {
+   "name": "13    ·    机房与双联压缩机",
+   "count": 260
+  },
+  {
+   "name": "14    ·    天窗与排气竖井",
+   "count": 328
+  },
+  {
+   "name": "15    ·    近景井口",
+   "count": 44
+  },
+  {
+   "name": "16    ·    天际线竖招牌",
+   "count": 22
+  },
+  {
+   "name": "17    ·    下方屋面与电缆",
+   "count": 88
+  },
+  {
+   "name": "20    ·    探照灯一号",
+   "count": 266
+  },
+  {
+   "name": "21    ·    探照灯二号",
+   "count": 266
+  },
+  {
+   "name": "22    ·    探照灯三号",
+   "count": 266
+  }
+ ],
+ "anchors": [
+  "A2    /    Flight",
+  "B    /    Flight",
+  "C    /    Flight",
+  "East tank",
+  "West tank",
+  "Third tank",
+  "VHF",
+  "Machine room",
+  "Compressor",
+  "Rotor",
+  "Rotor.001",
+  "接收天线   /   mast",
+  "Dish · 独立偏航",
+  "Skylight",
+  "Lower level",
+  "前景女儿墙",
+  "Drainage",
+  "Overflow",
+  "STR_LAB",
+  "Service arm",
+  "Service arm.001",
+  "Roof deck",
+  "Shadow deck",
+  "Bank   /   姿态",
+  "L   /   无刷电机",
+  "Bearing.019",
+  "Manhole / 铸铁井盖",
+  "Rotor.002",
+  "Heart   /   无刷电机",
+  "Bearing.020",
+  "Manhole / 铸铁井盖.001",
+  "Rotor.003",
+  "R   /   无刷电机",
+  "Bearing.021",
+  "Manhole / 铸铁井盖.002",
+  "Rotor.004",
+  "Beacon   /   灯头追踪",
+  "Aim A2",
+  "Lens    /    base",
+  "Bank   /   姿态.001",
+  "L   /   无刷电机.001",
+  "Bearing.022",
+  "Manhole / 铸铁井盖.003",
+  "Rotor.005",
+  "Heart   /   无刷电机.001",
+  "Bearing.023",
+  "Manhole / 铸铁井盖.004",
+  "Rotor.006",
+  "R   /   无刷电机.001",
+  "Bearing.024",
+  "Manhole / 铸铁井盖.005",
+  "Rotor.007",
+  "Beacon   /   灯头追踪.001",
+  "Aim B",
+  "Lens    /    base.001",
+  "Bank   /   姿态.002",
+  "L   /   无刷电机.002",
+  "Bearing.025",
+  "Manhole / 铸铁井盖.006",
+  "Rotor.008",
+  "Heart   /   无刷电机.002",
+  "Bearing.026",
+  "Manhole / 铸铁井盖.007",
+  "Rotor.009",
+  "R   /   无刷电机.002",
+  "Bearing.027",
+  "Manhole / 铸铁井盖.008",
+  "Rotor.010",
+  "Beacon   /   灯头追踪.002",
+  "Aim C",
+  "Lens    /    base.002"
+ ],
+ "fx": [
+  {
+   "name": "High wisps",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 11.761,
+    "h": 3.013,
+    "angle": -26.0,
+    "amount": 0.10450000315904617,
+    "seed": 511,
+    "spread": 0.481,
+    "occlusion": 0.966,
+    "speed": 0.173,
+    "white": 0.594
+   }
+  },
+  {
+   "name": "West light",
+   "parent": null,
+   "settings": {
+    "fx_type": "rooffog",
+    "screen_space": 1,
+    "w": 0.553,
+    "h": 1.081,
+    "near": 27.573129653930664,
+    "far": 62.90670394897461,
+    "density": 0.0317,
+    "floor": 0.049,
+    "ceiling": 1.237,
+    "darken": 0.883,
+    "structure": 0.126,
+    "disturb": 0.02,
+    "brightness": 0.678,
+    "cloud_pitch": 0.01,
+    "front": 0.281,
+    "shadow_air": 0.116,
+    "cloud_speed": 0.761,
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "Aerial perspective",
+   "parent": null,
+   "settings": {
+    "fx_type": "diffusion",
+    "screen_space": 1,
+    "radius": 0.00106,
+    "soft": 0.221,
+    "threshold": 0.417,
+    "flare": 0.019,
+    "halo": 0.157,
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "Light cone A2",
+   "parent": "Lens    /    base",
+   "settings": {
+    "fx_type": "shaft",
+    "radius": 0.061,
+    "slope": 0.157,
+    "soft": 0.347,
+    "reach": 7.941,
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "amount": 0.26678621768951416
+   }
+  },
+  {
+   "name": "Trail A2",
+   "parent": "A2    /    Flight",
+   "settings": {
+    "fx_type": "roof_plume",
+    "slot": 1,
+    "amount": 1.0,
+    "light": 0.687,
+    "density": 7.7,
+    "detail": 0.691
+   }
+  },
+  {
+   "name": "Steam port 1",
+   "parent": "L   /   无刷电机",
+   "settings": {
+    "fx_type": "roof_jet",
+    "slot": 1,
+    "radius": 0.151,
+    "chaos": 0.741,
+    "amount": 0.3490000069141388,
+    "vx": 0.0,
+    "vy": 0.719,
+    "vz": 1.117
+   }
+  },
+  {
+   "name": "Steam port 2",
+   "parent": "Heart   /   无刷电机",
+   "settings": {
+    "fx_type": "roof_jet",
+    "slot": 1,
+    "radius": 0.151,
+    "chaos": 0.741,
+    "amount": 0.3490000069141388,
+    "vx": 0.7932792698665458,
+    "vy": -0.3594999999999998,
+    "vz": 1.291
+   }
+  },
+  {
+   "name": "Steam port 3",
+   "parent": "R   /   无刷电机",
+   "settings": {
+    "fx_type": "roof_jet",
+    "slot": 1,
+    "radius": 0.151,
+    "chaos": 0.741,
+    "amount": 0.3490000069141388,
+    "vx": -0.7932792698665457,
+    "vy": -0.3595000000000003,
+    "vz": 1.4649999999999999
+   }
+  },
+  {
+   "name": "Light cone B",
+   "parent": "Lens    /    base.001",
+   "settings": {
+    "fx_type": "shaft",
+    "radius": 0.061,
+    "slope": 0.182,
+    "soft": 0.347,
+    "reach": 5.717,
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "amount": 0.014575372450053692
+   }
+  },
+  {
+   "name": "Trail B",
+   "parent": "B    /    Flight",
+   "settings": {
+    "fx_type": "roof_plume",
+    "slot": 2,
+    "amount": 1.0,
+    "light": 0.757,
+    "density": 11.614,
+    "detail": 0.691
+   }
+  },
+  {
+   "name": "Steam port 1.001",
+   "parent": "L   /   无刷电机.001",
+   "settings": {
+    "fx_type": "roof_jet",
+    "slot": 2,
+    "radius": 0.151,
+    "chaos": 0.741,
+    "amount": 0.0,
+    "vx": 0.0,
+    "vy": 0.719,
+    "vz": 1.117
+   }
+  },
+  {
+   "name": "Steam port 2.001",
+   "parent": "Heart   /   无刷电机.001",
+   "settings": {
+    "fx_type": "roof_jet",
+    "slot": 2,
+    "radius": 0.151,
+    "chaos": 0.741,
+    "amount": 0.0,
+    "vx": 0.7932792698665458,
+    "vy": -0.3594999999999998,
+    "vz": 1.291
+   }
+  },
+  {
+   "name": "Steam port 3.001",
+   "parent": "R   /   无刷电机.001",
+   "settings": {
+    "fx_type": "roof_jet",
+    "slot": 2,
+    "radius": 0.151,
+    "chaos": 0.741,
+    "amount": 0.0,
+    "vx": -0.7932792698665457,
+    "vy": -0.3595000000000003,
+    "vz": 1.4649999999999999
+   }
+  },
+  {
+   "name": "Light cone C",
+   "parent": "Lens    /    base.002",
+   "settings": {
+    "fx_type": "shaft",
+    "radius": 0.061,
+    "slope": 0.182,
+    "soft": 0.347,
+    "reach": 4.937,
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "amount": 0.018550587818026543
+   }
+  },
+  {
+   "name": "Trail C",
+   "parent": "C    /    Flight",
+   "settings": {
+    "fx_type": "roof_plume",
+    "slot": 3,
+    "amount": 1.0,
+    "light": 0.637,
+    "density": 8.13,
+    "detail": 0.691
+   }
+  },
+  {
+   "name": "Steam port 1.002",
+   "parent": "L   /   无刷电机.002",
+   "settings": {
+    "fx_type": "roof_jet",
+    "slot": 3,
+    "radius": 0.151,
+    "chaos": 0.741,
+    "amount": 0.2588163912296295,
+    "vx": 0.0,
+    "vy": 0.719,
+    "vz": 1.117
+   }
+  },
+  {
+   "name": "Steam port 2.002",
+   "parent": "Heart   /   无刷电机.002",
+   "settings": {
+    "fx_type": "roof_jet",
+    "slot": 3,
+    "radius": 0.151,
+    "chaos": 0.741,
+    "amount": 0.2588163912296295,
+    "vx": 0.7932792698665458,
+    "vy": -0.3594999999999998,
+    "vz": 1.291
+   }
+  },
+  {
+   "name": "Steam port 3.002",
+   "parent": "R   /   无刷电机.002",
+   "settings": {
+    "fx_type": "roof_jet",
+    "slot": 3,
+    "radius": 0.151,
+    "chaos": 0.741,
+    "amount": 0.2588163912296295,
+    "vx": -0.7932792698665457,
+    "vy": -0.3595000000000003,
+    "vz": 1.4649999999999999
+   }
+  },
+  {
+   "name": "Saad Moosaje",
+   "parent": null,
+   "settings": {
+    "fx_type": "credit",
+    "screen_space": 1,
+    "name_a": "SAAD",
+    "name_b": "MOOSAJE",
+    "font_h": 0.02021,
+    "aspect": 0.704,
+    "tracking": 0.148,
+    "gap_gain": 1.96,
+    "jitter": 0.773,
+    "reach": 0.694,
+    "glitch": 0.0,
+    "amount": 0.961
+   }
+  },
+  {
+   "name": "EAST 01 / AIR INTK",
+   "parent": "Compressor",
+   "settings": {
+    "fx_type": "beacon",
+    "ink": 2,
+    "width": 0.022,
+    "label": "//",
+    "mode": 4,
+    "above": 0,
+    "amount": 0.897
+   }
+  },
+  {
+   "name": "EAST 02 / AIR INLET",
+   "parent": "Compressor",
+   "settings": {
+    "fx_type": "beacon",
+    "ink": 2,
+    "width": 0.031,
+    "label": "WND/TNR\n//003",
+    "mode": 3,
+    "above": 1,
+    "amount": 0.897
+   }
+  },
+  {
+   "name": "EAST 03 / DISH",
+   "parent": "接收天线   /   mast",
+   "settings": {
+    "fx_type": "beacon",
+    "ink": 1,
+    "width": 0.028,
+    "label": "ROOF\nAERIAL",
+    "mode": 0,
+    "above": 0,
+    "amount": 0.897
+   }
+  },
+  {
+   "name": "EAST 04 / DISH",
+   "parent": "接收天线   /   mast",
+   "settings": {
+    "fx_type": "beacon",
+    "ink": 1,
+    "width": 0.03,
+    "label": "",
+    "mode": 5,
+    "above": 0,
+    "amount": 0.897
+   }
+  },
+  {
+   "name": "EAST 05 / CHIM",
+   "parent": "Skylight",
+   "settings": {
+    "fx_type": "beacon",
+    "ink": 2,
+    "width": 0.034,
+    "label": "",
+    "mode": 0,
+    "above": 0,
+    "amount": 0.897,
+    "flash": 0.0
+   }
+  },
+  {
+   "name": "EAST 06 / CHIM",
+   "parent": "Skylight",
+   "settings": {
+    "fx_type": "beacon",
+    "ink": 1,
+    "width": 0.023,
+    "label": "ROOF_\n_/OX",
+    "mode": 3,
+    "above": 0,
+    "amount": 0.897
+   }
+  },
+  {
+   "name": "EAST 07 / CHIM",
+   "parent": "Skylight",
+   "settings": {
+    "fx_type": "beacon",
+    "ink": 1,
+    "width": 0.0171,
+    "label": "",
+    "mode": 5,
+    "above": 0,
+    "amount": 0.44850000739097595
+   }
+  },
+  {
+   "name": "EAST 08 / FRAME",
+   "parent": "Skylight",
+   "settings": {
+    "fx_type": "beacon",
+    "ink": 1,
+    "width": 0.019,
+    "label": "",
+    "mode": 2,
+    "above": 0,
+    "amount": 0.897,
+    "flash": 0.0
+   }
+  },
+  {
+   "name": "EAST 09 / TANK",
+   "parent": "East tank",
+   "settings": {
+    "fx_type": "beacon",
+    "ink": 1,
+    "width": 0.021,
+    "label": "",
+    "mode": 3,
+    "above": 0,
+    "amount": 0.897,
+    "flash": 0.0
+   }
+  },
+  {
+   "name": "Link • lead",
+   "parent": "EAST 05 / CHIM",
+   "settings": {
+    "fx_type": "route",
+    "amount": 1.0,
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "arrow": 0,
+    "travel": 1.0,
+    "pip": 2,
+    "gain": 1.209
+   }
+  },
+  {
+   "name": "Link • vents",
+   "parent": "EAST 08 / FRAME",
+   "settings": {
+    "fx_type": "route",
+    "amount": 1.0,
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "arrow": 0,
+    "travel": 1.0,
+    "pip": 2,
+    "gain": 1.209
+   }
+  },
+  {
+   "name": "Link • water",
+   "parent": "EAST 09 / TANK",
+   "settings": {
+    "fx_type": "route",
+    "amount": 1.0,
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "arrow": 0,
+    "travel": 1.0,
+    "pip": 1,
+    "gain": 1.209
+   }
+  },
+  {
+   "name": "Tick",
+   "parent": "East tank",
+   "settings": {
+    "fx_type": "readout",
+    "label": "—",
+    "size": 22.37,
+    "ink": 0,
+    "amount": 0.817
+   }
+  },
+  {
+   "name": "Tick.001",
+   "parent": "East tank",
+   "settings": {
+    "fx_type": "readout",
+    "label": "—",
+    "size": 22.37,
+    "ink": 0,
+    "amount": 0.817
+   }
+  },
+  {
+   "name": "Tick.002",
+   "parent": "East tank",
+   "settings": {
+    "fx_type": "readout",
+    "label": "—",
+    "size": 22.37,
+    "ink": 0,
+    "amount": 0.817
+   }
+  },
+  {
+   "name": "Tick.003",
+   "parent": "East tank",
+   "settings": {
+    "fx_type": "readout",
+    "label": "—",
+    "size": 22.37,
+    "ink": 0,
+    "amount": 0.817
+   }
+  },
+  {
+   "name": "EAST • mosaic",
+   "parent": "East tank",
+   "settings": {
+    "fx_type": "mosaic",
+    "w": 1.093,
+    "h": 1.073,
+    "step": 0.151,
+    "tip": 0.931,
+    "seed": 17,
+    "angle": 0.0,
+    "gain": 0.861,
+    "amount": 0.328194797039032,
+    "scroll": 0.33446094393730164
+   }
+  },
+  {
+   "name": "WEST • mosaic",
+   "parent": "Third tank",
+   "settings": {
+    "fx_type": "mosaic",
+    "w": 1.087,
+    "h": 1.076,
+    "step": 0.143,
+    "seed": 149,
+    "angle": 3.115,
+    "gain": 0.981,
+    "amount": 0.1696608066558838
+   }
+  },
+  {
+   "name": "WEST 01 / CLNT",
+   "parent": "Third tank",
+   "settings": {
+    "fx_type": "beacon",
+    "ink": 2,
+    "width": 0.023,
+    "label": "",
+    "mode": 6,
+    "above": 0,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "WEST 02 / VENT",
+   "parent": "Third tank",
+   "settings": {
+    "fx_type": "beacon",
+    "ink": 2,
+    "width": 0.034,
+    "label": "",
+    "mode": 2,
+    "above": 0,
+    "amount": 0.897
+   }
+  },
+  {
+   "name": "WEST 03 / TOP",
+   "parent": "Third tank",
+   "settings": {
+    "fx_type": "beacon",
+    "ink": 2,
+    "width": 0.017,
+    "label": "",
+    "mode": 2,
+    "above": 0,
+    "amount": 0.897,
+    "hollow": 1
+   }
+  },
+  {
+   "name": "WEST 04 / PIPE",
+   "parent": "Drainage",
+   "settings": {
+    "fx_type": "beacon",
+    "ink": 2,
+    "width": 0.026,
+    "label": "",
+    "mode": 1,
+    "above": 0,
+    "amount": 0.0,
+    "flash": 0.0
+   }
+  },
+  {
+   "name": "WEST 05 / MAIN",
+   "parent": null,
+   "settings": {
+    "fx_type": "beacon",
+    "ink": 2,
+    "width": 0.019,
+    "label": "HUB_PR\nHS_NYC",
+    "mode": 2,
+    "above": 0,
+    "amount": 0.0,
+    "hollow": 1
+   }
+  },
+  {
+   "name": "Beam • long",
+   "parent": "EAST 01 / AIR INTK",
+   "settings": {
+    "fx_type": "route",
+    "amount": 1.0,
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "arrow": 0,
+    "travel": 0.3005259335041046,
+    "pip": 1,
+    "gain": 1.209
+   }
+  },
+  {
+   "name": "Beam • short",
+   "parent": "WEST 03 / TOP",
+   "settings": {
+    "fx_type": "route",
+    "amount": 1.0,
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "arrow": 0,
+    "travel": 0.17540743947029114,
+    "pip": 2,
+    "gain": 1.209
+   }
+  },
+  {
+   "name": "Beam • return",
+   "parent": "WEST 05 / MAIN",
+   "settings": {
+    "fx_type": "route",
+    "amount": 0.0,
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "arrow": 0,
+    "travel": 0.0,
+    "pip": 2,
+    "gain": 1.209
+   }
+  },
+  {
+   "name": "Beam • drain",
+   "parent": "WEST 04 / PIPE",
+   "settings": {
+    "fx_type": "route",
+    "amount": 0.0,
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "arrow": 0,
+    "travel": 0.0,
+    "pip": 1,
+    "gain": 1.209
+   }
+  },
+  {
+   "name": "Motion • low",
+   "parent": "Bank   /   姿态",
+   "settings": {
+    "fx_type": "beacon",
+    "ink": 1,
+    "width": 0.014,
+    "mode": 7,
+    "amount": 0.6586399078369141
+   }
+  },
+  {
+   "name": "NEON • bloom",
+   "parent": "STR_LAB",
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.026,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "NEON • ROLL",
+   "parent": "STR_LAB",
+   "settings": {
+    "fx_type": "readout",
+    "label": "///",
+    "size": 14.41,
+    "ink": 0,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "NEON • ROLL.001",
+   "parent": "STR_LAB",
+   "settings": {
+    "fx_type": "readout",
+    "label": "///",
+    "size": 14.41,
+    "ink": 0,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "NEON • ROLL.002",
+   "parent": "STR_LAB",
+   "settings": {
+    "fx_type": "readout",
+    "label": "///",
+    "size": 14.41,
+    "ink": 0,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "NEON • ROLL.003",
+   "parent": "STR_LAB",
+   "settings": {
+    "fx_type": "readout",
+    "label": "///",
+    "size": 14.41,
+    "ink": 0,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "NEON • ROLL.004",
+   "parent": "STR_LAB",
+   "settings": {
+    "fx_type": "readout",
+    "label": "///",
+    "size": 14.41,
+    "ink": 0,
+    "amount": 0.0
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 1365,
+  "source_last": 1433,
+  "timeline_info": "首帧为样片第 1365 帧（从零计）。时长 69 帧。",
+  "exposure": -0.911,
+  "haze": 0.0,
+  "grain": 0.739,
+  "glare": 0.646,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.333,
+  "vignette": 0.221
+ },
+ "view_frame": 39,
+ "markers": [
+  {
+   "f": 1,
+   "name": "拉远"
+  },
+  {
+   "f": 18,
+   "name": "Saad Moosaje"
+  },
+  {
+   "f": 55,
+   "name": "回扫"
+  }
+ ]
+}

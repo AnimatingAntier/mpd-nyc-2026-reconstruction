@@ -1,0 +1,439 @@
+{
+ "shot": "10",
+ "file": "scenes/10.blend",
+ "size": 406844,
+ "scene": "10  •  翻转式灯阵",
+ "timeline": [
+  1,
+  50
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 39,
+ "camera": "CAM  •  10  •  翻转式灯阵",
+ "objects": 2558,
+ "by_type": {
+  "CAMERA": 1,
+  "EMPTY": 208,
+  "LIGHT": 23,
+  "MESH": 2317,
+  "CURVE": 9
+ },
+ "parented": 2497,
+ "actions": 294,
+ "curves": 840,
+ "keyframes": 3171,
+ "mesh_data": 104,
+ "shape_keys": 0,
+ "vertices": 18176,
+ "polygons": 11896,
+ "placed_polygons": 201597,
+ "materials": [
+  "Alloy",
+  "Baffle",
+  "Black paint",
+  "Cast iron",
+  "Chrome",
+  "Dull",
+  "Edge light",
+  "Felt",
+  "Idle lamp",
+  "Lacquer",
+  "Steel",
+  "Trailing edges",
+  "White cells"
+ ],
+ "assets": [],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 1
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 14
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 23
+  },
+  {
+   "name": "01    ·    钢管横梁",
+   "count": 649
+  },
+  {
+   "name": "03    ·    双排三灯与摇臂",
+   "count": 1845
+  },
+  {
+   "name": "05    ·    焦外灯位",
+   "count": 26
+  }
+ ],
+ "anchors": [
+  "Semaphore array   /   同步组",
+  "Pivot set  /   01",
+  "Traffic bar / 横向三灯组 07",
+  "Lamp • 1   /   独立灯头",
+  "Symbol relay    /   图形切换",
+  "Lamp • 2   /   独立灯头",
+  "Symbol relay    /   图形切换.001",
+  "Lamp • 3   /   独立灯头",
+  "Symbol relay    /   图形切换.002",
+  "Traffic bar / 横向三灯组 08",
+  "Lamp • 1   /   独立灯头.001",
+  "Symbol relay    /   图形切换.003",
+  "Lamp • 2   /   独立灯头.001",
+  "Symbol relay    /   图形切换.004",
+  "Lamp • 3   /   独立灯头.001",
+  "Symbol relay    /   图形切换.005",
+  "Pivot set  /   02",
+  "Traffic bar / 横向三灯组 09",
+  "Lamp • 1   /   独立灯头.002",
+  "Symbol relay    /   图形切换.006",
+  "Lamp • 2   /   独立灯头.002",
+  "Symbol relay    /   图形切换.007",
+  "Lamp • 3   /   独立灯头.002",
+  "Symbol relay    /   图形切换.008",
+  "Traffic bar / 横向三灯组 10",
+  "Lamp • 1   /   独立灯头.003",
+  "Symbol relay    /   图形切换.009",
+  "Lamp • 2   /   独立灯头.003",
+  "Symbol relay    /   图形切换.010",
+  "Lamp • 3   /   独立灯头.003",
+  "Symbol relay    /   图形切换.011",
+  "Pivot set  /   03",
+  "Traffic bar / 横向三灯组 11",
+  "Lamp • 1   /   独立灯头.004",
+  "Symbol relay    /   图形切换.012",
+  "Lamp • 2   /   独立灯头.004",
+  "Symbol relay    /   图形切换.013",
+  "Lamp • 3   /   独立灯头.004",
+  "Symbol relay    /   图形切换.014",
+  "Traffic bar / 横向三灯组 12",
+  "Lamp • 1   /   独立灯头.005",
+  "Symbol relay    /   图形切换.015",
+  "Lamp • 2   /   独立灯头.005",
+  "Symbol relay    /   图形切换.016",
+  "Lamp • 3   /   独立灯头.005",
+  "Symbol relay    /   图形切换.017",
+  "Pivot set  /   04",
+  "Traffic bar / 横向三灯组 13",
+  "Lamp • 1   /   独立灯头.006",
+  "Symbol relay    /   图形切换.018",
+  "Lamp • 2   /   独立灯头.006",
+  "Symbol relay    /   图形切换.019",
+  "Lamp • 3   /   独立灯头.006",
+  "Symbol relay    /   图形切换.020",
+  "Traffic bar / 横向三灯组 14",
+  "Lamp • 1   /   独立灯头.007",
+  "Symbol relay    /   图形切换.021",
+  "Lamp • 2   /   独立灯头.007",
+  "Symbol relay    /   图形切换.022",
+  "Lamp • 3   /   独立灯头.007",
+  "Symbol relay    /   图形切换.023",
+  "Pivot set  /   05",
+  "Traffic bar / 横向三灯组 15",
+  "Lamp • 1   /   独立灯头.008",
+  "Symbol relay    /   图形切换.024",
+  "Lamp • 2   /   独立灯头.008",
+  "Symbol relay    /   图形切换.025",
+  "Lamp • 3   /   独立灯头.008",
+  "Symbol relay    /   图形切换.026",
+  "Traffic bar / 横向三灯组 16",
+  "Lamp • 1   /   独立灯头.009",
+  "Symbol relay    /   图形切换.027",
+  "Lamp • 2   /   独立灯头.009",
+  "Symbol relay    /   图形切换.028",
+  "Lamp • 3   /   独立灯头.009",
+  "Symbol relay    /   图形切换.029",
+  "Pivot set  /   06",
+  "Traffic bar / 横向三灯组 16.001",
+  "Lamp • 1   /   独立灯头.010",
+  "Symbol relay    /   图形切换.030",
+  "Lamp • 2   /   独立灯头.010",
+  "Symbol relay    /   图形切换.031",
+  "Lamp • 3   /   独立灯头.010",
+  "Symbol relay    /   图形切换.032",
+  "Traffic bar / 横向三灯组 17",
+  "Lamp • 1   /   独立灯头.011",
+  "Symbol relay    /   图形切换.033",
+  "Lamp • 2   /   独立灯头.011",
+  "Symbol relay    /   图形切换.034",
+  "Lamp • 3   /   独立灯头.011",
+  "Symbol relay    /   图形切换.035",
+  "Traffic bar / 横向三灯组 18",
+  "Lamp • 1   /   独立灯头.012",
+  "Symbol relay    /   图形切换.036",
+  "Lamp • 2   /   独立灯头.012",
+  "Symbol relay    /   图形切换.037",
+  "Lamp • 3   /   独立灯头.012",
+  "Symbol relay    /   图形切换.038",
+  "Pivot set  /   07",
+  "Traffic bar / 横向三灯组 18.001",
+  "Lamp • 1   /   独立灯头.013",
+  "Symbol relay    /   图形切换.039",
+  "Lamp • 2   /   独立灯头.013",
+  "Symbol relay    /   图形切换.040",
+  "Lamp • 3   /   独立灯头.013",
+  "Symbol relay    /   图形切换.041",
+  "Traffic bar / 横向三灯组 19",
+  "Lamp • 1   /   独立灯头.014",
+  "Symbol relay    /   图形切换.042",
+  "Lamp • 2   /   独立灯头.014",
+  "Symbol relay    /   图形切换.043",
+  "Lamp • 3   /   独立灯头.014",
+  "Symbol relay    /   图形切换.044",
+  "Traffic bar / 横向三灯组 20",
+  "Lamp • 1   /   独立灯头.015",
+  "Symbol relay    /   图形切换.045",
+  "Lamp • 2   /   独立灯头.015",
+  "Symbol relay    /   图形切换.046",
+  "Lamp • 3   /   独立灯头.015",
+  "Symbol relay    /   图形切换.047",
+  "Pivot set  /   08",
+  "Traffic bar / 横向三灯组 21",
+  "Lamp • 1   /   独立灯头.016",
+  "Symbol relay    /   图形切换.048",
+  "Lamp • 2   /   独立灯头.016",
+  "Symbol relay    /   图形切换.049",
+  "Lamp • 3   /   独立灯头.016",
+  "Symbol relay    /   图形切换.050",
+  "Traffic bar / 横向三灯组 22",
+  "Lamp • 1   /   独立灯头.017",
+  "Symbol relay    /   图形切换.051",
+  "Lamp • 2   /   独立灯头.017",
+  "Symbol relay    /   图形切换.052",
+  "Lamp • 3   /   独立灯头.017",
+  "Symbol relay    /   图形切换.053",
+  "Pivot set  /   09",
+  "Traffic bar / 横向三灯组 23",
+  "Lamp • 1   /   独立灯头.018",
+  "Symbol relay    /   图形切换.054",
+  "Lamp • 2   /   独立灯头.018",
+  "Symbol relay    /   图形切换.055",
+  "Lamp • 3   /   独立灯头.018",
+  "Symbol relay    /   图形切换.056",
+  "Traffic bar / 横向三灯组 24",
+  "Lamp • 1   /   独立灯头.019",
+  "Symbol relay    /   图形切换.057",
+  "Lamp • 2   /   独立灯头.019",
+  "Symbol relay    /   图形切换.058",
+  "Lamp • 3   /   独立灯头.019",
+  "Symbol relay    /   图形切换.059"
+ ],
+ "fx": [
+  {
+   "name": "Signal horizontal breakup",
+   "parent": "Symbol relay    /   图形切换.016",
+   "settings": {
+    "fx_type": "shred",
+    "w": 0.359,
+    "h": 0.315,
+    "seed": 255,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Signal horizontal breakup.001",
+   "parent": "Symbol relay    /   图形切换.028",
+   "settings": {
+    "fx_type": "shred",
+    "w": 0.359,
+    "h": 0.315,
+    "seed": 257,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Signal horizontal breakup.002",
+   "parent": "Symbol relay    /   图形切换.037",
+   "settings": {
+    "fx_type": "shred",
+    "w": 0.556,
+    "h": 0.315,
+    "seed": 258,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Signal horizontal breakup.003",
+   "parent": "Symbol relay    /   图形切换.046",
+   "settings": {
+    "fx_type": "shred",
+    "w": 0.359,
+    "h": 0.315,
+    "seed": 259,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Upper alias",
+   "parent": null,
+   "settings": {
+    "fx_type": "shred",
+    "w": 0.484,
+    "h": 0.138,
+    "seed": 73,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Smear sweep",
+   "parent": null,
+   "settings": {
+    "fx_type": "ripple",
+    "w": 0.854,
+    "h": 0.409,
+    "seed": 517,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Smear sweep.001",
+   "parent": null,
+   "settings": {
+    "fx_type": "ripple",
+    "w": 0.854,
+    "h": 0.409,
+    "seed": 518,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Backdrop haze",
+   "parent": null,
+   "settings": {
+    "fx_type": "sky",
+    "screen_space": 1,
+    "near": 6.723,
+    "fall": 3.866,
+    "hot": 0.218,
+    "cold": 0.007,
+    "amount": 0.8439671993255615,
+    "seed": 7,
+    "speed": 0.148,
+    "bokeh": 0.00684,
+    "spread": 0.087
+   }
+  },
+  {
+   "name": "Dropout 0",
+   "parent": null,
+   "settings": {
+    "fx_type": "breakup",
+    "screen_space": 1,
+    "w": 0.204,
+    "h": 0.116,
+    "cell": 1.263,
+    "seed": 831,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Dropout 1",
+   "parent": null,
+   "settings": {
+    "fx_type": "breakup",
+    "screen_space": 1,
+    "w": 0.204,
+    "h": 0.116,
+    "cell": 1.263,
+    "seed": 832,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Dropout 2",
+   "parent": null,
+   "settings": {
+    "fx_type": "breakup",
+    "screen_space": 1,
+    "w": 0.176,
+    "h": 0.067,
+    "cell": 1.263,
+    "seed": 833,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Dropout 3",
+   "parent": null,
+   "settings": {
+    "fx_type": "breakup",
+    "screen_space": 1,
+    "w": 0.176,
+    "h": 0.116,
+    "cell": 1.263,
+    "seed": 834,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Partial horizontal failure",
+   "parent": null,
+   "settings": {
+    "fx_type": "breakup",
+    "screen_space": 1,
+    "w": 0.173,
+    "h": 0.102,
+    "cell": 0.812,
+    "seed": 579,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Lens scatter",
+   "parent": null,
+   "settings": {
+    "fx_type": "diffusion",
+    "screen_space": 1,
+    "radius": 0.00153,
+    "soft": 0.371,
+    "halo": 0.163,
+    "flare": 0.053,
+    "amount": 0.916
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 396,
+  "source_last": 445,
+  "timeline_info": "首帧为样片第 396 帧（从零计）。时长 50 帧。",
+  "exposure": -0.6949999928474426,
+  "haze": 0.0,
+  "grain": 0.774,
+  "glare": 0.698,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.31,
+  "vignette": 0.327
+ },
+ "view_frame": 24,
+ "markers": [
+  {
+   "f": 1,
+   "name": "Folded lenses"
+  },
+  {
+   "f": 8,
+   "name": "Hinges"
+  },
+  {
+   "f": 20,
+   "name": "N Y"
+  },
+  {
+   "f": 34,
+   "name": "Relay"
+  },
+  {
+   "f": 43,
+   "name": "Interference"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+  "blender": "https://download.blender.org/branding/blender_logo.svg",
+  "python": "https://www.python.org/static/community_logos/python-logo-generic.svg",
+  "opencv": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original-wordmark.svg",
+  "ffmpeg": "https://upload.wikimedia.org/wikipedia/commons/5/5f/FFmpeg_Logo_new.svg",
+  "numpy": "https://raw.githubusercontent.com/numpy/numpy.org/main/static/images/logo.svg",
+  "opengl": "https://www.khronos.org/assets/images/api_logos/opengl.svg"
+}

@@ -1,0 +1,367 @@
+{
+ "shot": "12",
+ "file": "scenes/12.blend",
+ "size": 517724,
+ "scene": "12  •  篮架追光／正面",
+ "timeline": [
+  1,
+  22
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 41,
+ "camera": "CAM  •  12  •  篮架追光／正面",
+ "objects": 1791,
+ "by_type": {
+  "CAMERA": 1,
+  "EMPTY": 117,
+  "LIGHT": 13,
+  "MESH": 1449,
+  "CURVE": 211
+ },
+ "parented": 1567,
+ "actions": 80,
+ "curves": 192,
+ "keyframes": 1716,
+ "mesh_data": 69,
+ "shape_keys": 0,
+ "vertices": 18664,
+ "polygons": 16958,
+ "placed_polygons": 192676,
+ "materials": [
+  "Alloy",
+  "Arena wall",
+  "Basket leather",
+  "Basket rib",
+  "Black paint",
+  "Border",
+  "Cast iron",
+  "Flood back 00",
+  "Flood back 01",
+  "Flood back 02",
+  "Flood back 03",
+  "Flood rear",
+  "Flood wing -1.0",
+  "Flood wing -1.1",
+  "Flood wing 1.0",
+  "Flood wing 1.1",
+  "Glass rim",
+  "Net",
+  "Net fiber",
+  "Off reflector",
+  "Pitch",
+  "Plexi",
+  "Rib edge",
+  "Scratch",
+  "Steel",
+  "Tracking hardware",
+  "White"
+ ],
+ "assets": [],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 1
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 13
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 13
+  },
+  {
+   "name": "01    ·    篮架",
+   "count": 323
+  },
+  {
+   "name": "02    ·    后置投射灯组",
+   "count": 210
+  },
+  {
+   "name": "03    ·    可转灯翼",
+   "count": 840
+  },
+  {
+   "name": "04    ·    铁丝围栏和架空电缆",
+   "count": 268
+  },
+  {
+   "name": "05    ·    聚焦与投射",
+   "count": 21
+  },
+  {
+   "name": "06    ·    近景灯与轨道",
+   "count": 102
+  }
+ ],
+ "anchors": [
+  "Basket    /   篮架与网袋",
+  "Hairline marks  /  有机玻璃划痕",
+  "Hoop    /   篮圈和篮网",
+  "Rear tower   /   后排",
+  "Light wing   -1     0",
+  "Projector.012",
+  "Projector.013",
+  "Projector.014",
+  "Projector.015",
+  "Projector.016",
+  "Projector.017",
+  "Projector.018",
+  "Projector.019",
+  "Projector.020",
+  "Projector.021",
+  "Projector.022",
+  "Projector.023",
+  "Light wing   -1     1",
+  "Projector.024",
+  "Projector.025",
+  "Projector.026",
+  "Projector.027",
+  "Projector.028",
+  "Projector.029",
+  "Projector.030",
+  "Projector.031",
+  "Projector.032",
+  "Projector.033",
+  "Projector.034",
+  "Projector.035",
+  "Light wing   1     0",
+  "Projector.036",
+  "Projector.037",
+  "Projector.038",
+  "Projector.039",
+  "Projector.040",
+  "Projector.041",
+  "Projector.042",
+  "Projector.043",
+  "Projector.044",
+  "Projector.045",
+  "Projector.046",
+  "Projector.047",
+  "Light wing   1     1",
+  "Projector.048",
+  "Projector.049",
+  "Projector.050",
+  "Projector.051",
+  "Projector.052",
+  "Projector.053",
+  "Projector.054",
+  "Projector.055",
+  "Projector.056",
+  "Projector.057",
+  "Projector.058",
+  "Projector.059",
+  "Access ladder",
+  "Access ladder.001",
+  "Airborne  /  篮球控制",
+  "Ball",
+  "Near lighting rig",
+  "Near lighting rig.001"
+ ],
+ "fx": [
+  {
+   "name": "Light bleed",
+   "parent": "Gimbal 0",
+   "settings": {
+    "fx_type": "ripple",
+    "w": 0.684,
+    "h": 0.324,
+    "seed": 30,
+    "amount": 0.01287199929356575
+   }
+  },
+  {
+   "name": "Light bleed.001",
+   "parent": "Gimbal 1",
+   "settings": {
+    "fx_type": "ripple",
+    "w": 0.684,
+    "h": 0.324,
+    "seed": 31,
+    "amount": 0.01287199929356575
+   }
+  },
+  {
+   "name": "Light bleed.002",
+   "parent": "Gimbal 0.001",
+   "settings": {
+    "fx_type": "ripple",
+    "w": 0.684,
+    "h": 0.324,
+    "seed": 31,
+    "amount": 0.01287199929356575
+   }
+  },
+  {
+   "name": "Light bleed.003",
+   "parent": "Gimbal 1.001",
+   "settings": {
+    "fx_type": "ripple",
+    "w": 0.684,
+    "h": 0.324,
+    "seed": 32,
+    "amount": 0.01287199929356575
+   }
+  },
+  {
+   "name": "Light bleed.004",
+   "parent": "Gimbal 0.002",
+   "settings": {
+    "fx_type": "ripple",
+    "w": 0.684,
+    "h": 0.324,
+    "seed": 32,
+    "amount": 0.01287199929356575
+   }
+  },
+  {
+   "name": "Light bleed.005",
+   "parent": "Gimbal 1.002",
+   "settings": {
+    "fx_type": "ripple",
+    "w": 0.684,
+    "h": 0.324,
+    "seed": 33,
+    "amount": 0.01287199929356575
+   }
+  },
+  {
+   "name": "Light bleed.006",
+   "parent": "Gimbal 0.003",
+   "settings": {
+    "fx_type": "ripple",
+    "w": 0.684,
+    "h": 0.324,
+    "seed": 33,
+    "amount": 0.01287199929356575
+   }
+  },
+  {
+   "name": "Light bleed.007",
+   "parent": "Gimbal 1.003",
+   "settings": {
+    "fx_type": "ripple",
+    "w": 0.684,
+    "h": 0.324,
+    "seed": 34,
+    "amount": 0.01287199929356575
+   }
+  },
+  {
+   "name": "Light scatter",
+   "parent": null,
+   "settings": {
+    "fx_type": "diffusion",
+    "screen_space": 1,
+    "radius": 0.00206,
+    "soft": 0.61,
+    "halo": 0.302,
+    "flare": 0.641,
+    "width": 0.259,
+    "amount": 0.47115179896354675
+   }
+  },
+  {
+   "name": "Hanging dust",
+   "parent": null,
+   "settings": {
+    "fx_type": "sky",
+    "screen_space": 1,
+    "near": 13.918,
+    "fall": 5.991,
+    "hot": 0.137,
+    "cold": 0.026,
+    "spread": 0.237,
+    "speed": 0.464,
+    "bokeh": 0.00117,
+    "amount": 0.537
+   }
+  },
+  {
+   "name": "Dust in the lights",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 6.273,
+    "h": 3.247,
+    "seed": 235,
+    "spread": 0.296,
+    "amount": 0.10914814472198486,
+    "white": 0.781
+   }
+  },
+  {
+   "name": "Pin spot",
+   "parent": "Airborne  /  篮球控制",
+   "settings": {
+    "fx_type": "shaft",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "radius": 0.018,
+    "reach": 2.486,
+    "slope": 0.29,
+    "seed": 61,
+    "soft": 0.745,
+    "amount": 0.609000027179718
+   }
+  },
+  {
+   "name": "Ball tracking",
+   "parent": "Airborne  /  篮球控制",
+   "settings": {
+    "fx_type": "hoop",
+    "amount": 0.7929999828338623,
+    "width": 0.086,
+    "label": "BBALL_NYC"
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 475,
+  "source_last": 496,
+  "timeline_info": "首帧为样片第 475 帧（从零计）。时长 22 帧。",
+  "exposure": -0.8997988700866699,
+  "haze": 0.0,
+  "grain": 0.897,
+  "glare": 1.154,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.117,
+  "vignette": 0.382,
+  "streaks": 0.584
+ },
+ "view_frame": 12,
+ "markers": [
+  {
+   "f": 1,
+   "name": "Rack focus"
+  },
+  {
+   "f": 4,
+   "name": "Acquire"
+  },
+  {
+   "f": 7,
+   "name": "Ignition"
+  },
+  {
+   "f": 10,
+   "name": "Bank A"
+  },
+  {
+   "f": 12,
+   "name": "Bank B"
+  },
+  {
+   "f": 20,
+   "name": "Approach"
+  }
+ ]
+}

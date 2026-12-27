@@ -1,0 +1,801 @@
+{
+ "shot": "37",
+ "file": "scenes/37.blend",
+ "size": 1598432,
+ "scene": "37  •  路牌与流动网格",
+ "timeline": [
+  1,
+  68
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 113,
+ "camera": "相机  /  逆仰与升轨",
+ "objects": 1787,
+ "by_type": {
+  "CAMERA": 1,
+  "EMPTY": 231,
+  "LIGHT": 23,
+  "MESH": 1423,
+  "CURVE": 68,
+  "FONT": 41
+ },
+ "parented": 1766,
+ "actions": 218,
+ "curves": 546,
+ "keyframes": 8090,
+ "mesh_data": 393,
+ "shape_keys": 16,
+ "vertices": 61618,
+ "polygons": 49197,
+ "placed_polygons": 118574,
+ "materials": [
+  "37  ·  L1  •  37  ·  L1  /  漆层 刀锋  /  镍层",
+  "37  ·  L1  •  37  ·  L1  /  漆层 印墨   /   L1",
+  "37  ·  L1  •  37  ·  L1  /  漆层 路漆  /  炭黑",
+  "37  ·  L2  •  37  ·  L2  /  漆层 刀锋  /  镍层",
+  "37  ·  L2  •  37  ·  L2  /  漆层 印墨   /   L2",
+  "37  ·  L2  •  37  ·  L2  /  漆层 路漆  /  炭黑",
+  "37  ·  L3  •  37  ·  L3  /  漆层 刀锋  /  镍层",
+  "37  ·  L3  •  37  ·  L3  /  漆层 印墨   /   L3",
+  "37  ·  L3  •  37  ·  L3  /  漆层 路漆  /  炭黑",
+  "37  ·  L4  •  37  ·  L4  /  漆层 刀锋  /  镍层",
+  "37  ·  L4  •  37  ·  L4  /  漆层 印墨   /   L4",
+  "37  ·  L4  •  37  ·  L4  /  漆层 路漆  /  炭黑",
+  "37  ·  L5  •  37  ·  L5  /  漆层 刀锋  /  镍层",
+  "37  ·  L5  •  37  ·  L5  /  漆层 印墨   /   L5",
+  "37  ·  L5  •  37  ·  L5  /  漆层 路漆  /  炭黑",
+  "37  ·  R0  /  漆层 刀锋  /  镍层",
+  "37  ·  R0  /  漆层 印墨   /   R0",
+  "37  ·  R0  /  漆层 玻璃珠反光漆  /  R0",
+  "37  ·  R0  /  漆层 镍丝高光  /  R0",
+  "37  ·  R1  •  37  ·  R1  /  漆层 刀锋  /  镍层",
+  "37  ·  R1  •  37  ·  R1  /  漆层 印墨   /   R1",
+  "37  ·  R1  •  37  ·  R1  /  漆层 斜牌右端  /  浮银戳",
+  "37  ·  R1  •  37  ·  R1  /  漆层 玻璃珠反光漆  /  R1",
+  "37  ·  R1  •  37  ·  R1  /  漆层 镍丝高光  /  R1",
+  "37  ·  R2  •  37  ·  R2  /  漆层 刀锋  /  镍层",
+  "37  ·  R2  •  37  ·  R2  /  漆层 印墨   /   R2",
+  "37  ·  R2  •  37  ·  R2  /  漆层 玻璃珠反光漆  /  R2",
+  "37  ·  R2  •  37  ·  R2  /  漆层 镍丝高光  /  R2",
+  "37  ·  R3  •  37  ·  R3  /  漆层 刀锋  /  镍层",
+  "37  ·  R3  •  37  ·  R3  /  漆层 印墨   /   R3",
+  "37  ·  R3  •  37  ·  R3  /  漆层 玻璃珠反光漆  /  R3",
+  "37  ·  R3  •  37  ·  R3  /  漆层 镍丝高光  /  R3",
+  "37  ·  R4  /  漆层 刀锋  /  镍层",
+  "37  ·  R4  /  漆层 印墨   /   R4",
+  "37  ·  R4  /  漆层 路漆  /  炭黑",
+  "37  ·  R4  /  漆层 镍丝高光  /  R4",
+  "37  ·  R5  /  漆层 刀锋  /  镍层",
+  "37  ·  R5  /  漆层 印墨   /   R5",
+  "37  ·  R5  /  漆层 路漆  /  炭黑",
+  "37  ·  R5  /  漆层 镍丝高光  /  R5",
+  "37  ·  R6  /  漆层 刀锋  /  镍层",
+  "37  ·  R6  /  漆层 印墨   /   R6",
+  "37  ·  R6  /  漆层 路漆  /  炭黑",
+  "37  ·  R6  /  漆层 镍丝高光  /  R6",
+  "37  ·  W0  •  37  ·  W0  /  漆层 刀锋  /  镍层",
+  "37  ·  W0  •  37  ·  W0  /  漆层 印墨   /   W0",
+  "37  ·  W0  •  37  ·  W0  /  漆层 有孔锌纸  /  W0",
+  "37  ·  W0  •  37  ·  W0  /  漆层 路漆  /  炭黑",
+  "37  ·  W0  •  单行道压边  /  W0",
+  "37  ·  W1  •  37  ·  W1  /  漆层 刀锋  /  镍层",
+  "37  ·  W1  •  37  ·  W1  /  漆层 印墨   /   W1",
+  "37  ·  W1  •  37  ·  W1  /  漆层 有孔锌纸  /  W1",
+  "37  ·  W1  •  37  ·  W1  /  漆层 路漆  /  炭黑",
+  "37  ·  W1  •  单行道压边  /  W1",
+  "37  ·  W2  /  漆层 刀锋  /  镍层",
+  "37  ·  W2  /  漆层 印墨   /   W2",
+  "37  ·  W2  /  漆层 路漆  /  炭黑",
+  "37  ·  W3  /  漆层 刀锋  /  镍层",
+  "37  ·  W3  /  漆层 印墨   /   W3",
+  "37  ·  W3  /  漆层 路漆  /  炭黑",
+  "37  ·  W4  /  漆层 刀锋  /  镍层",
+  "37  ·  W4  /  漆层 印墨   /   W4",
+  "37  ·  W4  /  漆层 路漆  /  炭黑",
+  "37  ·  W5  /  漆层 刀锋  /  镍层",
+  "37  ·  W5  /  漆层 印墨   /   W5",
+  "37  ·  W5  /  漆层 路漆  /  炭黑",
+  "37  ·  W6  /  漆层 刀锋  /  镍层",
+  "37  ·  W6  /  漆层 印墨   /   W6",
+  "37  ·  W6  /  漆层 路漆  /  炭黑",
+  "37  ·  W7  /  漆层 刀锋  /  镍层",
+  "37  ·  W7  /  漆层 印墨   /   W7",
+  "37  ·  W7  /  漆层 路漆  /  炭黑",
+  "37  ·  W7  /  漆层 镍丝高光  /  W7",
+  "37  ·  Wb1  /  漆层 刀锋  /  镍层",
+  "37  ·  Wb1  /  漆层 印墨   /   Wb1",
+  "37  ·  Wb1  /  漆层 路漆  /  炭黑",
+  "37  ·  Wb2  /  漆层 刀锋  /  镍层",
+  "37  ·  Wb2  /  漆层 印墨   /   Wb2",
+  "37  ·  Wb2  /  漆层 路漆  /  炭黑",
+  "37  ·  Wb3  /  漆层 刀锋  /  镍层",
+  "37  ·  Wb3  /  漆层 印墨   /   Wb3",
+  "37  ·  Wb3  /  漆层 路漆  /  炭黑",
+  "37  ·  Wb4  /  漆层 刀锋  /  镍层",
+  "37  ·  Wb4  /  漆层 印墨   /   Wb4",
+  "37  ·  Wb4  /  漆层 路漆  /  炭黑",
+  "37  ·  Wb5  /  漆层 刀锋  /  镍层",
+  "37  ·  Wb5  /  漆层 印墨   /   Wb5",
+  "37  ·  Wb5  /  漆层 路漆  /  炭黑",
+  "37  ·  Wb6  /  漆层 刀锋  /  镍层",
+  "37  ·  Wb6  /  漆层 印墨   /   Wb6",
+  "37  ·  Wb6  /  漆层 路漆  /  炭黑",
+  "Alloy",
+  "Black paint",
+  "Cast iron",
+  "Dark glass",
+  "Dot",
+  "Finned casting",
+  "Forged iron",
+  "Insulator",
+  "Prism detail",
+  "Reflection  Arm edge",
+  "Reflection  Top",
+  "Reflection  White bar",
+  "Stainless edge",
+  "Steel",
+  "Zinc coat",
+  "侧灯箱  /  磨砂",
+  "侧罩  /  短筒",
+  "内遮光叶",
+  "冷拉钢板  /  亮边",
+  "冷拉钢板  /  折面",
+  "冷拉钢板  /  槽面",
+  "压紧条  /  01",
+  "压紧条  /  02",
+  "压紧条  /  03",
+  "回光面  /  电镀",
+  "回头灯  /  低光边",
+  "回头灯  /  反光珠",
+  "回头灯  /  哑光铁壳",
+  "回头灯  /  外缘",
+  "回头灯  /  散射层",
+  "导条  /  掠光",
+  "斜上方的信号灯",
+  "检修竖槽",
+  "棱镜光源  /  01",
+  "棱镜光源  /  02",
+  "棱镜光源  /  03",
+  "灯壳  /  磷化层",
+  "灯盘边  /  01",
+  "灯盘边  /  02",
+  "灯盘边  /  03",
+  "立轨锁舌  /  反白",
+  "继电器   /   02",
+  "继电器   /   03",
+  "继电器   /   04",
+  "继电器   /   05",
+  "铁筒磨砂",
+  "颈圈 / 01",
+  "颈圈 / 02",
+  "颈圈 / 03",
+  "黑色遮光罩"
+ ],
+ "assets": [
+  {
+   "name": "Fira Mono Bold",
+   "kind": "font",
+   "file": "FiraMono-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Bold",
+   "kind": "font",
+   "file": "FiraSans-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Heavy",
+   "kind": "font",
+   "file": "FiraSans-Heavy.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Medium",
+   "kind": "font",
+   "file": "FiraSans-Medium.otf",
+   "packed": true,
+   "ok": true
+  }
+ ],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 2
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 28
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 24
+  },
+  {
+   "name": "10    ·    升降主柱与回旋缆线",
+   "count": 227
+  },
+  {
+   "name": "11    ·    信号灯螺旋滑架",
+   "count": 249
+  },
+  {
+   "name": "12    ·    侧向灯罩和电缆",
+   "count": 250
+  },
+  {
+   "name": "14    ·    旋转滑套的背光面",
+   "count": 84
+  },
+  {
+   "name": "15    ·    立轨旁的反向信号灯",
+   "count": 37
+  },
+  {
+   "name": "13    ·    三臂路灯与滑环",
+   "count": 96
+  },
+  {
+   "name": "16    ·    右侧街名牌与流动网点",
+   "count": 214
+  },
+  {
+   "name": "17    ·    单行道牌",
+   "count": 269
+  },
+  {
+   "name": "18    ·    高位回转叶片",
+   "count": 148
+  },
+  {
+   "name": "19    ·    低位路牌与背扣",
+   "count": 159
+  }
+ ],
+ "anchors": [
+  "01  /  路牌塔主轴",
+  "光栅  /  巷内条形灯",
+  "信号灯  /  螺旋总座",
+  "信号灯站  /  01",
+  "透镜朝向 01",
+  "信号灯站  /  02",
+  "透镜朝向 02",
+  "信号灯站  /  03",
+  "透镜朝向 03",
+  "信号灯站  /  04",
+  "透镜朝向 04",
+  "信号灯站  /  05",
+  "透镜朝向 05",
+  "背光侧排架",
+  "侧盒  /  传感器",
+  "横向回光灯  /  1",
+  "横向回光灯  /  2",
+  "横向回光灯  /  3",
+  "偏心滑套",
+  "反向立轨",
+  "背牌柱  /  导向锁",
+  "档片 1",
+  "档片 2",
+  "档片 3",
+  "后列信号灯  /  蜗杆",
+  "路灯 01  /  旋进轴",
+  "路灯 02  /  旋进轴",
+  "路灯 03  /  旋进轴",
+  "升降滑座  /  R0",
+  "路牌转轴  /  R0",
+  "牌面  /  R0",
+  "升降滑座  /  R1",
+  "路牌转轴  /  R1",
+  "牌面  /  R1",
+  "市政印章  /  R1",
+  "升降滑座  /  R2",
+  "路牌转轴  /  R2",
+  "牌面  /  R2",
+  "市政印章  /  R2",
+  "升降滑座  /  R3",
+  "路牌转轴  /  R3",
+  "牌面  /  R3",
+  "市政印章  /  R3",
+  "升降滑座  /  R4",
+  "路牌转轴  /  R4",
+  "牌面  /  R4",
+  "市政印章  /  R4",
+  "升降滑座  /  R5",
+  "路牌转轴  /  R5",
+  "牌面  /  R5",
+  "升降滑座  /  R6",
+  "路牌转轴  /  R6",
+  "牌面  /  R6",
+  "升降滑座  /  W0",
+  "路牌转轴  /  W0",
+  "牌面  /  W0",
+  "折角标记  /  W0",
+  "小型标签  /  W0",
+  "升降滑座  /  W1",
+  "路牌转轴  /  W1",
+  "牌面  /  W1",
+  "折角标记  /  W1",
+  "小型标签  /  W1",
+  "升降滑座  /  W2",
+  "路牌转轴  /  W2",
+  "牌面  /  W2",
+  "升降滑座  /  W3",
+  "路牌转轴  /  W3",
+  "牌面  /  W3",
+  "防伪章 / W3",
+  "升降滑座  /  W4",
+  "路牌转轴  /  W4",
+  "牌面  /  W4",
+  "升降滑座  /  W5",
+  "路牌转轴  /  W5",
+  "牌面  /  W5",
+  "升降滑座  /  W6",
+  "路牌转轴  /  W6",
+  "牌面  /  W6",
+  "升降滑座  /  W7",
+  "路牌转轴  /  W7",
+  "牌面  /  W7",
+  "升降滑座  /  L1",
+  "路牌转轴  /  L1",
+  "牌面  /  L1",
+  "防伪章 / L1",
+  "升降滑座  /  L2",
+  "路牌转轴  /  L2",
+  "牌面  /  L2",
+  "防伪章 / L2",
+  "升降滑座  /  L3",
+  "路牌转轴  /  L3",
+  "牌面  /  L3",
+  "升降滑座  /  L5",
+  "路牌转轴  /  L5",
+  "牌面  /  L5",
+  "升降滑座  /  L4",
+  "路牌转轴  /  L4",
+  "牌面  /  L4",
+  "升降滑座  /  Wb1",
+  "路牌转轴  /  Wb1",
+  "牌面  /  Wb1",
+  "升降滑座  /  Wb2",
+  "路牌转轴  /  Wb2",
+  "牌面  /  Wb2",
+  "升降滑座  /  Wb3",
+  "路牌转轴  /  Wb3",
+  "牌面  /  Wb3",
+  "升降滑座  /  Wb4",
+  "路牌转轴  /  Wb4",
+  "牌面  /  Wb4",
+  "升降滑座  /  Wb5",
+  "路牌转轴  /  Wb5",
+  "牌面  /  Wb5",
+  "升降滑座  /  Wb6",
+  "路牌转轴  /  Wb6",
+  "牌面  /  Wb6"
+ ],
+ "fx": [
+  {
+   "name": "暗巷  /  光雾",
+   "parent": null,
+   "settings": {
+    "fx_type": "sky",
+    "screen_space": 1,
+    "w": 0.415,
+    "h": 0.625,
+    "near": 30.0,
+    "fall": 7.0,
+    "cold": 0.028,
+    "hot": 0.18894921243190765,
+    "spread": 0.104,
+    "seed": 437,
+    "amount": 1.0,
+    "bokeh": 0.0013,
+    "speed": 0.57,
+    "use_coverage": 1.0,
+    "edge": 0.00032
+   }
+  },
+  {
+   "name": "牌面划光  /  漫射",
+   "parent": null,
+   "settings": {
+    "fx_type": "tower_edge",
+    "screen_space": 1,
+    "w": 0.085,
+    "h": 0.44,
+    "rim": 0.963,
+    "beam": 0.78,
+    "mist": 0.056,
+    "gate": 0.969,
+    "scan": 0.7792599201202393,
+    "amount": 0.9493439793586731
+   }
+  },
+  {
+   "name": "微孔转印  /  格边分解",
+   "parent": null,
+   "settings": {
+    "fx_type": "tower_grain",
+    "screen_space": 1,
+    "amount": 1.0,
+    "chip": 0.991,
+    "halo": 0.12,
+    "dot_gain": 1.101,
+    "seed": 236
+   }
+  },
+  {
+   "name": "乳剂与金属",
+   "parent": null,
+   "settings": {
+    "fx_type": "diffusion",
+    "screen_space": 1,
+    "radius": 0.00081,
+    "soft": 0.386,
+    "halo": 0.117,
+    "threshold": 0.336,
+    "flare": 0.019,
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "负片过渡",
+   "parent": null,
+   "settings": {
+    "fx_type": "postneg",
+    "screen_space": 1,
+    "amount": 0.0,
+    "lift_black": 0.014
+   }
+  },
+  {
+   "name": "署名  /  BHAKTI PATEL",
+   "parent": null,
+   "settings": {
+    "fx_type": "tower_credit",
+    "screen_space": 1,
+    "name_a": "BHAKTI",
+    "name_b": "PATEL",
+    "width": 285.0,
+    "height": 40.41,
+    "weight": 0.0,
+    "tracking": 1.0,
+    "gap_gain": 1.0,
+    "seed": 918,
+    "reach": 1.0,
+    "glitch": 0.0,
+    "amount": 0.967
+   }
+  },
+  {
+   "name": "姓名旁的脉冲点",
+   "parent": null,
+   "settings": {
+    "fx_type": "tower_mark",
+    "screen_space": 1,
+    "slot": 0,
+    "width": 10.9,
+    "ink": 2,
+    "amount": 0.9440000057220459
+   }
+  },
+  {
+   "name": "主柱刻度  01",
+   "parent": "01  /  路牌塔主轴",
+   "settings": {
+    "fx_type": "tower_tick",
+    "width": 26.7,
+    "height": 1.83,
+    "amount": 0.914,
+    "slot": 0
+   }
+  },
+  {
+   "name": "主柱刻度  02",
+   "parent": "01  /  路牌塔主轴",
+   "settings": {
+    "fx_type": "tower_tick",
+    "width": 26.7,
+    "height": 1.83,
+    "amount": 0.914,
+    "slot": 1
+   }
+  },
+  {
+   "name": "主柱刻度  03",
+   "parent": "01  /  路牌塔主轴",
+   "settings": {
+    "fx_type": "tower_tick",
+    "width": 26.7,
+    "height": 1.83,
+    "amount": 0.914,
+    "slot": 2
+   }
+  },
+  {
+   "name": "主柱刻度  04",
+   "parent": "01  /  路牌塔主轴",
+   "settings": {
+    "fx_type": "tower_tick",
+    "width": 26.7,
+    "height": 1.83,
+    "amount": 0.914,
+    "slot": 3
+   }
+  },
+  {
+   "name": "主柱刻度  05",
+   "parent": "01  /  路牌塔主轴",
+   "settings": {
+    "fx_type": "tower_tick",
+    "width": 26.7,
+    "height": 1.83,
+    "amount": 0.914,
+    "slot": 4
+   }
+  },
+  {
+   "name": "主柱刻度  06",
+   "parent": "01  /  路牌塔主轴",
+   "settings": {
+    "fx_type": "tower_tick",
+    "width": 26.7,
+    "height": 1.83,
+    "amount": 0.914,
+    "slot": 5
+   }
+  },
+  {
+   "name": "主柱刻度  07",
+   "parent": "01  /  路牌塔主轴",
+   "settings": {
+    "fx_type": "tower_tick",
+    "width": 26.7,
+    "height": 1.83,
+    "amount": 0.914,
+    "slot": 6
+   }
+  },
+  {
+   "name": "主柱刻度  08",
+   "parent": "01  /  路牌塔主轴",
+   "settings": {
+    "fx_type": "tower_tick",
+    "width": 26.7,
+    "height": 1.83,
+    "amount": 0.914,
+    "slot": 7
+   }
+  },
+  {
+   "name": "上层街牌  /  标定点",
+   "parent": null,
+   "settings": {
+    "fx_type": "tower_mark",
+    "screen_space": 1,
+    "slot": 1,
+    "width": 37.8,
+    "ink": 1,
+    "spin": 0.3760547935962677,
+    "fill_state": 0.93,
+    "trace": 0.17851859331130981,
+    "amount": 0.921
+   }
+  },
+  {
+   "name": "低位闸  /  光标",
+   "parent": null,
+   "settings": {
+    "fx_type": "tower_mark",
+    "screen_space": 1,
+    "slot": 2,
+    "width": 18.7,
+    "ink": 1,
+    "spin": 2.0,
+    "fill_state": 1.0,
+    "trace": 0.0,
+    "amount": 0.8268119096755981
+   }
+  },
+  {
+   "name": "柱顶识别框",
+   "parent": null,
+   "settings": {
+    "fx_type": "tower_tag",
+    "screen_space": 1,
+    "slot": 1,
+    "width": 62.0,
+    "label": "STRT_LMP",
+    "fill_state": 0.0,
+    "trace": 1.0,
+    "ink": 2,
+    "blur": 0.49,
+    "amount": 0.8866967558860779
+   }
+  },
+  {
+   "name": "横向灯号  /  远端",
+   "parent": null,
+   "settings": {
+    "fx_type": "tower_tag",
+    "screen_space": 1,
+    "slot": 2,
+    "width": 78.0,
+    "label": "TRFC_LIGHT",
+    "fill_state": 0.0,
+    "trace": 0.896,
+    "ink": 2,
+    "blur": 1.31,
+    "amount": 0.6670781373977661
+   }
+  },
+  {
+   "name": "横向灯号  /  近端",
+   "parent": null,
+   "settings": {
+    "fx_type": "tower_tag",
+    "screen_space": 1,
+    "slot": 3,
+    "width": 60.0,
+    "label": "TRFC_LIGHT",
+    "fill_state": 0.0,
+    "ink": 2,
+    "blur": 0.86,
+    "trace": 0.01,
+    "amount": 0.7099062204360962
+   }
+  },
+  {
+   "name": "路灯标记   /   STRT_LMP.01",
+   "parent": "灯壳 01",
+   "settings": {
+    "fx_type": "tower_tag",
+    "slot": 4,
+    "width": 62.0,
+    "ink": 2,
+    "blur": 0.46,
+    "label": "STRT_LMP.01",
+    "shift_x": 30.78887939453125,
+    "shift_y": 49.05092239379883,
+    "fill_state": 0.019,
+    "trace": 0.0,
+    "amount": 0.7238903045654297
+   }
+  },
+  {
+   "name": "灯碗辉光  /  1",
+   "parent": "灯壳 01",
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.029,
+    "amount": 0.05158161371946335
+   }
+  },
+  {
+   "name": "路灯标记   /   STRT_LMP.02",
+   "parent": "灯壳 02",
+   "settings": {
+    "fx_type": "tower_tag",
+    "slot": 5,
+    "width": 62.0,
+    "ink": 2,
+    "blur": 0.46,
+    "label": "STRT_LMP.02",
+    "shift_x": 25.784257888793945,
+    "shift_y": 44.01388931274414,
+    "fill_state": 0.019,
+    "trace": 0.287,
+    "amount": 0.6439999938011169
+   }
+  },
+  {
+   "name": "灯碗辉光  /  2",
+   "parent": "灯壳 02",
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.029,
+    "amount": 0.08455556631088257
+   }
+  },
+  {
+   "name": "路灯标记   /   STRT_LMP.03",
+   "parent": "灯壳 03",
+   "settings": {
+    "fx_type": "tower_tag",
+    "slot": 6,
+    "width": 62.0,
+    "ink": 2,
+    "blur": 0.46,
+    "label": "STRT_LMP.03",
+    "shift_x": 24.0,
+    "shift_y": 44.0,
+    "fill_state": 0.019,
+    "trace": 0.287,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "灯碗辉光  /  3",
+   "parent": "灯壳 03",
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.029,
+    "amount": 0.008999999612569809
+   }
+  },
+  {
+   "name": "引线   /   柱顶至感应器",
+   "parent": null,
+   "settings": {
+    "fx_type": "tower_link",
+    "screen_space": 1,
+    "slot": 3,
+    "amount": 0.93,
+    "travel": 1.0,
+    "line_weight": 0.98
+   }
+  },
+  {
+   "name": "引线   /   柱顶至长臂",
+   "parent": null,
+   "settings": {
+    "fx_type": "tower_link",
+    "screen_space": 1,
+    "slot": 4,
+    "amount": 0.957,
+    "travel": 0.5899999737739563,
+    "line_weight": 1.02
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 1186,
+  "source_last": 1253,
+  "timeline_info": "首帧为样片第 1186 帧（从零计）。时长 68 帧。",
+  "exposure": -0.3303074240684509,
+  "haze": 0.0,
+  "grain": 0.417,
+  "glare": 1.037,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.547,
+  "vignette": 0.263
+ },
+ "view_frame": 32,
+ "markers": [
+  {
+   "f": 1,
+   "name": "反白"
+  },
+  {
+   "f": 4,
+   "name": "信号灯下旋"
+  },
+  {
+   "f": 23,
+   "name": "一号灯入画"
+  },
+  {
+   "f": 28,
+   "name": "网版接力"
+  },
+  {
+   "f": 42,
+   "name": "暗相"
+  },
+  {
+   "f": 50,
+   "name": "格点退去"
+  },
+  {
+   "f": 63,
+   "name": "还原底漆"
+  }
+ ]
+}

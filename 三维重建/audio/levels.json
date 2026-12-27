@@ -1,0 +1,72 @@
+{
+  "master_gain_db": 0.0,
+  "opening_filter_hz": 26.0,
+  "opening_drive": 1.135,
+  "intro_fade_in_ms": 18.0,
+  "intro_fade_out_ms": 360.0,
+  "tracks": {
+    "01_Sub": {
+      "name": "低频与冲击",
+      "file": "parts/01_Sub.wav",
+      "gain_db": 0,
+      "mute": false,
+      "balance": 0.0,
+      "offset_samples": 0,
+      "automation_db": []
+    },
+    "02_Air": {
+      "name": "气流与底噪",
+      "file": "parts/02_Air.wav",
+      "gain_db": 0,
+      "mute": false,
+      "balance": 0.0,
+      "offset_samples": 0,
+      "automation_db": []
+    },
+    "03_Switches": {
+      "name": "开关与机械声",
+      "file": "parts/03_Switches.wav",
+      "gain_db": 0,
+      "mute": false,
+      "balance": 0.0,
+      "offset_samples": 0,
+      "automation_db": []
+    },
+    "04_Metal": {
+      "name": "金属共振",
+      "file": "parts/04_Metal.wav",
+      "gain_db": 0,
+      "mute": false,
+      "balance": 0.0,
+      "offset_samples": 0,
+      "automation_db": []
+    },
+    "05_Plate": {
+      "name": "空间反射",
+      "file": "parts/05_Plate.wav",
+      "gain_db": 0,
+      "mute": false,
+      "balance": 0.0,
+      "offset_samples": 0,
+      "automation_db": []
+    },
+    "06_PreLap": {
+      "name": "衔接倒放尾音",
+      "file": "parts/06_PreLap.wav",
+      "gain_db": 0,
+      "mute": false,
+      "balance": 0.0,
+      "offset_samples": 0,
+      "automation_db": []
+    },
+    "07_Trailer": {
+      "name": "样片原有立体声混音",
+      "file": "parts/07_Trailer.wav",
+      "gain_db": -1.81,
+      "mute": false,
+      "balance": 0.0,
+      "offset_samples": 0,
+      "automation_db": []
+    }
+  }
+}

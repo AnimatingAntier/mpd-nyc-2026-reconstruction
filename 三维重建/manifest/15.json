@@ -1,0 +1,459 @@
+{
+ "shot": "15",
+ "file": "scenes/15.blend",
+ "size": 8508536,
+ "scene": "15  •  候车亭",
+ "timeline": [
+  1,
+  16
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 39,
+ "camera": "CAM  •  15  •  候车亭",
+ "objects": 1279,
+ "by_type": {
+  "CAMERA": 1,
+  "EMPTY": 139,
+  "LIGHT": 31,
+  "MESH": 974,
+  "CURVE": 122,
+  "FONT": 12
+ },
+ "parented": 1187,
+ "actions": 109,
+ "curves": 708,
+ "keyframes": 2072,
+ "mesh_data": 478,
+ "shape_keys": 93,
+ "vertices": 102716,
+ "polygons": 71663,
+ "placed_polygons": 91565,
+ "materials": [
+  "Alloy",
+  "Aluminium",
+  "Arc",
+  "Black paint",
+  "Bone",
+  "Cast iron",
+  "Coffee ink",
+  "Coffee paper",
+  "Concrete",
+  "Drier stone",
+  "Dull",
+  "Dulled nickel",
+  "Edge of ink",
+  "Eroded ink",
+  "Ink",
+  "Laminate",
+  "Oil on tar",
+  "Old enamel",
+  "Old layer",
+  "Old spray",
+  "Paper",
+  "Patch",
+  "Peel shadow",
+  "Puddle",
+  "Road tiles",
+  "Scuffed aluminium",
+  "Spray white",
+  "Steel",
+  "Tinder",
+  "Tube dimmer",
+  "Wanders",
+  "Weathered enamel",
+  "Weathered photograph",
+  "Wet stone"
+ ],
+ "assets": [
+  {
+   "name": "Fira Mono Bold",
+   "kind": "font",
+   "file": "FiraMono-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Montserrat Black",
+   "kind": "font",
+   "file": "Montserrat-Black.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "01_Cables.png",
+   "kind": "image",
+   "file": "01_Cables.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "02_Wheatpaste.png",
+   "kind": "image",
+   "file": "02_Wheatpaste.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "03_Wanders.png",
+   "kind": "image",
+   "file": "03_Wanders.png",
+   "packed": true,
+   "ok": true
+  }
+ ],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 1
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 15
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 31
+  },
+  {
+   "name": "01    ·    半透明竖板与黑铝檐口",
+   "count": 152
+  },
+  {
+   "name": "02    ·    长椅和回形栏杆",
+   "count": 47
+  },
+  {
+   "name": "03    ·    围挡与湿街",
+   "count": 444
+  },
+  {
+   "name": "04    ·    纸张与印版",
+   "count": 181
+  },
+  {
+   "name": "05    ·    漫游纸屑",
+   "count": 19
+  },
+  {
+   "name": "07    ·    站台细节、湿痕与环境灯",
+   "count": 389
+  }
+ ],
+ "anchors": [
+  "Shelter   /    候车亭总成",
+  "屋盖 / Canopy",
+  "Profile  /  挤压型材",
+  "Profile  /  挤压型材.001",
+  "Profile  /  挤压型材.002",
+  "X / NY",
+  "Bench   /    五条座板",
+  "Environment  /  环境",
+  "Occluder",
+  "Hydrant  /  消防栓",
+  "Ripped billboard  /  揭画起点",
+  "Frayed edge 00",
+  "Frayed edge 01",
+  "Frayed edge 02",
+  "Frayed edge 03",
+  "Frayed edge 04",
+  "Frayed edge 05",
+  "Frayed edge 06",
+  "Frayed edge 07",
+  "Frayed edge 08",
+  "Frayed edge 09",
+  "Frayed edge 10",
+  "Frayed edge 11",
+  "Frayed edge 12",
+  "Frayed edge 13",
+  "Frayed edge 14",
+  "Frayed edge 15",
+  "Frayed edge 17",
+  "Frayed edge 18",
+  "Frayed edge 19",
+  "Frayed edge 20",
+  "Frayed edge 21",
+  "Frayed edge 22",
+  "Frayed edge 23",
+  "Frayed edge 24",
+  "Frayed edge 25",
+  "Frayed edge 26",
+  "Frayed edge 27",
+  "Frayed edge 28",
+  "Frayed edge 29",
+  "Frayed edge 30",
+  "Frayed edge 31",
+  "Frayed edge 32",
+  "Frayed edge 33",
+  "Frayed edge 34",
+  "Frayed edge 35",
+  "Frayed edge 36",
+  "Frayed edge 37",
+  "Frayed edge 38",
+  "Frayed edge 39",
+  "Frayed edge 40",
+  "Frayed edge 41",
+  "Frayed edge 42",
+  "Frayed edge 43",
+  "Frayed edge 44",
+  "Frayed edge 45",
+  "Frayed edge 46",
+  "Frayed edge 47",
+  "Frayed edge 48",
+  "Frayed edge 49",
+  "Frayed edge 50",
+  "Frayed edge 51",
+  "Frayed edge 52",
+  "Frayed edge 53",
+  "Frayed edge 54",
+  "Frayed edge 55",
+  "Frayed edge 56",
+  "Frayed edge 57",
+  "Frayed edge 58",
+  "Frayed edge 59",
+  "Frayed edge 60",
+  "Frayed edge 61",
+  "Frayed edge 62",
+  "Frayed edge 63",
+  "Frayed edge 64",
+  "Frayed edge 65",
+  "Frayed edge 66",
+  "Frayed edge 67",
+  "Frayed edge 68",
+  "Frayed edge 69",
+  "Frayed edge 70",
+  "Frayed edge 71",
+  "Frayed edge 72",
+  "Frayed edge 73",
+  "Frayed edge 74",
+  "Flaking scrap 1",
+  "Flaking scrap 2",
+  "Flaking scrap 3",
+  "Flaking scrap 4",
+  "Flaking scrap 5",
+  "Flaking scrap 6",
+  "Flaking scrap 7",
+  "Flaking scrap 8",
+  "Flaking scrap 9",
+  "Flaking scrap 10",
+  "Flaking scrap 11",
+  "Wind    /    新闻纸与传单",
+  "Leaf 01",
+  "Leaf 02",
+  "Leaf 03",
+  "Leaf 04",
+  "Leaf 05",
+  "Leaf 06",
+  "Leaf 07",
+  "Leaf 08",
+  "Leaf 09",
+  "Paper cup on kerb   /   纸杯",
+  "Paper cup on kerb   /   纸杯.001"
+ ],
+ "fx": [
+  {
+   "name": "Poster   /   扰动画面",
+   "parent": "Shelter   /    候车亭总成",
+   "settings": {
+    "fx_type": "ripple",
+    "w": 0.614,
+    "h": 1.421,
+    "seed": 737,
+    "amount": 0.0044999998062849045
+   }
+  },
+  {
+   "name": "Street lamp flare",
+   "parent": null,
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.099,
+    "amount": 0.733
+   }
+  },
+  {
+   "name": "Shaft from street light",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 1.796,
+    "h": 3.041,
+    "angle": -9.0,
+    "amount": 0.094,
+    "spread": 0.253,
+    "seed": 27
+   }
+  },
+  {
+   "name": "Broken reflection",
+   "parent": null,
+   "settings": {
+    "fx_type": "street_reflection",
+    "screen_space": 1,
+    "top": 0.874,
+    "distance": 17.61,
+    "amount": 0.681,
+    "pitch": 1027.0,
+    "seed": 512
+   }
+  },
+  {
+   "name": "Low street scatter",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 5.393,
+    "h": 1.947,
+    "white": 0.416,
+    "amount": 0.129,
+    "seed": 312,
+    "spread": 0.517
+   }
+  },
+  {
+   "name": "Lens",
+   "parent": null,
+   "settings": {
+    "fx_type": "diffusion",
+    "screen_space": 1,
+    "radius": 0.00113,
+    "soft": 0.282,
+    "flare": 0.284,
+    "halo": 0.161,
+    "amount": 0.62
+   }
+  },
+  {
+   "name": "Atmosphere on left",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 1.58,
+    "h": 1.745,
+    "amount": 0.22374331951141357,
+    "seed": 99
+   }
+  },
+  {
+   "name": "Ground mist",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 4.619,
+    "h": 0.787,
+    "amount": 0.027,
+    "speed": 0.33
+   }
+  },
+  {
+   "name": "Lamp mist",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 1.78,
+    "h": 1.706,
+    "amount": 0.01600000075995922,
+    "speed": 0.16
+   }
+  },
+  {
+   "name": "Broad reflection",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 3.44,
+    "h": 1.809,
+    "amount": 0.018,
+    "seed": 14
+   }
+  },
+  {
+   "name": "T5 cone",
+   "parent": "Shelter   /    候车亭总成",
+   "settings": {
+    "fx_type": "shaft",
+    "b_x": -0.09,
+    "b_y": -0.826,
+    "b_z": 0.242,
+    "radius": 0.247,
+    "reach": 1.789,
+    "slope": 0.302,
+    "soft": 0.852,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Error",
+   "parent": "Shelter   /    候车亭总成",
+   "settings": {
+    "fx_type": "monitor",
+    "alert": 0,
+    "ink": 1,
+    "width": 0.026,
+    "seed": 6,
+    "amount": 0.849
+   }
+  },
+  {
+   "name": "Bus station",
+   "parent": "Shelter   /    候车亭总成",
+   "settings": {
+    "fx_type": "monitor",
+    "ink": 2,
+    "width": 0.031,
+    "seed": 31,
+    "amount": 0.67
+   }
+  },
+  {
+   "name": "Flasher",
+   "parent": "Shelter   /    候车亭总成",
+   "settings": {
+    "fx_type": "readout",
+    "ink": 0,
+    "label": "BUS   /",
+    "size": 9.3,
+    "amount": 0.72
+   }
+  },
+  {
+   "name": "Flasher 2",
+   "parent": "Shelter   /    候车亭总成",
+   "settings": {
+    "fx_type": "readout",
+    "ink": 0,
+    "label": "STATION",
+    "size": 9.3,
+    "amount": 0.72
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 533,
+  "source_last": 548,
+  "timeline_info": "首帧为样片第 533 帧（从零计）。时长 16 帧。",
+  "exposure": 0.09098339080810547,
+  "haze": 0.0,
+  "grain": 1.19,
+  "glare": 1.03,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.172,
+  "vignette": 0.326
+ },
+ "view_frame": 13,
+ "markers": [
+  {
+   "f": 1,
+   "name": "进场"
+  },
+  {
+   "f": 16,
+   "name": "转场"
+  }
+ ]
+}

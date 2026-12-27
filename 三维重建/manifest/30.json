@@ -1,0 +1,516 @@
+{
+ "shot": "30",
+ "file": "scenes/30.blend",
+ "size": 964234,
+ "scene": "30  •  交叉升降杆",
+ "timeline": [
+  1,
+  26
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 45,
+ "camera": "CAM  •  30  •  交叉升降杆",
+ "objects": 1333,
+ "by_type": {
+  "CAMERA": 1,
+  "EMPTY": 143,
+  "LIGHT": 9,
+  "MESH": 990,
+  "CURVE": 183,
+  "FONT": 7
+ },
+ "parented": 1298,
+ "actions": 44,
+ "curves": 133,
+ "keyframes": 595,
+ "mesh_data": 238,
+ "shape_keys": 0,
+ "vertices": 50760,
+ "polygons": 37473,
+ "placed_polygons": 83254,
+ "materials": [
+  "Alloy",
+  "Anodised",
+  "Base silver",
+  "Black oxidation",
+  "Black paint",
+  "Braided insulation",
+  "Cast iron",
+  "Dark glass",
+  "Dim dot",
+  "Dull",
+  "Ink",
+  "Lens elec",
+  "Moulding",
+  "Optical coating",
+  "Pitch",
+  "Pitted steel",
+  "Plated rods",
+  "Reflection  Negative fill",
+  "Reflection  Rail",
+  "Reflection  Silver line",
+  "Reflection  White strip",
+  "Rim / plenum",
+  "Roof wire",
+  "Rotary disk",
+  "Running plate",
+  "Steel",
+  "Stencil paint",
+  "Train indicators",
+  "Tube white",
+  "Varnish",
+  "Warm white",
+  "Wire",
+  "密封条",
+  "暗条",
+  "纵肋压花板",
+  "荧光面板",
+  "车厢 · 烤漆",
+  "车厢灯",
+  "钢窗框",
+  "雾面乳玻璃"
+ ],
+ "assets": [
+  {
+   "name": "Fira Mono Bold",
+   "kind": "font",
+   "file": "FiraMono-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Bold",
+   "kind": "font",
+   "file": "FiraSans-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Heavy",
+   "kind": "font",
+   "file": "FiraSans-Heavy.otf",
+   "packed": true,
+   "ok": true
+  }
+ ],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 2
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 25
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 9
+  },
+  {
+   "name": "11    ·    车身与滑动门   MTA 0427   /   升降车厢",
+   "count": 609
+  },
+  {
+   "name": "12    ·    顶棚与天线   MTA 0427   /   升降车厢",
+   "count": 213
+  },
+  {
+   "name": "13    ·    承重梁与管线   MTA 0427   /   升降车厢",
+   "count": 164
+  },
+  {
+   "name": "15    ·    交叉连杆、油缸与轨道",
+   "count": 194
+  },
+  {
+   "name": "16    ·   高压软管与侧缘",
+   "count": 117
+  }
+ ],
+ "anchors": [
+  "MTA 0427   /   升降车厢",
+  "Platform side   /   车侧",
+  "Sliding double doors   /   对开门",
+  "Sliding double doors   /   对开门.001",
+  "Lost signal  /  信号失效",
+  "Handrail reflection",
+  "Sliding double doors   /   对开门.002",
+  "Sliding double doors   /   对开门.003",
+  "Lost signal  /  信号失效.001",
+  "Handrail reflection.001",
+  "404   /   拆分霓虹字",
+  "Barrel vault · 拱顶",
+  "CCTV  /  云台",
+  "Pan axis",
+  "Tilt axis",
+  "CCTV  /  云台.001",
+  "Pan axis.001",
+  "Tilt axis.001",
+  "Station roundel   /   点阵牌",
+  "Plenum   /   底架",
+  "Rail bed    /    底轨",
+  "Working span · 长度",
+  "Working span · 长度  •  datum",
+  "Working span · 长度.001",
+  "Working span · 长度  •  datum.001"
+ ],
+ "fx": [
+  {
+   "name": "Kicker ghosts",
+   "parent": null,
+   "settings": {
+    "fx_type": "diffusion",
+    "screen_space": 1,
+    "radius": 0.001834,
+    "soft": 0.213,
+    "threshold": 0.36,
+    "halo": 0.087,
+    "flare": 0.036,
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "Bokeh",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 0.116,
+    "h": 0.111,
+    "seed": 124,
+    "amount": 0.114,
+    "speed": 0.676,
+    "spread": 0.187
+   }
+  },
+  {
+   "name": "Bokeh.001",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 0.116,
+    "h": 0.111,
+    "seed": 125,
+    "amount": 0.036,
+    "speed": 0.676,
+    "spread": 0.187
+   }
+  },
+  {
+   "name": "Bokeh.002",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 0.116,
+    "h": 0.111,
+    "seed": 126,
+    "amount": 0.036,
+    "speed": 0.676,
+    "spread": 0.187
+   }
+  },
+  {
+   "name": "Bokeh.003",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 0.116,
+    "h": 0.111,
+    "seed": 127,
+    "amount": 0.114,
+    "speed": 0.676,
+    "spread": 0.187
+   }
+  },
+  {
+   "name": "Bokeh.004",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 0.116,
+    "h": 0.111,
+    "seed": 128,
+    "amount": 0.036,
+    "speed": 0.676,
+    "spread": 0.187
+   }
+  },
+  {
+   "name": "Bokeh.005",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 0.116,
+    "h": 0.111,
+    "seed": 129,
+    "amount": 0.036,
+    "speed": 0.676,
+    "spread": 0.187
+   }
+  },
+  {
+   "name": "Bokeh.006",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 0.116,
+    "h": 0.111,
+    "seed": 130,
+    "amount": 0.114,
+    "speed": 0.676,
+    "spread": 0.187
+   }
+  },
+  {
+   "name": "Bokeh.007",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 0.116,
+    "h": 0.111,
+    "seed": 131,
+    "amount": 0.036,
+    "speed": 0.676,
+    "spread": 0.187
+   }
+  },
+  {
+   "name": "Bokeh.008",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 0.116,
+    "h": 0.111,
+    "seed": 132,
+    "amount": 0.036,
+    "speed": 0.676,
+    "spread": 0.187
+   }
+  },
+  {
+   "name": "Fluorescent spill",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 0.197,
+    "h": 0.151,
+    "amount": 0.092,
+    "seed": 812,
+    "spread": 0.583,
+    "softness": 0.437
+   }
+  },
+  {
+   "name": "Fluorescent spill.001",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 0.197,
+    "h": 0.151,
+    "amount": 0.092,
+    "seed": 813,
+    "spread": 0.583,
+    "softness": 0.437
+   }
+  },
+  {
+   "name": "Fluorescent spill.002",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 0.197,
+    "h": 0.151,
+    "amount": 0.092,
+    "seed": 814,
+    "spread": 0.583,
+    "softness": 0.437
+   }
+  },
+  {
+   "name": "Fluorescent spill.003",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 0.197,
+    "h": 0.151,
+    "amount": 0.092,
+    "seed": 815,
+    "spread": 0.583,
+    "softness": 0.437
+   }
+  },
+  {
+   "name": "Kitchen light",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 0.156,
+    "h": 0.117,
+    "amount": 0.096,
+    "seed": 1381,
+    "spread": 0.187
+   }
+  },
+  {
+   "name": "Kitchen light.001",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 0.156,
+    "h": 0.117,
+    "amount": 0.096,
+    "seed": 1382,
+    "spread": 0.187
+   }
+  },
+  {
+   "name": "Kitchen light.002",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 0.156,
+    "h": 0.117,
+    "amount": 0.096,
+    "seed": 1383,
+    "spread": 0.187
+   }
+  },
+  {
+   "name": "Side light",
+   "parent": null,
+   "settings": {
+    "fx_type": "sky",
+    "screen_space": 1,
+    "w": 0.541,
+    "h": 0.811,
+    "near": 13.411,
+    "fall": 5.738,
+    "cold": 0.104,
+    "hot": 0.332,
+    "spread": 0.561,
+    "height": 0.041,
+    "amount": 0.924,
+    "speed": 0.47,
+    "bokeh": 0.0067
+   }
+  },
+  {
+   "name": "Dust",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 2.173,
+    "h": 1.974,
+    "amount": 0.077,
+    "seed": 419,
+    "spread": 0.273
+   }
+  },
+  {
+   "name": "Angle 0",
+   "parent": "Pick-up.001",
+   "settings": {
+    "fx_type": "caliper",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "amount": 0.872,
+    "progress": 0.34210002422332764,
+    "rise": 1.0,
+    "lift_arc": 0.257
+   }
+  },
+  {
+   "name": "Reference",
+   "parent": "Pick-up.001",
+   "settings": {
+    "fx_type": "monitor",
+    "width": 0.0341,
+    "ink": 2,
+    "amount": 0.8596834540367126,
+    "seed": 52,
+    "fill_state": 0.417
+   }
+  },
+  {
+   "name": "Module",
+   "parent": "Pick-up.001",
+   "settings": {
+    "fx_type": "readout",
+    "label": "INSTANCE.02",
+    "size": 8.961,
+    "ink": 0,
+    "amount": 0.833
+   }
+  },
+  {
+   "name": "Angle 1",
+   "parent": "Pick-up",
+   "settings": {
+    "fx_type": "caliper_end",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "amount": 0.872,
+    "progress": 0.34210002422332764,
+    "rise": 1.0,
+    "lift_arc": 0.257
+   }
+  },
+  {
+   "name": "Reference.001",
+   "parent": "Pick-up",
+   "settings": {
+    "fx_type": "monitor",
+    "width": 0.0341,
+    "ink": 0,
+    "amount": 0.8596834540367126,
+    "seed": 53,
+    "fill_state": 0.241
+   }
+  },
+  {
+   "name": "Module.001",
+   "parent": "Pick-up",
+   "settings": {
+    "fx_type": "readout",
+    "label": "INSTANCE.01",
+    "size": 8.961,
+    "ink": 0,
+    "amount": 0.833
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 1006,
+  "source_last": 1031,
+  "timeline_info": "首帧为样片第 1006 帧（从零计）。时长 26 帧。",
+  "exposure": -0.961,
+  "haze": 0.0,
+  "grain": 0.634,
+  "glare": 1.176,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.153,
+  "vignette": 0.214
+ },
+ "view_frame": 13,
+ "markers": [
+  {
+   "f": 1,
+   "name": "读数"
+  },
+  {
+   "f": 9,
+   "name": "回缩"
+  },
+  {
+   "f": 21,
+   "name": "顶起"
+  }
+ ]
+}

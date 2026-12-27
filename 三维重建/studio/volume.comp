@@ -1,0 +1,69 @@
+#version 430
+layout(local_size_x=16,local_size_y=16) in;
+layout(rg32f,binding=0) uniform writeonly image2D field;
+layout(binding=0) uniform sampler2D depth;
+layout(binding=1) uniform sampler3D turbul;
+layout(binding=2) uniform sampler3D mist;
+uniform vec3 corner,extent,eye,right,up,forward;
+uniform int ortho;
+uniform float time,width,dx,density,detail,power;
+vec3 invsize;
+float hash(vec2 p){
+    vec3 q=fract(p.xyx*vec3(.103172,.103,.09737));
+    q+=dot(q,q.yzx+33.33);
+    return fract((q.x+q.y)*q.z);
+}
+float sampleD(vec3 p){
+    return textureLod(mist,(p-corner)*invsize,0.).r;
+}
+float detailed(vec3 p){
+    vec3 par=p*vec3(.386,.467,.361)+vec3(-.11,.073,-.324)*time;
+    vec4 n=textureLod(turbul,par,0.);
+    vec4 t=textureLod(turbul,par*2.141+.076*n.zxy-vec3(.071,0,.042)*time,0.);
+    vec4 r=textureLod(turbul,par*5.345+.057*t.xyz,0.);
+    vec3 q=p+(.102*n.xyz+.049*t.xyz+.016*r.xyz)*detail;
+    float d=sampleD(q);
+    d*=clamp(1.+detail*(.383*n.w+.328*t.w+.225*r.w),.057,2.1);
+    return max(0.,d-.00217);
+}
+void main(){
+    ivec2 pixel=ivec2(gl_GlobalInvocationID.xy),N=imageSize(field);
+    if(any(greaterThanEqual(pixel,N)))return;
+    vec2 uv=(vec2(pixel)+.5-.5*vec2(N))/float(N.x)*width;
+    vec3 offset=uv.x*right-uv.y*up;
+    vec3 O=eye+float(ortho)*offset;
+    vec3 D=normalize(forward+float(1-ortho)*offset);
+    // The Cycles Z pass records forward depth. March along a unit ray.
+    float surface=texelFetch(depth,pixel,0).x/max(.02,dot(D,forward));
+    vec3 inv=1./(D+vec3(.00000017));
+    vec3 t0=(corner-O)*inv;
+    vec3 t1=(corner+extent-O)*inv;
+    vec3 lo=min(t0,t1),hi=max(t0,t1);
+    float a=max(0.,max(lo.x,max(lo.y,lo.z)));
+    float b=min(surface,min(hi.x,min(hi.y,hi.z)));
+    invsize=1./extent;
+    float tr=1.,col=0.;
+    if(b>a){
+        float stepL=dx*.672;
+        float t=a+stepL*hash(vec2(pixel));
+        vec3 light=normalize(vec3(-.392,.291,.872));
+        for(int j=0;j<520 && tr>.003 && t<b;j++){
+            vec3 pos=O+D*t;
+            float mainD=sampleD(pos);
+            if(mainD<.00017){t+=stepL*2.7;continue;}
+            float local=detailed(pos);
+            if(local>.00071){
+                float optical=local*stepL*density;
+                float lightpath=.079*sampleD(pos+.068*light)+.139*sampleD(pos+.166*light)+.261*sampleD(pos+.342*light)+.396*sampleD(pos+.668*light);
+                float shadow=exp(-2.09*lightpath);
+                float glow=(.519+.443*shadow)*(.817+.193*smoothstep(-.19,.481,pos.z));
+                glow*=clamp(1.053+.095*textureLod(turbul,pos*.41+vec3(.047,0.,-.336)*time,0.).z,.767,1.175);
+                float ash=1.-exp(-optical);
+                col+=glow*ash*tr;
+                tr*=1.-ash;
+            }
+            t+=stepL;
+        }
+    }
+    imageStore(field,pixel,vec4(col*power,1.-tr,0,0));
+}

@@ -1,0 +1,271 @@
+{
+ "shot": "31",
+ "file": "scenes/31.blend",
+ "size": 1042227,
+ "scene": "31  •  近侧车头",
+ "timeline": [
+  1,
+  18
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 52,
+ "camera": "CAM  •  31  •  近侧车头",
+ "objects": 1623,
+ "by_type": {
+  "CAMERA": 1,
+  "EMPTY": 132,
+  "LIGHT": 32,
+  "MESH": 1242,
+  "CURVE": 209,
+  "FONT": 7
+ },
+ "parented": 1606,
+ "actions": 41,
+ "curves": 108,
+ "keyframes": 466,
+ "mesh_data": 432,
+ "shape_keys": 0,
+ "vertices": 62426,
+ "polygons": 47763,
+ "placed_polygons": 96580,
+ "materials": [
+  "Alloy",
+  "Anodised",
+  "Arrow ghost",
+  "Base silver",
+  "Black oxidation",
+  "Black paint",
+  "Cast iron",
+  "Dark glass",
+  "Dim dot",
+  "Dull",
+  "Faint port trim",
+  "Fence gaps",
+  "Frosted tip",
+  "Ink",
+  "Lamp in coach B",
+  "Lens elec",
+  "Light over chalk",
+  "Moulding",
+  "Optical coating",
+  "Pitch",
+  "Pitted steel",
+  "Plated rods",
+  "Reflection  Long stripe",
+  "Reflection  Lower stripe",
+  "Return bead",
+  "Roof wire",
+  "Rotary disk",
+  "Running plate",
+  "Sea glint",
+  "Steel",
+  "Stencil paint",
+  "Stepped highlight",
+  "Train indicators",
+  "Tube white",
+  "Varnish",
+  "Warm white",
+  "Wire",
+  "密封条",
+  "暗条",
+  "纵肋压花板",
+  "荧光面板",
+  "车厢 · 烤漆",
+  "车厢灯",
+  "钢窗框",
+  "雾面乳玻璃"
+ ],
+ "assets": [
+  {
+   "name": "Fira Mono Bold",
+   "kind": "font",
+   "file": "FiraMono-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Bold",
+   "kind": "font",
+   "file": "FiraSans-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Heavy",
+   "kind": "font",
+   "file": "FiraSans-Heavy.otf",
+   "packed": true,
+   "ok": true
+  }
+ ],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 2
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 6
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 32
+  },
+  {
+   "name": "11    ·    车身与滑动门   MTA 0427   /   升降车厢",
+   "count": 609
+  },
+  {
+   "name": "12    ·    顶棚与天线   MTA 0427   /   升降车厢",
+   "count": 213
+  },
+  {
+   "name": "13    ·    承重梁与管线   MTA 0427   /   升降车厢",
+   "count": 175
+  },
+  {
+   "name": "15    ·    交叉连杆",
+   "count": 194
+  },
+  {
+   "name": "16    ·    近处遮挡",
+   "count": 96
+  },
+  {
+   "name": "19   ·   车头雨痕与反光",
+   "count": 296
+  }
+ ],
+ "anchors": [
+  "MTA 0427   /   升降车厢",
+  "Platform side   /   车侧",
+  "Sliding double doors   /   对开门",
+  "Sliding double doors   /   对开门.001",
+  "Lost signal  /  信号失效",
+  "Handrail reflection",
+  "Sliding double doors   /   对开门.002",
+  "Sliding double doors   /   对开门.003",
+  "Lost signal  /  信号失效.001",
+  "Handrail reflection.001",
+  "404   /   拆分霓虹字",
+  "Barrel vault · 拱顶",
+  "CCTV  /  云台",
+  "Pan axis",
+  "Tilt axis",
+  "CCTV  /  云台.001",
+  "Pan axis.001",
+  "Tilt axis.001",
+  "Station roundel   /   点阵牌",
+  "Plenum   /   底架",
+  "Rail bed    /    底轨",
+  "Working span · 长度",
+  "Working span · 长度  •  datum",
+  "Working span · 长度.001",
+  "Working span · 长度  •  datum.001",
+  "Stop marker",
+  "Footpath grille",
+  "Fence",
+  "Neighbouring train"
+ ],
+ "fx": [
+  {
+   "name": "Haze",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 3.347,
+    "h": 2.171,
+    "amount": 0.143,
+    "seed": 87
+   }
+  },
+  {
+   "name": "Fogbank",
+   "parent": null,
+   "settings": {
+    "fx_type": "sky",
+    "screen_space": 1,
+    "w": 1.183,
+    "h": 1.237,
+    "near": 25.62,
+    "fall": 6.017,
+    "hot": 0.141,
+    "cold": 0.015,
+    "spread": 0.381,
+    "amount": 0.814
+   }
+  },
+  {
+   "name": "Hot corner",
+   "parent": "Lost signal  /  信号失效",
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.041,
+    "amount": 0.9396799802780151
+   }
+  },
+  {
+   "name": "Night filter",
+   "parent": null,
+   "settings": {
+    "fx_type": "diffusion",
+    "screen_space": 1,
+    "radius": 0.00164,
+    "soft": 0.314,
+    "threshold": 0.51,
+    "flare": 0.013,
+    "halo": 0.18,
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "Lower camera flare",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.057,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Station glow",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 3.137,
+    "h": 2.919,
+    "amount": 0.017,
+    "seed": 12
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 1032,
+  "source_last": 1049,
+  "timeline_info": "首帧为样片第 1032 帧（从零计）。时长 18 帧。",
+  "exposure": -0.9764416813850403,
+  "haze": 0.0,
+  "grain": 0.811,
+  "glare": 1.427,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.147,
+  "vignette": 0.212
+ },
+ "view_frame": 9,
+ "markers": [
+  {
+   "f": 1,
+   "name": "逆光车窗"
+  },
+  {
+   "f": 12,
+   "name": "车身抬起"
+  }
+ ]
+}

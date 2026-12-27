@@ -1,0 +1,1428 @@
+{
+ "shot": "32",
+ "file": "scenes/32.blend",
+ "size": 1688639,
+ "scene": "32  •  下一站 MPD",
+ "timeline": [
+  1,
+  60
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 45,
+ "camera": "CAM  •  32  •  下一站 MPD",
+ "objects": 4903,
+ "by_type": {
+  "CAMERA": 1,
+  "EMPTY": 388,
+  "LIGHT": 59,
+  "MESH": 3997,
+  "CURVE": 418,
+  "FONT": 40
+ },
+ "parented": 4315,
+ "actions": 163,
+ "curves": 343,
+ "keyframes": 1621,
+ "mesh_data": 1276,
+ "shape_keys": 0,
+ "vertices": 108084,
+ "polygons": 89245,
+ "placed_polygons": 237459,
+ "materials": [
+  "Alloy",
+  "Anodised",
+  "Bakelite",
+  "Base silver",
+  "Bin liner",
+  "Black oxidation",
+  "Black paint",
+  "Bone",
+  "Casing",
+  "Cast iron",
+  "Concrete",
+  "Dark glass",
+  "Dim dot",
+  "Drain asphalt",
+  "Drier stone",
+  "Dull",
+  "Glint on hood  00",
+  "Glint on hood  01",
+  "Gutter masonry",
+  "Ink",
+  "Lens elec",
+  "Moulding",
+  "Newsprint logo",
+  "Oil on tar",
+  "Old print",
+  "Optical coating",
+  "Patch",
+  "Pitch",
+  "Pitted steel",
+  "Plaster",
+  "Plated rods",
+  "Poster ink",
+  "Poster ink -11.4",
+  "Poster ink -12.1",
+  "Puddle",
+  "Reflection  Canopy strip",
+  "Reflection  Silver bar",
+  "Reflection  Trolley stripe",
+  "Reflection  Underside",
+  "Road tiles",
+  "Roof wire",
+  "Rotary disk",
+  "Rubber",
+  "Running plate",
+  "Station pixels",
+  "Steel",
+  "Stencil paint",
+  "Train indicators",
+  "Tube white",
+  "Varnish",
+  "Warm white",
+  "Wet stone",
+  "Wire",
+  "密封条",
+  "暗条",
+  "纵肋压花板",
+  "荧光面板",
+  "车厢 · 烤漆",
+  "车厢灯",
+  "钢窗框",
+  "雾面乳玻璃"
+ ],
+ "assets": [
+  {
+   "name": "Fira Mono Bold",
+   "kind": "font",
+   "file": "FiraMono-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Bold",
+   "kind": "font",
+   "file": "FiraSans-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Heavy",
+   "kind": "font",
+   "file": "FiraSans-Heavy.otf",
+   "packed": true,
+   "ok": true
+  }
+ ],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 6
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 88
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 59
+  },
+  {
+   "name": "11    ·    车身与滑动门   MTA 0427   /   升降车厢",
+   "count": 609
+  },
+  {
+   "name": "12    ·    顶棚与天线   MTA 0427   /   升降车厢",
+   "count": 213
+  },
+  {
+   "name": "13    ·    承重梁与管线   MTA 0427   /   升降车厢",
+   "count": 164
+  },
+  {
+   "name": "15    ·    主升降机",
+   "count": 194
+  },
+  {
+   "name": "11    ·    车身与滑动门   后排 1",
+   "count": 322
+  },
+  {
+   "name": "12    ·    顶棚与天线   后排 1",
+   "count": 30
+  },
+  {
+   "name": "13    ·    承重梁与管线   后排 1",
+   "count": 67
+  },
+  {
+   "name": "16    ·    远景液压支架 1",
+   "count": 176
+  },
+  {
+   "name": "11    ·    车身与滑动门   后排 2",
+   "count": 322
+  },
+  {
+   "name": "12    ·    顶棚与天线   后排 2",
+   "count": 30
+  },
+  {
+   "name": "13    ·    承重梁与管线   后排 2",
+   "count": 89
+  },
+  {
+   "name": "16    ·    远景液压支架 2",
+   "count": 176
+  },
+  {
+   "name": "20    ·    月台与水迹",
+   "count": 744
+  },
+  {
+   "name": "21    ·    天线与脚手架",
+   "count": 452
+  },
+  {
+   "name": "22    ·    路边区域",
+   "count": 85
+  },
+  {
+   "name": "23    ·    四轮购物车",
+   "count": 62
+  },
+  {
+   "name": "24    ·    下一站",
+   "count": 169
+  },
+  {
+   "name": "31   ·   列车晴雨罩及车厢底纹",
+   "count": 79
+  },
+  {
+   "name": "32    ·   机电箱与阴雨路沿",
+   "count": 571
+  },
+  {
+   "name": "33    ·   独立灯带",
+   "count": 2
+  },
+  {
+   "name": "34    ·   烟雾中的街道反光",
+   "count": 30
+  },
+  {
+   "name": "35   ·   雨后的蒸汽和擦亮边缘",
+   "count": 164
+  }
+ ],
+ "anchors": [
+  "MTA 0427   /   升降车厢",
+  "远景站场 1",
+  "后排 1",
+  "远景站场 2",
+  "后排 2",
+  "偏航角    /    pitch readout",
+  "Platform side   /   车侧",
+  "Sliding double doors   /   对开门",
+  "Sliding double doors   /   对开门.001",
+  "Lost signal  /  信号失效",
+  "Handrail reflection",
+  "Sliding double doors   /   对开门.002",
+  "Sliding double doors   /   对开门.003",
+  "Lost signal  /  信号失效.001",
+  "Handrail reflection.001",
+  "404   /   拆分霓虹字",
+  "Barrel vault · 拱顶",
+  "CCTV  /  云台",
+  "Pan axis",
+  "Tilt axis",
+  "CCTV  /  云台.001",
+  "Pan axis.001",
+  "Tilt axis.001",
+  "Station roundel   /   点阵牌",
+  "Plenum   /   底架",
+  "Rail bed    /    底轨",
+  "Working span · 长度",
+  "Working span · 长度  •  datum",
+  "Working span · 长度.001",
+  "Working span · 长度  •  datum.001",
+  "Platform side   /   车侧.001",
+  "Sliding double doors   /   对开门.004",
+  "Sliding double doors   /   对开门.005",
+  "Lost signal  /  信号失效.002",
+  "Handrail reflection.002",
+  "Barrel vault · 拱顶.001",
+  "Plenum   /   底架.001",
+  "Rail bed    /    底轨.001",
+  "Working span · 长度.002",
+  "Working span · 长度  •  datum.002",
+  "Working span · 长度.003",
+  "Working span · 长度  •  datum.003",
+  "Platform side   /   车侧.002",
+  "Sliding double doors   /   对开门.006",
+  "Sliding double doors   /   对开门.007",
+  "Lost signal  /  信号失效.003",
+  "Handrail reflection.003",
+  "Barrel vault · 拱顶.002",
+  "Plenum   /   底架.002",
+  "Rail bed    /    底轨.002",
+  "Working span · 长度.004",
+  "Working span · 长度  •  datum.004",
+  "Working span · 长度.005",
+  "Working span · 长度  •  datum.005",
+  "Service apron",
+  "Rain street",
+  "Site fence",
+  "Site fence.001",
+  "Site fence.002",
+  "Site fence.003",
+  "Site fence.004",
+  "Track access",
+  "Rear fence",
+  "Communications",
+  "Ticket kiosk",
+  "Waste basket / 路边垃圾筒",
+  "Refuse bag / 皱褶袋",
+  "Refuse bag / 皱褶袋.001",
+  "Refuse bag / 皱褶袋.002",
+  "Cone   /   交通锥",
+  "Hydrant  /  消防栓",
+  "Cone   /   交通锥.001",
+  "Swing   /   购物车",
+  "Axle",
+  "Axle.001",
+  "Axle.002",
+  "Axle.003",
+  "下一站滚动导向牌",
+  "Strap 1",
+  "Strap 2",
+  "Strap 3",
+  "Strap 4",
+  "Strap 5",
+  "Strap 6",
+  "Strap 7",
+  "Strap 8",
+  "Next stop  /  文字",
+  "MAC  •  Press rack",
+  "Fly poster",
+  "Fly poster.001",
+  "Fly poster.002",
+  "Fly poster.003",
+  "Poster board",
+  "Poster board.001"
+ ],
+ "fx": [
+  {
+   "name": "Signal flutter",
+   "parent": "下一站滚动导向牌",
+   "settings": {
+    "fx_type": "shred",
+    "w": 4.631,
+    "h": 0.717,
+    "amount": 0.21997280418872833,
+    "seed": 237
+   }
+  },
+  {
+   "name": "Skyline",
+   "parent": null,
+   "settings": {
+    "fx_type": "sky",
+    "screen_space": 1,
+    "w": 0.581,
+    "h": 0.677,
+    "near": 67.711,
+    "fall": 13.331,
+    "height": 0.073,
+    "hot": 0.239,
+    "cold": 0.016,
+    "spread": 0.291,
+    "speed": 0.493,
+    "amount": 0.873,
+    "bokeh": 0.0006
+   }
+  },
+  {
+   "name": "Billow 00",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 6.977,
+    "h": 3.613,
+    "amount": 0.2276567667722702,
+    "spread": 0.223,
+    "speed": 0.637,
+    "seed": 567
+   }
+  },
+  {
+   "name": "Billow 01",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 6.791,
+    "h": 3.143,
+    "amount": 0.2193278670310974,
+    "spread": 0.223,
+    "speed": 0.637,
+    "seed": 1054
+   }
+  },
+  {
+   "name": "Billow 02",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 4.137,
+    "h": 3.371,
+    "amount": 0.14644993841648102,
+    "spread": 0.223,
+    "speed": 0.637,
+    "seed": 1541
+   }
+  },
+  {
+   "name": "Billow 03",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 3.247,
+    "h": 2.184,
+    "amount": 0.14644993841648102,
+    "spread": 0.223,
+    "speed": 0.637,
+    "seed": 2028
+   }
+  },
+  {
+   "name": "Billow 04",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 6.339,
+    "h": 1.147,
+    "amount": 0.09994688630104065,
+    "spread": 0.223,
+    "speed": 0.637,
+    "seed": 2515
+   }
+  },
+  {
+   "name": "Billow 05",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 4.116,
+    "h": 3.173,
+    "amount": 0.07912461459636688,
+    "spread": 0.223,
+    "speed": 0.637,
+    "seed": 3002
+   }
+  },
+  {
+   "name": "Billow 06",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 2.174,
+    "h": 2.417,
+    "amount": 0.0923120528459549,
+    "spread": 0.223,
+    "speed": 0.637,
+    "seed": 3489
+   }
+  },
+  {
+   "name": "Neon glow",
+   "parent": "404   /   拆分霓虹字",
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.023,
+    "amount": 0.614
+   }
+  },
+  {
+   "name": "Brian Yoo",
+   "parent": null,
+   "settings": {
+    "fx_type": "credit",
+    "name_a": "BRIAN",
+    "name_b": "YOO",
+    "font_h": 0.0193,
+    "aspect": 0.66,
+    "tracking": 0.176,
+    "amount": 0.9293004870414734,
+    "glitch": 0.0,
+    "register": 0.312
+   }
+  },
+  {
+   "name": "Surname",
+   "parent": null,
+   "settings": {
+    "fx_type": "route",
+    "b_x": 8.866,
+    "b_y": -1.172,
+    "b_z": 7.271,
+    "arrow": 0,
+    "amount": 0.551
+   }
+  },
+  {
+   "name": "Aerial.002",
+   "parent": "Whip mast",
+   "settings": {
+    "fx_type": "monitor",
+    "ink": 1,
+    "seed": 47,
+    "alert": 0,
+    "width": 0.022,
+    "fill_state": 0.071,
+    "amount": 0.4573986530303955
+   }
+  },
+  {
+   "name": "Target ring",
+   "parent": "Whip mast",
+   "settings": {
+    "fx_type": "register",
+    "ink": 1,
+    "width": 0.0431,
+    "close": 0.141,
+    "amount": 0.36959123611450195
+   }
+  },
+  {
+   "name": "Node 1",
+   "parent": "Communications",
+   "settings": {
+    "fx_type": "monitor",
+    "ink": 2,
+    "width": 0.03,
+    "amount": 0.7154541611671448,
+    "alert": 0,
+    "seed": 153
+   }
+  },
+  {
+   "name": "Projection 0",
+   "parent": "Whip mast",
+   "settings": {
+    "fx_type": "route",
+    "ink": 2,
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 1.0,
+    "amount": 0.7423125505447388,
+    "travel": 1.0
+   }
+  },
+  {
+   "name": "Node 2",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "monitor",
+    "ink": 1,
+    "width": 0.021,
+    "amount": 0.7152828574180603,
+    "alert": 0,
+    "seed": 154
+   }
+  },
+  {
+   "name": "Projection 1",
+   "parent": "Whip mast",
+   "settings": {
+    "fx_type": "route",
+    "ink": 2,
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 1.0,
+    "amount": 0.7423125505447388,
+    "travel": 1.0
+   }
+  },
+  {
+   "name": "Node 3",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "monitor",
+    "ink": 2,
+    "width": 0.027,
+    "amount": 0.7150316834449768,
+    "alert": 0,
+    "seed": 155
+   }
+  },
+  {
+   "name": "Projection 2",
+   "parent": "Whip mast",
+   "settings": {
+    "fx_type": "route",
+    "ink": 2,
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 1.0,
+    "amount": 0.7423125505447388,
+    "travel": 1.0
+   }
+  },
+  {
+   "name": "Node 4",
+   "parent": "Hydrant  /  消防栓",
+   "settings": {
+    "fx_type": "monitor",
+    "ink": 2,
+    "width": 0.018,
+    "amount": 0.7146481275558472,
+    "alert": 1,
+    "seed": 156
+   }
+  },
+  {
+   "name": "Node 5",
+   "parent": "Pick-up.001",
+   "settings": {
+    "fx_type": "monitor",
+    "ink": 2,
+    "width": 0.023,
+    "amount": 0.714031994342804,
+    "alert": 0,
+    "seed": 157
+   }
+  },
+  {
+   "name": "Node 6",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "monitor",
+    "ink": 0,
+    "width": 0.022,
+    "amount": 0.7081607580184937,
+    "alert": 0,
+    "seed": 158
+   }
+  },
+  {
+   "name": "Telemetry 1",
+   "parent": "Node 2",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "arrow": 0,
+    "ink": 1,
+    "amount": 0.7691284418106079
+   }
+  },
+  {
+   "name": "Telemetry 4",
+   "parent": "Node 5",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "arrow": 0,
+    "ink": 1,
+    "amount": 0.7683414816856384
+   }
+  },
+  {
+   "name": "Telemetry 5",
+   "parent": "Node 6",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "arrow": 1,
+    "ink": 1,
+    "amount": 0.768322229385376
+   }
+  },
+  {
+   "name": "ID",
+   "parent": "Node 1",
+   "settings": {
+    "fx_type": "readout",
+    "label": "ANTENNA.EXE",
+    "size": 9.996,
+    "amount": 0.796,
+    "ink": 0
+   }
+  },
+  {
+   "name": "ID.001",
+   "parent": "Swing   /   购物车",
+   "settings": {
+    "fx_type": "readout",
+    "label": "SHOP.CART",
+    "size": 9.641,
+    "amount": 0.571,
+    "ink": 0
+   }
+  },
+  {
+   "name": "ID.002",
+   "parent": "Node 2",
+   "settings": {
+    "fx_type": "readout",
+    "label": "INSTANCE.01",
+    "size": 8.719,
+    "amount": 0.69,
+    "ink": 0
+   }
+  },
+  {
+   "name": "Position",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "ticks",
+    "count": 29,
+    "length": 0.218,
+    "ink": 0,
+    "amount": 0.35476404428482056
+   }
+  },
+  {
+   "name": "Resync",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "shred",
+    "w": 2.843,
+    "h": 2.451,
+    "seed": 367,
+    "amount": 0.1940000057220459
+   }
+  },
+  {
+   "name": "Shiver",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "shred",
+    "w": 2.387,
+    "h": 3.123,
+    "seed": 371,
+    "amount": 0.12557141482830048
+   }
+  },
+  {
+   "name": "Track breakup",
+   "parent": "Swing   /   购物车",
+   "settings": {
+    "fx_type": "shred",
+    "w": 2.251,
+    "h": 1.772,
+    "seed": 116,
+    "amount": 0.41512250900268555
+   }
+  },
+  {
+   "name": "Corner",
+   "parent": "偏航角    /    pitch readout",
+   "settings": {
+    "fx_type": "micro",
+    "ink": 0,
+    "amount": 0.6812233328819275
+   }
+  },
+  {
+   "name": "Corner.001",
+   "parent": "偏航角    /    pitch readout",
+   "settings": {
+    "fx_type": "micro",
+    "ink": 0,
+    "amount": 0.6812233328819275
+   }
+  },
+  {
+   "name": "Corner.002",
+   "parent": "偏航角    /    pitch readout",
+   "settings": {
+    "fx_type": "micro",
+    "ink": 0,
+    "amount": 0.6812233328819275
+   }
+  },
+  {
+   "name": "Corner.003",
+   "parent": "偏航角    /    pitch readout",
+   "settings": {
+    "fx_type": "micro",
+    "ink": 0,
+    "amount": 0.6812233328819275
+   }
+  },
+  {
+   "name": "Boundary",
+   "parent": "Corner",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "arrow": 0,
+    "amount": 0.42839816212654114
+   }
+  },
+  {
+   "name": "Boundary.001",
+   "parent": "Corner.001",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "arrow": 0,
+    "amount": 0.42839816212654114
+   }
+  },
+  {
+   "name": "Boundary.002",
+   "parent": "Corner.002",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "arrow": 0,
+    "amount": 0.42839816212654114
+   }
+  },
+  {
+   "name": "Boundary.003",
+   "parent": "Corner.003",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "arrow": 0,
+    "amount": 0.42839816212654114
+   }
+  },
+  {
+   "name": "Boundary.004",
+   "parent": "Corner.001",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "arrow": 0,
+    "amount": 0.42839816212654114
+   }
+  },
+  {
+   "name": "Centre",
+   "parent": "偏航角    /    pitch readout",
+   "settings": {
+    "fx_type": "monitor",
+    "width": 0.011,
+    "fill_state": 0.647,
+    "alert": 0,
+    "ink": 0,
+    "amount": 0.509592592716217
+   }
+  },
+  {
+   "name": "Asphalt water",
+   "parent": null,
+   "settings": {
+    "fx_type": "street_reflection",
+    "screen_space": 1,
+    "top": 0.924,
+    "distance": 69.0,
+    "pitch": 317.0,
+    "amount": 0.974,
+    "seed": 528
+   }
+  },
+  {
+   "name": "Old glass",
+   "parent": null,
+   "settings": {
+    "fx_type": "diffusion",
+    "screen_space": 1,
+    "radius": 0.001113,
+    "soft": 0.249,
+    "threshold": 0.511,
+    "halo": 0.181,
+    "flare": 0.019,
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "Steam on platform",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 2.373,
+    "h": 2.514,
+    "seed": 3641,
+    "spread": 0.243,
+    "speed": 0.77,
+    "amount": 0.08399999886751175
+   }
+  },
+  {
+   "name": "Steam on platform.001",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 2.6430000000000002,
+    "h": 2.694,
+    "seed": 3962,
+    "spread": 0.243,
+    "speed": 0.77,
+    "amount": 0.08399999886751175
+   }
+  },
+  {
+   "name": "Steam on platform.002",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 2.9130000000000003,
+    "h": 2.8739999999999997,
+    "seed": 4283,
+    "spread": 0.243,
+    "speed": 0.77,
+    "amount": 0.08399999886751175
+   }
+  },
+  {
+   "name": "Steam on platform.003",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 3.1830000000000003,
+    "h": 3.054,
+    "seed": 4604,
+    "spread": 0.243,
+    "speed": 0.77,
+    "amount": 0.08399999886751175
+   }
+  },
+  {
+   "name": "Steam on platform.004",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 3.4530000000000003,
+    "h": 3.234,
+    "seed": 4925,
+    "spread": 0.243,
+    "speed": 0.77,
+    "amount": 0.08399999886751175
+   }
+  },
+  {
+   "name": "Glitch block 00",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 1.769,
+    "h": 0.661,
+    "seed": 173,
+    "amount": 0.4429999887943268,
+    "cell": 1.649
+   }
+  },
+  {
+   "name": "Glitch block 01",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 1.561,
+    "h": 0.661,
+    "seed": 792,
+    "amount": 0.4429999887943268,
+    "cell": 1.649
+   }
+  },
+  {
+   "name": "Glitch block 02",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 1.046,
+    "h": 0.661,
+    "seed": 1411,
+    "amount": 0.4429999887943268,
+    "cell": 1.649
+   }
+  },
+  {
+   "name": "Glitch block 03",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 1.674,
+    "h": 0.661,
+    "seed": 2030,
+    "amount": 0.4429999887943268,
+    "cell": 1.649
+   }
+  },
+  {
+   "name": "Glitch block 04",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 1.986,
+    "h": 0.661,
+    "seed": 2649,
+    "amount": 0.4429999887943268,
+    "cell": 1.649
+   }
+  },
+  {
+   "name": "Glitch block 05",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 1.174,
+    "h": 0.661,
+    "seed": 3268,
+    "amount": 0.4429999887943268,
+    "cell": 1.649
+   }
+  },
+  {
+   "name": "Flash on sign",
+   "parent": "下一站滚动导向牌",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 2.947,
+    "h": 0.66,
+    "seed": 871,
+    "amount": 0.477093368768692,
+    "cell": 1.413
+   }
+  },
+  {
+   "name": "Moving stairs",
+   "parent": null,
+   "settings": {
+    "fx_type": "breakup",
+    "w": 4.177,
+    "h": 1.117,
+    "seed": 341,
+    "amount": 0.44033923745155334,
+    "cell": 2.61
+   }
+  },
+  {
+   "name": "Lost frame under car",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 1.831,
+    "h": 0.789,
+    "seed": 41,
+    "amount": 0.4731273949146271,
+    "cell": 1.746
+   }
+  },
+  {
+   "name": "Panel.016",
+   "parent": "MAC  •  Press rack",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 2.476,
+    "h": 1.491,
+    "seed": 336,
+    "amount": 0.9369999766349792,
+    "cell": 2.637
+   }
+  },
+  {
+   "name": "Aisle",
+   "parent": "Swing   /   购物车",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 1.467,
+    "h": 1.261,
+    "seed": 139,
+    "amount": 0.56931072473526,
+    "cell": 1.837
+   }
+  },
+  {
+   "name": "Aerial spot",
+   "parent": "Whip mast",
+   "settings": {
+    "fx_type": "plot",
+    "mode": 3,
+    "width": 23.7,
+    "ink": 1,
+    "amount": 0.8040369749069214
+   }
+  },
+  {
+   "name": "Aerial return",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "plot",
+    "mode": 2,
+    "corner": 1,
+    "width": 29.0,
+    "ink": 2,
+    "amount": 0.7552275657653809
+   }
+  },
+  {
+   "name": "Meter link 0",
+   "parent": "Aerial spot",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "ink": 0,
+    "arrow": 0,
+    "gain": 0.973,
+    "amount": 0.6209999918937683
+   }
+  },
+  {
+   "name": "Tracking pin",
+   "parent": "Communications",
+   "settings": {
+    "fx_type": "plot",
+    "mode": 2,
+    "corner": 4,
+    "ink": 0,
+    "width": 17.311,
+    "amount": 0.4985087215900421
+   }
+  },
+  {
+   "name": "Meter link 1",
+   "parent": "Aerial spot",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "ink": 0,
+    "arrow": 0,
+    "gain": 0.973,
+    "amount": 0.6209999918937683
+   }
+  },
+  {
+   "name": "Tracking pin.001",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "plot",
+    "mode": 2,
+    "corner": 4,
+    "ink": 0,
+    "width": 17.311,
+    "amount": 0.4985087215900421
+   }
+  },
+  {
+   "name": "Meter link 2",
+   "parent": "Aerial spot",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "ink": 0,
+    "arrow": 0,
+    "gain": 0.973,
+    "amount": 0.6209999918937683
+   }
+  },
+  {
+   "name": "Tracking pin.002",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "plot",
+    "mode": 2,
+    "corner": 4,
+    "ink": 0,
+    "width": 17.311,
+    "amount": 0.4985087215900421
+   }
+  },
+  {
+   "name": "Meter link 3",
+   "parent": "Aerial spot",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "ink": 0,
+    "arrow": 0,
+    "gain": 0.973,
+    "amount": 0.6209999918937683
+   }
+  },
+  {
+   "name": "Lower span 0",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "plot",
+    "mode": 2,
+    "width": 39.0,
+    "ink": 2,
+    "corner": 2,
+    "amount": 0.7110000252723694
+   }
+  },
+  {
+   "name": "Lower span 1",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "plot",
+    "mode": 2,
+    "width": 39.0,
+    "ink": 2,
+    "corner": 2,
+    "amount": 0.7110000252723694
+   }
+  },
+  {
+   "name": "Hub acknowledgment",
+   "parent": null,
+   "settings": {
+    "fx_type": "plot",
+    "mode": 2,
+    "width": 78.1,
+    "corner": 1,
+    "ink": 2,
+    "amount": 0.14957870543003082
+   }
+  },
+  {
+   "name": "Cone in scan",
+   "parent": "Hydrant  /  消防栓",
+   "settings": {
+    "fx_type": "plot",
+    "mode": 4,
+    "width": 9.1,
+    "count": 3,
+    "ink": 1,
+    "amount": 0.5723125338554382
+   }
+  },
+  {
+   "name": "Steam rear train",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 5.417,
+    "h": 2.246,
+    "seed": 612,
+    "spread": 0.217,
+    "speed": 0.776,
+    "amount": 0.053
+   }
+  },
+  {
+   "name": "Steam rear train.001",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 5.417,
+    "h": 2.246,
+    "seed": 613,
+    "spread": 0.217,
+    "speed": 0.776,
+    "amount": 0.053
+   }
+  },
+  {
+   "name": "Steam under side light",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 2.511,
+    "h": 2.674,
+    "amount": 0.027,
+    "seed": 353,
+    "speed": 0.83,
+    "spread": 0.33
+   }
+  },
+  {
+   "name": "Steam under side light.001",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 2.511,
+    "h": 2.674,
+    "amount": 0.027,
+    "seed": 377,
+    "speed": 0.83,
+    "spread": 0.33
+   }
+  },
+  {
+   "name": "Steam under side light.002",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 2.511,
+    "h": 2.674,
+    "amount": 0.027,
+    "seed": 512,
+    "speed": 0.83,
+    "spread": 0.33
+   }
+  },
+  {
+   "name": "Low steam  0",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 2.941,
+    "h": 1.869,
+    "seed": 1276,
+    "spread": 0.277,
+    "speed": 0.683,
+    "amount": 0.10333818197250366
+   }
+  },
+  {
+   "name": "Low steam  1",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 2.941,
+    "h": 1.869,
+    "seed": 1277,
+    "spread": 0.277,
+    "speed": 0.683,
+    "amount": 0.10333818197250366
+   }
+  },
+  {
+   "name": "Pits  00",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 1.008,
+    "h": 0.271,
+    "cell": 1.617,
+    "seed": 518,
+    "amount": 0.42385315895080566
+   }
+  },
+  {
+   "name": "Pits  01",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 1.008,
+    "h": 0.271,
+    "cell": 1.617,
+    "seed": 519,
+    "amount": 0.42385315895080566
+   }
+  },
+  {
+   "name": "Pits  02",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 1.008,
+    "h": 0.271,
+    "cell": 1.617,
+    "seed": 520,
+    "amount": 0.42385315895080566
+   }
+  },
+  {
+   "name": "Shopcart step",
+   "parent": "Swing   /   购物车",
+   "settings": {
+    "fx_type": "plot",
+    "mode": 2,
+    "width": 37.0,
+    "corner": 4,
+    "ink": 1,
+    "amount": 0.6628546714782715
+   }
+  },
+  {
+   "name": "Aerial cross",
+   "parent": "Communications",
+   "settings": {
+    "fx_type": "plot",
+    "mode": 2,
+    "width": 49.38,
+    "corner": 2,
+    "ink": 2,
+    "amount": 0.7621987462043762
+   }
+  },
+  {
+   "name": "Aerial data",
+   "parent": "Communications",
+   "settings": {
+    "fx_type": "plot",
+    "mode": 3,
+    "width": 23.719,
+    "cross": 0,
+    "ink": 2,
+    "amount": 0.9754868745803833
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 1050,
+  "source_last": 1109,
+  "timeline_info": "首帧为样片第 1050 帧（从零计）。时长 60 帧。",
+  "exposure": -0.831,
+  "haze": 0.0,
+  "grain": 0.868,
+  "glare": 1.171,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.27,
+  "vignette": 0.324
+ },
+ "view_frame": 32,
+ "markers": [
+  {
+   "f": 2,
+   "name": "Start"
+  },
+  {
+   "f": 8,
+   "name": "起升"
+  },
+  {
+   "f": 15,
+   "name": "复位"
+  },
+  {
+   "f": 27,
+   "name": "到站"
+  },
+  {
+   "f": 47,
+   "name": "回落"
+  },
+  {
+   "f": 56,
+   "name": "反弹"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NYC 26 · 镜头与制作流程</title>
+<style>
+@font-face{font-family:display;src:url("三维重建/assets/fonts/FiraSans-Heavy.otf")}@font-face{font-family:mono;src:url("三维重建/assets/fonts/FiraMono-Medium.otf")}
+*{box-sizing:border-box}body{margin:auto;background:#0b0d0e;color:#eff1ee;font:16px/1.7 system-ui,'Microsoft YaHei',sans-serif;max-width:1660px;padding:28px 4vw 60px}a,button,input{color:inherit;font:inherit}a{text-decoration-color:#638b80;text-underline-offset:5px}button{background:none;border:none;text-align:left;cursor:pointer}button:hover,a:hover{color:#a5ffd9}h1,h2,p{margin:0}header,footer,.row,.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}header{border-bottom:1px solid #363b3c;padding:14px 0 26px;margin-bottom:32px}h1{font:36px display}small,em,time{font:14px mono;color:#93dec8;letter-spacing:.04em}small{color:#abb5b2}h2{font-size:27px}.nav{justify-content:start;gap:18px}main{display:grid;grid-template-columns:228px 1fr;gap:34px}aside{min-width:0}#shots{max-height:77vh;overflow:auto;scrollbar-width:thin;scrollbar-color:#526a64 #181a1b}#shots button{display:block;width:100%;padding:9px 12px;font-size:14px}#shots button em{margin-right:12px}button[aria-pressed=true]{background:#19332d;color:#affbe1}#query{width:100%;padding:9px 14px;background:#171a1b;border:1px solid #424949;margin-bottom:14px}section{min-width:0}figure{margin:18px 0 10px;position:relative;background:black;overflow:hidden;aspect-ratio:3840/1734}figure img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain}#wipe{clip-path:inset(0 50% 0 0)}#line{width:1px;height:100%;position:absolute;top:0;left:50%;background:#efeae2}#trim{display:flex;gap:12px;align-items:center;color:#aab7b2;font-size:14px}#slider{accent-color:#93dec8;flex:1;min-width:80px}#strip{display:flex;gap:6px;overflow:auto;padding:12px 0}#strip img{width:98px;display:block}#strip button{padding:2px;color:#b8c2bf;font:12px mono;text-align:center}#strip button[aria-pressed=true]{color:#a2ffe0;outline:1px solid #93dec8;outline-offset:-1px}#note{margin:8px 0 14px;max-width:850px}#files a{font-size:15px}details{border-top:1px solid #333b3a;padding:12px 0;margin-top:16px}summary{cursor:pointer}#layers{max-height:285px;overflow:auto;color:#afbfba;font-size:14px;overflow-wrap:anywhere}.break{margin-top:40px;padding-top:28px;border-top:1px solid #363b3c}.break img{width:100%;display:block}.break button{font-size:15px;padding:8px 12px}.break .nav{margin:16px 0;gap:7px}footer{margin-top:40px;font-size:14px;color:#acbcb7}
+@media(max-width:840px){main{display:block}header{padding-top:0;margin-bottom:15px}#shots{display:flex;overflow-x:auto;max-height:none;margin-bottom:18px;white-space:nowrap}#shots button{width:auto}#query{margin-bottom:4px}body{padding-top:12px}h1{font-size:28px}h2{font-size:22px}small,em,time{font-size:12px}.nav{gap:12px}}
+</style></head>
+<body><header><div><em>ASTRA6.3　/　BLENDER STUDY</em><h1>NYC 26　镜头索引</h1></div><nav class="nav"><a href="#breakdown">分层渲染</a><a href="README.md">使用说明</a><a href="NOTICE.md">署名与授权</a></nav></header>
+<main><aside><input type="search" placeholder="镜号或场景名称" aria-label="筛选镜头" id="query"><div id="shots"></div></aside>
+<section><div class="row"><h2 id="title"></h2><time id="time"></time></div>
+<figure><img id="final" alt="本项目合成样帧"><img id="wipe" alt="本项目灰模"><span id="line"></span></figure>
+<div id="trim">灰模<input id="slider" type="range" min="0" max="100" value="50" aria-label="灰模覆盖比例">合成</div>
+<div id="strip"></div><p id="note"></p><div class="nav" id="files"></div><details><summary id="stats"></summary><div id="layers"></div></details>
+<small>拖动滑杆对照同机位灰模与合成图。点击其他样帧可查看运动过程，首帧按钮恢复对照。</small></section></main>
+<section class="break" id="breakdown"><em>RENDER BREAKDOWN　/　04</em><h2>从部件装配到最终合成</h2>
+<div class="nav" id="heroes"></div><img id="stage" alt="分层制作样例"><div class="nav" id="steps"></div></section>
+<footer><span>AnimatingAntier　/　非官方临摹研究 · 50 个可编辑工程</span><a href="https://www.bilibili.com/video/BV1vAhb6QEcV">参考视频 · @多罗的笔记 ↗</a></footer>
+<script src="三维重建/review/index.js"></script>
+<script>
+const $=k=>document.getElementById(k), all=window.MPD_INDEX.shots.slice(0,49), base='三维重建/', pics=base+'review/';
+function button(m,t,action){const b=document.createElement('button');b.textContent=t;m.append(b);b.onclick=()=>{for(const x of m.children)x.setAttribute('aria-pressed',String(x===b));action()};return b}
+function link(t,u){let a=document.createElement('a');a.href=base+u;a.textContent=t;$('files').append(a)}
+function split(){let v=Number($('slider').value);$('wipe').style.clipPath='inset(0 '+(100-v)+'% 0 0)';$('line').style.left=v+'%'}
+$('slider').oninput=split;
+function pick(q){
+ $('title').textContent=q.id+'　'+q.label;$('time').textContent=q.inFrame+' — '+q.outFrame+'  /  24 FPS';
+ $('note').textContent=q.note;$('files').replaceChildren();link(q.id==='00'?'灯盘 .blend':'打开 .blend',q.file);if(q.id==='00')link('字模 .blend',q.typecase.file);link('建模源码',q.code);link('场景清单','manifest/'+q.id+'.json');
+ $('stats').textContent=q.objects.toLocaleString()+' 个物体 · '+q.keyframes.toLocaleString()+' 个关键帧 · '+q.layers.length+' 组合成参数';
+ $('layers').replaceChildren();for(const v of q.layers){const p=document.createElement('p');p.textContent=(v.name||v.type)+'　'+v.params.join(' / ');$('layers').append(p)}
+ $('strip').replaceChildren();$('wipe').src=pics+'model/'+q.stills[0].pic;
+ q.stills.forEach((item,i)=>{const b=button($('strip'),'#'+item.k,()=>{$('final').src=pics+item.pic;$('trim').hidden=i>0;$('trim').style.display=i?'none':'flex';$('line').style.display=i?'none':'block';$('wipe').style.display=i?'none':'block';split()});let im=document.createElement('img');im.src=pics+item.pic;im.alt='';b.prepend(im)});
+ $('strip').firstElementChild.click()
+}
+for(const q of all)button($('shots'),q.id+'　'+q.label,()=>pick(q));
+$('query').oninput=()=>{let v=$('query').value.trim();for(let b of $('shots').children)b.style.display=b.textContent.includes(v)?'':'none'};
+const n=Number(new URLSearchParams(location.search).get('shot')??'45');$('shots').children[Number.isInteger(n)&&all[n]?n:45].click();
+let shot='03',step='071';
+function draw(){$('stage').src='流程长片制作/review/pass_'+shot+'_'+step+'.jpg'}
+for(const v of ['03','28','37','45'])button($('heroes'),v+'　'+all[Number(v)].label,()=>{shot=v;draw()});
+['装配中','完整灰模','深度通道','材质与灯光','光学合成','最终合成'].forEach((v,i)=>button($('steps'),v,()=>{step=['017','071','100','136','172','208'][i];draw()}));
+$('heroes').firstElementChild.click();$('steps').children[1].click();
+</script></body></html>

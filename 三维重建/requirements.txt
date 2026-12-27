@@ -1,0 +1,10 @@
+# Windows x64, Python 3.13
+numpy==2.2.6
+scipy==1.17.1
+opencv-python-headless==4.13.0.92
+Pillow==12.3.0
+fonttools==4.61.1
+OpenEXR==3.5.5
+moderngl==5.13.0
+glcontext==3.2.0
+resvg-py==0.5.0

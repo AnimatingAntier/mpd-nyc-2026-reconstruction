@@ -1,0 +1,814 @@
+{
+ "shot": "42",
+ "file": "scenes/42.blend",
+ "size": 2699325,
+ "scene": "42  •  街角火炬信号",
+ "timeline": [
+  1,
+  20
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 57,
+ "camera": "CAM  •  42  •  街角火炬信号",
+ "objects": 2032,
+ "by_type": {
+  "CAMERA": 1,
+  "EMPTY": 184,
+  "LIGHT": 36,
+  "MESH": 1540,
+  "CURVE": 240,
+  "FONT": 31
+ },
+ "parented": 1978,
+ "actions": 112,
+ "curves": 368,
+ "keyframes": 3513,
+ "mesh_data": 606,
+ "shape_keys": 0,
+ "vertices": 121072,
+ "polygons": 90488,
+ "placed_polygons": 154944,
+ "materials": [
+  "05_Atlas",
+  "07_Lady",
+  "08_Proof",
+  "09_Supra",
+  "10_Store",
+  "11_Twelve",
+  "12_Pollen",
+  "Aggregate",
+  "Alloy",
+  "Aluminium",
+  "Amber reflector",
+  "Arc reflection 0",
+  "Arc reflection 1",
+  "Arc reflection 2",
+  "Arc reflection 3",
+  "Basalt",
+  "Bicycle hub",
+  "Black façades",
+  "Black oxidation",
+  "Black paint",
+  "Blackwall",
+  "Bluestone",
+  "Bone",
+  "Bright sidewall",
+  "Cab vinyl",
+  "Cable way",
+  "Casing",
+  "Cast iron",
+  "Cast trim",
+  "Chipped black",
+  "Chipped strip",
+  "Chrome",
+  "Commuter",
+  "Concrete",
+  "Crushed stone",
+  "Dark glass",
+  "Dim type",
+  "Dispatch matrix",
+  "Door welt",
+  "Drier stone",
+  "Dull",
+  "Duty -1",
+  "Duty 1",
+  "Finned casting",
+  "Fleet enamel",
+  "Flicker",
+  "Forged iron",
+  "Fractured asphalt",
+  "Galvanised steel",
+  "Gasket",
+  "Graphite",
+  "Grip",
+  "Ground case",
+  "Ink",
+  "Lantern trim 0",
+  "Lantern trim 1",
+  "Lantern trim 2",
+  "Lantern trim 3",
+  "Lantern trim 4",
+  "Left  •  远光灯",
+  "Louver",
+  "Off Louver",
+  "Oil on tar",
+  "Opaline",
+  "Paper",
+  "Patch",
+  "Pedal",
+  "Puddle",
+  "Puncture belt",
+  "Recess black",
+  "Reflection  Broken fixture",
+  "Reflection  Distant strip",
+  "Reflection  Lamp rim",
+  "Reflection  Moving strip",
+  "Reflection  Wet exposure",
+  "Reflection  Window sill",
+  "Reflector",
+  "Retroreflective",
+  "Right  •  远光灯",
+  "Road tiles",
+  "Rotary disk",
+  "Rubber",
+  "Saddle",
+  "Screen ink",
+  "Shutter  -1",
+  "Shutter  1",
+  "Spun alloy",
+  "Stainless edge",
+  "Steel",
+  "Sticker",
+  "Tar sticker",
+  "Test white",
+  "Tint",
+  "TLC ink",
+  "Tower lights 0",
+  "Tower lights 1",
+  "Tower lights 2",
+  "Tower lights 3",
+  "Tower lights 4",
+  "Wet stone",
+  "White",
+  "Wire",
+  "Zinc coat"
+ ],
+ "assets": [
+  {
+   "name": "Fira Sans Bold",
+   "kind": "font",
+   "file": "FiraSans-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Heavy",
+   "kind": "font",
+   "file": "FiraSans-Heavy.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Medium",
+   "kind": "font",
+   "file": "FiraSans-Medium.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Montserrat Black",
+   "kind": "font",
+   "file": "Montserrat-Black.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Montserrat Bold",
+   "kind": "font",
+   "file": "Montserrat-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "05_Atlas.png",
+   "kind": "image",
+   "file": "05_Atlas.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "07_Lady.png",
+   "kind": "image",
+   "file": "07_Lady.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "08_Proof.png",
+   "kind": "image",
+   "file": "08_Proof.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "09_Supra.png",
+   "kind": "image",
+   "file": "09_Supra.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "10_Store.png",
+   "kind": "image",
+   "file": "10_Store.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "11_Twelve.png",
+   "kind": "image",
+   "file": "11_Twelve.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "12_Pollen.png",
+   "kind": "image",
+   "file": "12_Pollen.png",
+   "packed": true,
+   "ok": true
+  }
+ ],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 2
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 35
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 36
+  },
+  {
+   "name": "01    ·    立杆与滑动轴承",
+   "count": 482
+  },
+  {
+   "name": "02    ·    垃圾桶与反光纸片",
+   "count": 153
+  },
+  {
+   "name": "03    ·    路灯反射与光带",
+   "count": 9
+  },
+  {
+   "name": "04    ·    道路与隔离墩",
+   "count": 454
+  },
+  {
+   "name": "01    ·    车身钣金与轮拱",
+   "count": 185
+  },
+  {
+   "name": "02    ·    驾驶室／车顶／车窗",
+   "count": 145
+  },
+  {
+   "name": "03    ·    顶灯／点阵时码与值班灯",
+   "count": 47
+  },
+  {
+   "name": "04    ·    格栅／保险杠／灯组与独立光束",
+   "count": 404
+  },
+  {
+   "name": "05    ·    楼群与街道反光",
+   "count": 80
+  }
+ ],
+ "anchors": [
+  "00   •   Chassis / 整车",
+  "Programmable crossing   /   火炬组",
+  "Electrical switch unit   /   信号箱",
+  "Blades   /   街牌",
+  "Driver module",
+  "Driver module.001",
+  "Driver module.002",
+  "Driver module.003",
+  "Driver module.004",
+  "Support 00  /  联动连杆",
+  "Support 01  /  联动连杆",
+  "Support 02  /  联动连杆",
+  "Support 03  /  联动连杆",
+  "Support 04  /  联动连杆",
+  "Support 05  /  联动连杆",
+  "Head   •   01   /   滑架",
+  "Bearing 00   /   回转轴",
+  "Lantern 00   /   防雨外壳",
+  "LED array   /   第 1 块",
+  "Head   •   02   /   滑架",
+  "Bearing 01   /   回转轴",
+  "Lantern 01   /   防雨外壳",
+  "LED array   /   第 2 块",
+  "Head   •   03   /   滑架",
+  "Bearing 02   /   回转轴",
+  "Lantern 02   /   防雨外壳",
+  "LED array   /   第 3 块",
+  "Head   •   04   /   滑架",
+  "Bearing 03   /   回转轴",
+  "Lantern 03   /   防雨外壳",
+  "LED array   /   第 4 块",
+  "Head   •   05   /   滑架",
+  "Bearing 04   /   回转轴",
+  "Lantern 04   /   防雨外壳",
+  "LED array   /   第 5 块",
+  "Dustbin  /  不锈钢垃圾筒",
+  "Additional One Way",
+  "Wet crossroads",
+  "Cone   /   交通锥",
+  "Sedan  /  承载式车身",
+  "Hack license / 贴字",
+  "Hack license / 贴字.001",
+  "Canopy   /   车顶总成",
+  "TAXI   /   顶灯",
+  "Left headlight   /    独立大灯",
+  "Right headlight   /    独立大灯",
+  "Barrier   /   锯木架路障",
+  "Barrier   /   锯木架路障.001",
+  "Pay point  /  计时器",
+  "Rear wheel / 后轮",
+  "Crankset / 脚踏",
+  "Pedal / 踏板",
+  "Pedal / 踏板.001",
+  "Saddle / 坐垫",
+  "Handle angle  /  转向",
+  "Front wheel / 前轮"
+ ],
+ "fx": [
+  {
+   "name": "Reflection • iris",
+   "parent": "LED array   /   第 1 块",
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.045,
+    "amount": 0.26482194662094116
+   }
+  },
+  {
+   "name": "Reflection • iris.001",
+   "parent": "LED array   /   第 2 块",
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.045,
+    "amount": 0.00018669664859771729
+   }
+  },
+  {
+   "name": "Reflection • iris.002",
+   "parent": "LED array   /   第 3 块",
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.045,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Reflection • iris.003",
+   "parent": "LED array   /   第 4 块",
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.045,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Reflection • iris.004",
+   "parent": "LED array   /   第 5 块",
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.045,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Leading pulse",
+   "parent": null,
+   "settings": {
+    "fx_type": "shred",
+    "w": 0.337,
+    "h": 0.29,
+    "seed": 721,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Street mist",
+   "parent": null,
+   "settings": {
+    "fx_type": "sky",
+    "screen_space": 1,
+    "w": 0.634,
+    "h": 0.819,
+    "near": 24.61,
+    "fall": 17.52,
+    "hot": 0.33,
+    "cold": 0.046,
+    "speed": 0.156,
+    "amount": 0.936,
+    "spread": 0.261,
+    "bokeh": 0.001571,
+    "seed": 457,
+    "use_coverage": 1
+   }
+  },
+  {
+   "name": "Mist tail 0",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 1.557,
+    "h": 0.451,
+    "white": 0.611,
+    "spread": 0.682,
+    "seed": 31,
+    "speed": 0.692,
+    "amount": 0.143
+   }
+  },
+  {
+   "name": "Mist tail 1",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 1.557,
+    "h": 0.451,
+    "white": 0.611,
+    "spread": 0.682,
+    "seed": 32,
+    "speed": 0.692,
+    "amount": 0.143
+   }
+  },
+  {
+   "name": "Mist tail 2",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 1.557,
+    "h": 0.451,
+    "white": 0.611,
+    "spread": 0.682,
+    "seed": 33,
+    "speed": 0.692,
+    "amount": 0.143
+   }
+  },
+  {
+   "name": "Mist tail 3",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 1.557,
+    "h": 0.451,
+    "white": 0.611,
+    "spread": 0.682,
+    "seed": 34,
+    "speed": 0.692,
+    "amount": 0.143
+   }
+  },
+  {
+   "name": "Ground cloud 0",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 1.787,
+    "h": 0.469,
+    "white": 0.775,
+    "spread": 0.393,
+    "seed": 71,
+    "speed": 0.321,
+    "amount": 0.301
+   }
+  },
+  {
+   "name": "Ground cloud 1",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 1.787,
+    "h": 0.469,
+    "white": 0.775,
+    "spread": 0.393,
+    "seed": 72,
+    "speed": 0.321,
+    "amount": 0.301
+   }
+  },
+  {
+   "name": "Ground cloud 2",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 1.787,
+    "h": 0.469,
+    "white": 0.775,
+    "spread": 0.393,
+    "seed": 73,
+    "speed": 0.321,
+    "amount": 0.301
+   }
+  },
+  {
+   "name": "Ground cloud 3",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 1.787,
+    "h": 0.469,
+    "white": 0.775,
+    "spread": 0.393,
+    "seed": 74,
+    "speed": 0.321,
+    "amount": 0.301
+   }
+  },
+  {
+   "name": "Glint in glass",
+   "parent": "LED array   /   第 3 块",
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.027,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Glint in glass.001",
+   "parent": "LED array   /   第 4 块",
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.027,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Brightness spill",
+   "parent": "Blades   /   街牌",
+   "settings": {
+    "fx_type": "halation",
+    "amount": 0.394,
+    "width": 0.033
+   }
+  },
+  {
+   "name": "Stray light on tarmac",
+   "parent": null,
+   "settings": {
+    "fx_type": "street_reflection",
+    "screen_space": 1,
+    "distance": 31.0,
+    "pitch": 674.0,
+    "seed": 853,
+    "level": -0.169,
+    "top": 0.791,
+    "amount": 0.941,
+    "glint": 0.553,
+    "glint_u": 0.971,
+    "glint_w": 0.173
+   }
+  },
+  {
+   "name": "Street lens",
+   "parent": null,
+   "settings": {
+    "fx_type": "diffusion",
+    "screen_space": 1,
+    "radius": 0.00139,
+    "soft": 0.351,
+    "threshold": 0.641,
+    "flare": 0.03,
+    "halo": 0.213,
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "Under the street",
+   "parent": null,
+   "settings": {
+    "fx_type": "steam_settings",
+    "density": 1.431,
+    "detail": 0.814,
+    "advect": 0.318,
+    "light": 0.736,
+    "amount": 0.933,
+    "dissipation": 1.176
+   }
+  },
+  {
+   "name": "Street vent  00",
+   "parent": "Wet crossroads",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.15621200000000002,
+    "vx": 0.713,
+    "vy": 0.147,
+    "vz": 0.67032,
+    "chaos": 1.671,
+    "amount": 1.0357472896575928
+   }
+  },
+  {
+   "name": "Street vent  01",
+   "parent": "Wet crossroads",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.20164100000000001,
+    "vx": 0.713,
+    "vy": -0.06117358497242993,
+    "vz": 0.49215600000000004,
+    "chaos": 1.671,
+    "amount": 1.1177163124084473
+   }
+  },
+  {
+   "name": "Street vent  02",
+   "parent": "Wet crossroads",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.15063300000000002,
+    "vx": 0.713,
+    "vy": -0.09608561226695095,
+    "vz": 0.298557,
+    "chaos": 1.671,
+    "amount": 0.401666522026062
+   }
+  },
+  {
+   "name": "Street vent  03",
+   "parent": "Wet crossroads",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.117159,
+    "vx": 0.713,
+    "vy": 0.1411450321376038,
+    "vz": 0.41013000000000005,
+    "chaos": 1.671,
+    "amount": 0.4277776777744293
+   }
+  },
+  {
+   "name": "Street vent  04",
+   "parent": "Wet crossroads",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.105204,
+    "vx": 0.713,
+    "vy": -0.02138850496986619,
+    "vz": 0.5159699999999999,
+    "chaos": 1.671,
+    "amount": 0.7755893468856812
+   }
+  },
+  {
+   "name": "Street vent  05",
+   "parent": "Wet crossroads",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.23830300000000001,
+    "vx": 0.944,
+    "vy": -0.12334351477423851,
+    "vz": 0.25489799999999996,
+    "chaos": 1.671,
+    "amount": 0.6403708457946777
+   }
+  },
+  {
+   "name": "Street vent  06",
+   "parent": "Wet crossroads",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.15621200000000002,
+    "vx": 0.944,
+    "vy": 0.12404653193367633,
+    "vz": 0.8290799999999999,
+    "chaos": 1.671,
+    "amount": 1.0132566690444946
+   }
+  },
+  {
+   "name": "Street vent  07",
+   "parent": "Wet crossroads",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.20323500000000003,
+    "vx": 0.944,
+    "vy": 0.020100371076551538,
+    "vz": 0.5997600000000001,
+    "chaos": 1.671,
+    "amount": 1.8615303039550781
+   }
+  },
+  {
+   "name": "Street vent  08",
+   "parent": "Wet crossroads",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.15302400000000002,
+    "vx": 0.944,
+    "vy": -0.14077594360753753,
+    "vz": 0.515529,
+    "chaos": 1.671,
+    "amount": 0.8332811594009399
+   }
+  },
+  {
+   "name": "Street vent  09",
+   "parent": "Wet crossroads",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.10998600000000001,
+    "vx": 0.944,
+    "vy": 0.09706655611187978,
+    "vz": 0.25137,
+    "chaos": 1.671,
+    "amount": 0.41987597942352295
+   }
+  },
+  {
+   "name": "Street vent  10",
+   "parent": "Wet crossroads",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.149039,
+    "vx": 0.944,
+    "vy": 0.059988063086568615,
+    "vz": 0.324576,
+    "chaos": 1.671,
+    "amount": 0.9820271730422974
+   }
+  },
+  {
+   "name": "Street vent  11",
+   "parent": "Wet crossroads",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.174543,
+    "vx": 0.944,
+    "vy": -0.14699424148001164,
+    "vz": 0.304731,
+    "chaos": 1.671,
+    "amount": 0.6650437712669373
+   }
+  },
+  {
+   "name": "Street vent  12",
+   "parent": "Wet crossroads",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.153821,
+    "vx": 0.944,
+    "vy": 0.06235431407853855,
+    "vz": 0.25401599999999996,
+    "chaos": 1.671,
+    "amount": 0.4702122211456299
+   }
+  },
+  {
+   "name": "Street vent  13",
+   "parent": "Wet crossroads",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.13309900000000002,
+    "vx": 0.944,
+    "vy": 0.09509714038231012,
+    "vz": 0.618282,
+    "chaos": 1.671,
+    "amount": 1.049778699874878
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 1460,
+  "source_last": 1479,
+  "timeline_info": "首帧为样片第 1460 帧（从零计）。时长 20 帧。",
+  "exposure": -0.301,
+  "haze": 0.0,
+  "grain": 0.911,
+  "glare": 1.017,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.31,
+  "vignette": 0.253
+ },
+ "view_frame": 12,
+ "markers": [
+  {
+   "f": 1,
+   "name": "Standby"
+  },
+  {
+   "f": 6,
+   "name": "Third pivot"
+  },
+  {
+   "f": 11,
+   "name": "Turn"
+  },
+  {
+   "f": 17,
+   "name": "Fifth pivot"
+  },
+  {
+   "f": 20,
+   "name": "Snap"
+  }
+ ]
+}

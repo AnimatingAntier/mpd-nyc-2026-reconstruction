@@ -1,0 +1,241 @@
+{
+ "shot": "20",
+ "file": "scenes/20.blend",
+ "size": 1744610,
+ "scene": "20  •  出租车顶灯",
+ "timeline": [
+  1,
+  42
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 64,
+ "camera": "CAM  •  20  •  出租车顶灯",
+ "objects": 708,
+ "by_type": {
+  "CAMERA": 1,
+  "EMPTY": 32,
+  "LIGHT": 37,
+  "MESH": 517,
+  "CURVE": 101,
+  "FONT": 20
+ },
+ "parented": 582,
+ "actions": 40,
+ "curves": 123,
+ "keyframes": 600,
+ "mesh_data": 212,
+ "shape_keys": 0,
+ "vertices": 65763,
+ "polygons": 57992,
+ "placed_polygons": 81880,
+ "materials": [
+  "Alloy",
+  "Aluminium",
+  "Arc",
+  "Back alley",
+  "Black oxidation",
+  "Black paint",
+  "Cab vinyl",
+  "Cast iron",
+  "Cast trim",
+  "Chipped black",
+  "Chrome",
+  "Damp",
+  "Dark glass",
+  "Dispatch matrix",
+  "Door welt",
+  "Dull",
+  "Duty -1",
+  "Duty 1",
+  "Fleet enamel",
+  "Gasket",
+  "Ink",
+  "Left  •  远光灯",
+  "Opaline",
+  "Recess black",
+  "Reflection  Canopy lip -1",
+  "Reflection  Canopy lip 1",
+  "Reflection  Corner lamp",
+  "Reflection  Gutter",
+  "Right  •  远光灯",
+  "Rotary disk",
+  "Row contact",
+  "Shutter  -1",
+  "Shutter  1",
+  "Steel",
+  "Tint",
+  "TLC ink",
+  "White"
+ ],
+ "assets": [
+  {
+   "name": "Fira Sans Heavy",
+   "kind": "font",
+   "file": "FiraSans-Heavy.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Medium",
+   "kind": "font",
+   "file": "FiraSans-Medium.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Montserrat Black",
+   "kind": "font",
+   "file": "Montserrat-Black.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Montserrat Bold",
+   "kind": "font",
+   "file": "Montserrat-Bold.otf",
+   "packed": true,
+   "ok": true
+  }
+ ],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 2
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 4
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 37
+  },
+  {
+   "name": "01    ·    车身钣金与轮拱",
+   "count": 185
+  },
+  {
+   "name": "02    ·    驾驶室／车顶／车窗",
+   "count": 145
+  },
+  {
+   "name": "03    ·    顶灯／点阵时码与值班灯",
+   "count": 49
+  },
+  {
+   "name": "04    ·    格栅／保险杠／灯组与独立光束",
+   "count": 160
+  },
+  {
+   "name": "05    ·    远处街道与扫过的灯影",
+   "count": 126
+  }
+ ],
+ "anchors": [
+  "00   •   Chassis / 整车",
+  "Sedan  /  承载式车身",
+  "Hack license / 贴字",
+  "Hack license / 贴字.001",
+  "Canopy   /   车顶总成",
+  "TAXI   /   顶灯",
+  "Left headlight   /    独立大灯",
+  "Right headlight   /    独立大灯",
+  "Lamp.004",
+  "Lamp.005",
+  "Lamp.006",
+  "Lamp.007",
+  "Lamp.008",
+  "Lamp.009",
+  "Lamp.010"
+ ],
+ "fx": [
+  {
+   "name": "Depth haze",
+   "parent": null,
+   "settings": {
+    "fx_type": "sky",
+    "screen_space": 1,
+    "near": 3.916,
+    "fall": 3.137,
+    "w": 0.449,
+    "h": 0.594,
+    "hot": 0.571,
+    "cold": 0.057,
+    "bokeh": 0.0193,
+    "height": 0.503,
+    "spread": 1.107,
+    "amount": 0.97,
+    "speed": 0.389
+   }
+  },
+  {
+   "name": "Backlit smoke",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "screen_space": 1,
+    "w": 0.417,
+    "h": 0.221,
+    "amount": 0.067,
+    "seed": 78,
+    "speed": 0.23
+   }
+  },
+  {
+   "name": "Taxi lamp glass",
+   "parent": "TAXI   /   顶灯",
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.057,
+    "amount": 0.0337052196264267
+   }
+  },
+  {
+   "name": "Ground glass",
+   "parent": null,
+   "settings": {
+    "fx_type": "diffusion",
+    "screen_space": 1,
+    "radius": 0.00228,
+    "soft": 0.29,
+    "threshold": 0.372,
+    "flare": 0.177,
+    "halo": 0.226,
+    "amount": 1.0
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 694,
+  "source_last": 735,
+  "timeline_info": "首帧为样片第 694 帧（从零计）。时长 42 帧。",
+  "exposure": -0.3965781331062317,
+  "haze": 0.0,
+  "grain": 0.582,
+  "glare": 1.143,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.053,
+  "vignette": 0.293
+ },
+ "view_frame": 12,
+ "markers": [
+  {
+   "f": 1,
+   "name": "灯箱亮起"
+  },
+  {
+   "f": 6,
+   "name": "26 • 09"
+  },
+  {
+   "f": 18,
+   "name": "斜线落定"
+  }
+ ]
+}

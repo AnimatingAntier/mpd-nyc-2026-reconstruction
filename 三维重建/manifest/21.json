@@ -1,0 +1,1296 @@
+{
+ "shot": "21",
+ "file": "scenes/21.blend",
+ "size": 6381957,
+ "scene": "21  •  四足出租车",
+ "timeline": [
+  1,
+  78
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 53,
+ "camera": "CAM  •  21  •  四足出租车",
+ "objects": 5318,
+ "by_type": {
+  "CAMERA": 1,
+  "EMPTY": 399,
+  "LIGHT": 42,
+  "MESH": 4686,
+  "CURVE": 140,
+  "FONT": 50
+ },
+ "parented": 5093,
+ "actions": 224,
+ "curves": 1021,
+ "keyframes": 10150,
+ "mesh_data": 689,
+ "shape_keys": 0,
+ "vertices": 285157,
+ "polygons": 181029,
+ "placed_polygons": 365197,
+ "materials": [
+  "Aggregate",
+  "Alloy",
+  "Aluminium",
+  "Arc",
+  "Basalt",
+  "Black façades",
+  "Black oxidation",
+  "Black paint",
+  "Bluestone",
+  "Bone",
+  "Cab vinyl",
+  "Cast iron",
+  "Cast trim",
+  "Chalk gray",
+  "Chipped black",
+  "Chrome",
+  "Condensation • front pane",
+  "Crushed stone",
+  "Dark glass",
+  "Dispatch matrix",
+  "Door welt",
+  "Dull",
+  "Duty -1",
+  "Duty 1",
+  "Fleet enamel",
+  "Fractured asphalt",
+  "Gasket",
+  "Hood • hazed clearcoat",
+  "Ink",
+  "Left  •  远光灯",
+  "Marquee dots",
+  "Oil hose",
+  "Opaline",
+  "Paint flake",
+  "Pitch water",
+  "Pitted steel",
+  "Plated rods",
+  "Recess black",
+  "Right  •  远光灯",
+  "Rotary disk",
+  "Rubber",
+  "Shutter  -1",
+  "Shutter  1",
+  "Sky reflection",
+  "Steel",
+  "Street sheen",
+  "Struck edge",
+  "Taxi grey",
+  "Tint",
+  "TLC ink",
+  "Tower lights 0",
+  "Tower lights 1",
+  "Tower lights 2",
+  "Tower lights 3",
+  "Tower lights 4",
+  "Wet blacktop",
+  "Wire"
+ ],
+ "assets": [
+  {
+   "name": "Fira Mono Bold",
+   "kind": "font",
+   "file": "FiraMono-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Bold",
+   "kind": "font",
+   "file": "FiraSans-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Heavy",
+   "kind": "font",
+   "file": "FiraSans-Heavy.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Medium",
+   "kind": "font",
+   "file": "FiraSans-Medium.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Montserrat Black",
+   "kind": "font",
+   "file": "Montserrat-Black.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Montserrat Bold",
+   "kind": "font",
+   "file": "Montserrat-Bold.otf",
+   "packed": true,
+   "ok": true
+  }
+ ],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 2
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 78
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 42
+  },
+  {
+   "name": "01    ·    车身钣金与轮拱",
+   "count": 185
+  },
+  {
+   "name": "02    ·    驾驶室／车顶／车窗",
+   "count": 145
+  },
+  {
+   "name": "03    ·    顶灯／点阵时码与值班灯",
+   "count": 47
+  },
+  {
+   "name": "04    ·    格栅／保险杠／灯组与独立光束",
+   "count": 124
+  },
+  {
+   "name": "05    ·    LF / 独立液压支腿",
+   "count": 389
+  },
+  {
+   "name": "06    ·    RF / 独立液压支腿",
+   "count": 389
+  },
+  {
+   "name": "07    ·    LR / 独立液压支腿",
+   "count": 389
+  },
+  {
+   "name": "08    ·    RR / 独立液压支腿",
+   "count": 389
+  },
+  {
+   "name": "20    ·    裂开的路面与碎屑",
+   "count": 2389
+  },
+  {
+   "name": "21    ·    道口反光桩与路牌",
+   "count": 182
+  },
+  {
+   "name": "22    ·    车库门厅与灯箱",
+   "count": 206
+  },
+  {
+   "name": "23    ·    高架桥和夜空",
+   "count": 357
+  },
+  {
+   "name": "31    ·    遥测控制器",
+   "count": 1
+  },
+  {
+   "name": "32    ·    场景轮廓光",
+   "count": 1
+  },
+  {
+   "name": "33    ·    跟随反光板",
+   "count": 1
+  },
+  {
+   "name": "24    ·    路面水膜",
+   "count": 2
+  }
+ ],
+ "anchors": [
+  "00   •   Chassis / 整车",
+  "Aim / 光轴",
+  "Aim / 光轴.001",
+  "Sedan  /  承载式车身",
+  "Hack license / 贴字",
+  "Hack license / 贴字.001",
+  "Canopy   /   车顶总成",
+  "TAXI   /   顶灯",
+  "Left headlight   /    独立大灯",
+  "Right headlight   /    独立大灯",
+  "LF  02 • Knuckle",
+  "LF  03 • Shoulder",
+  "LF   04 • Toe",
+  "Swivel / 踝关节",
+  "Housing / 调整上壳",
+  "LF / A / Barrel",
+  "LF / A / Piston",
+  "LF / A / stroke",
+  "LF / A / stroke  •  datum",
+  "LF / B / Barrel",
+  "LF / B / Piston",
+  "LF / B / stroke",
+  "LF / B / stroke  •  datum",
+  "LF / C / Barrel",
+  "LF / C / Piston",
+  "LF / C / stroke",
+  "LF / C / stroke  •  datum",
+  "Top wishbone / Barrel",
+  "Top wishbone / Piston",
+  "Top wishbone / stroke",
+  "Top wishbone / stroke  •  datum",
+  "Cheek   /   护板",
+  "Cheek   /   护板.001",
+  "LF   06 • Knee / dual constrained base",
+  "LF   06 • Knee",
+  "Upper strut / Barrel",
+  "Upper strut / Piston",
+  "Upper strut / stroke",
+  "Upper strut / stroke  •  datum",
+  "Shin / Barrel",
+  "Shin / Piston",
+  "Shin / stroke",
+  "Shin / stroke  •  datum",
+  "RF  02 • Knuckle",
+  "RF  03 • Shoulder",
+  "RF   04 • Toe",
+  "Swivel / 踝关节.001",
+  "Housing / 调整上壳.001",
+  "RF / A / Barrel",
+  "RF / A / Piston",
+  "RF / A / stroke",
+  "RF / A / stroke  •  datum",
+  "RF / B / Barrel",
+  "RF / B / Piston",
+  "RF / B / stroke",
+  "RF / B / stroke  •  datum",
+  "RF / C / Barrel",
+  "RF / C / Piston",
+  "RF / C / stroke",
+  "RF / C / stroke  •  datum",
+  "Top wishbone / Barrel.001",
+  "Top wishbone / Piston.001",
+  "Top wishbone / stroke.001",
+  "Top wishbone / stroke  •  datum.001",
+  "Cheek   /   护板.002",
+  "Cheek   /   护板.003",
+  "RF   06 • Knee / dual constrained base",
+  "RF   06 • Knee",
+  "Upper strut / Barrel.001",
+  "Upper strut / Piston.001",
+  "Upper strut / stroke.001",
+  "Upper strut / stroke  •  datum.001",
+  "Shin / Barrel.001",
+  "Shin / Piston.001",
+  "Shin / stroke.001",
+  "Shin / stroke  •  datum.001",
+  "LR  02 • Knuckle",
+  "LR  03 • Shoulder",
+  "LR   04 • Toe",
+  "Swivel / 踝关节.002",
+  "Housing / 调整上壳.002",
+  "LR / A / Barrel",
+  "LR / A / Piston",
+  "LR / A / stroke",
+  "LR / A / stroke  •  datum",
+  "LR / B / Barrel",
+  "LR / B / Piston",
+  "LR / B / stroke",
+  "LR / B / stroke  •  datum",
+  "LR / C / Barrel",
+  "LR / C / Piston",
+  "LR / C / stroke",
+  "LR / C / stroke  •  datum",
+  "Top wishbone / Barrel.002",
+  "Top wishbone / Piston.002",
+  "Top wishbone / stroke.002",
+  "Top wishbone / stroke  •  datum.002",
+  "Cheek   /   护板.004",
+  "Cheek   /   护板.005",
+  "LR   06 • Knee / dual constrained base",
+  "LR   06 • Knee",
+  "Upper strut / Barrel.002",
+  "Upper strut / Piston.002",
+  "Upper strut / stroke.002",
+  "Upper strut / stroke  •  datum.002",
+  "Shin / Barrel.002",
+  "Shin / Piston.002",
+  "Shin / stroke.002",
+  "Shin / stroke  •  datum.002",
+  "RR  02 • Knuckle",
+  "RR  03 • Shoulder",
+  "RR   04 • Toe",
+  "Swivel / 踝关节.003",
+  "Housing / 调整上壳.003",
+  "RR / A / Barrel",
+  "RR / A / Piston",
+  "RR / A / stroke",
+  "RR / A / stroke  •  datum",
+  "RR / B / Barrel",
+  "RR / B / Piston",
+  "RR / B / stroke",
+  "RR / B / stroke  •  datum",
+  "RR / C / Barrel",
+  "RR / C / Piston",
+  "RR / C / stroke",
+  "RR / C / stroke  •  datum",
+  "Top wishbone / Barrel.003",
+  "Top wishbone / Piston.003",
+  "Top wishbone / stroke.003",
+  "Top wishbone / stroke  •  datum.003",
+  "Cheek   /   护板.006",
+  "Cheek   /   护板.007",
+  "RR   06 • Knee / dual constrained base",
+  "RR   06 • Knee",
+  "Upper strut / Barrel.003",
+  "Upper strut / Piston.003",
+  "Upper strut / stroke.003",
+  "Upper strut / stroke  •  datum.003",
+  "Shin / Barrel.003",
+  "Shin / Piston.003",
+  "Shin / stroke.003",
+  "Shin / stroke  •  datum.003",
+  "Avalanche",
+  "Falling scree",
+  "Chunks",
+  "Stockpile",
+  "Right edge",
+  "LF touchdown 756",
+  "LF touchdown 784",
+  "RF touchdown 746",
+  "RF touchdown 758",
+  "RF touchdown 769",
+  "RF touchdown 795",
+  "LR touchdown 753",
+  "LR touchdown 783",
+  "RR touchdown 758",
+  "RR touchdown 773",
+  "RR touchdown 783",
+  "RR touchdown 795",
+  "Western pylon",
+  "Eastern pylon",
+  "Work lamp post",
+  "Work lamp post.001",
+  "Road barrier",
+  "Road barrier.001",
+  "Curb schedule",
+  "Traffic on right",
+  "Repair shop",
+  "Gantry  /   高架指路牌",
+  "Upright.001",
+  "Upright.002",
+  "Tower  336",
+  "Tower  337",
+  "Tower  338",
+  "Tower  339",
+  "Tower  340",
+  "Tower  341",
+  "Tower  342",
+  "Tower  343",
+  "Tower  344",
+  "Tower  287",
+  "Umbrella • track",
+  "Glaze / 裂缝"
+ ],
+ "fx": [
+  {
+   "name": "Left light shaft",
+   "parent": "Aim / 光轴",
+   "settings": {
+    "fx_type": "shaft",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "reach": 5.679,
+    "slope": 0.093,
+    "soft": 0.896,
+    "radius": 0.062,
+    "amount": 0.1786803901195526
+   }
+  },
+  {
+   "name": "Left light shaft.001",
+   "parent": "Aim / 光轴",
+   "settings": {
+    "fx_type": "shaft",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "reach": 4.339,
+    "slope": 0.188,
+    "soft": 0.896,
+    "radius": 0.078,
+    "amount": 0.0893401950597763
+   }
+  },
+  {
+   "name": "Left split beams",
+   "parent": "Aim / 光轴",
+   "settings": {
+    "fx_type": "shaft",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "reach": 4.345,
+    "slope": 0.0285,
+    "soft": 0.467,
+    "radius": 0.023,
+    "amount": 0.08353381603956223
+   }
+  },
+  {
+   "name": "Left split beams.001",
+   "parent": "Aim / 光轴",
+   "settings": {
+    "fx_type": "shaft",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "reach": 4.052,
+    "slope": 0.007424576766415933,
+    "soft": 0.467,
+    "radius": 0.023,
+    "amount": 0.08353381603956223
+   }
+  },
+  {
+   "name": "Left split beams.002",
+   "parent": "Aim / 光轴",
+   "settings": {
+    "fx_type": "shaft",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "reach": 3.759,
+    "slope": 0.0014227743193379015,
+    "soft": 0.467,
+    "radius": 0.023,
+    "amount": 0.08353381603956223
+   }
+  },
+  {
+   "name": "Left split beams.003",
+   "parent": "Aim / 光轴",
+   "settings": {
+    "fx_type": "shaft",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "reach": 3.4659999999999997,
+    "slope": 0.014787217918059134,
+    "soft": 0.467,
+    "radius": 0.023,
+    "amount": 0.08353381603956223
+   }
+  },
+  {
+   "name": "Lamp haze",
+   "parent": "Aim / 光轴",
+   "settings": {
+    "fx_type": "vapor",
+    "w": 0.736,
+    "h": 0.458,
+    "spread": 0.078,
+    "speed": 0.087,
+    "seed": 105,
+    "amount": 0.32247108221054077
+   }
+  },
+  {
+   "name": "Right light shaft",
+   "parent": "Aim / 光轴.001",
+   "settings": {
+    "fx_type": "shaft",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "reach": 5.679,
+    "slope": 0.093,
+    "soft": 0.896,
+    "radius": 0.062,
+    "amount": 0.1786803901195526
+   }
+  },
+  {
+   "name": "Right light shaft.001",
+   "parent": "Aim / 光轴.001",
+   "settings": {
+    "fx_type": "shaft",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "reach": 4.339,
+    "slope": 0.188,
+    "soft": 0.896,
+    "radius": 0.078,
+    "amount": 0.0893401950597763
+   }
+  },
+  {
+   "name": "Right split beams",
+   "parent": "Aim / 光轴.001",
+   "settings": {
+    "fx_type": "shaft",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "reach": 4.345,
+    "slope": 0.0285,
+    "soft": 0.467,
+    "radius": 0.023,
+    "amount": 0.08353381603956223
+   }
+  },
+  {
+   "name": "Right split beams.001",
+   "parent": "Aim / 光轴.001",
+   "settings": {
+    "fx_type": "shaft",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "reach": 4.052,
+    "slope": 0.007424576766415933,
+    "soft": 0.467,
+    "radius": 0.023,
+    "amount": 0.08353381603956223
+   }
+  },
+  {
+   "name": "Right split beams.002",
+   "parent": "Aim / 光轴.001",
+   "settings": {
+    "fx_type": "shaft",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "reach": 3.759,
+    "slope": 0.0014227743193379015,
+    "soft": 0.467,
+    "radius": 0.023,
+    "amount": 0.08353381603956223
+   }
+  },
+  {
+   "name": "Right split beams.003",
+   "parent": "Aim / 光轴.001",
+   "settings": {
+    "fx_type": "shaft",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "reach": 3.4659999999999997,
+    "slope": 0.014787217918059134,
+    "soft": 0.467,
+    "radius": 0.023,
+    "amount": 0.08353381603956223
+   }
+  },
+  {
+   "name": "Lamp haze.001",
+   "parent": "Aim / 光轴.001",
+   "settings": {
+    "fx_type": "vapor",
+    "w": 0.736,
+    "h": 0.458,
+    "spread": 0.078,
+    "speed": 0.087,
+    "seed": 107,
+    "amount": 0.32247108221054077
+   }
+  },
+  {
+   "name": "Damp lens • soft filter",
+   "parent": null,
+   "settings": {
+    "fx_type": "diffusion",
+    "screen_space": 1,
+    "radius": 0.00123,
+    "soft": 0.217,
+    "threshold": 0.401,
+    "flare": 0.291,
+    "halo": 0.326,
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "Blacktop fissures",
+   "parent": null,
+   "settings": {
+    "fx_type": "street_reflection",
+    "screen_space": 1,
+    "top": 0.712,
+    "distance": 28.32,
+    "level": -0.006,
+    "pitch": 181.0,
+    "amount": 0.653,
+    "seed": 190
+   }
+  },
+  {
+   "name": "Air across the bridge",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "screen_space": 1,
+    "seed": 312,
+    "speed": 0.157,
+    "w": 0.396,
+    "h": 0.537,
+    "spread": 0.176,
+    "amount": 0.03422817215323448
+   }
+  },
+  {
+   "name": "Streetlight field",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "screen_space": 1,
+    "seed": 344,
+    "speed": 0.116,
+    "w": 0.226,
+    "h": 0.337,
+    "spread": 0.244,
+    "amount": 0.07315338402986526
+   }
+  },
+  {
+   "name": "Cloud in the headlights",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "screen_space": 1,
+    "seed": 168,
+    "speed": 0.266,
+    "w": 0.217,
+    "h": 0.227,
+    "spread": 0.23,
+    "amount": 0.03799999877810478
+   }
+  },
+  {
+   "name": "Bleed off the specular track",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "screen_space": 1,
+    "seed": 762,
+    "speed": 0.451,
+    "w": 0.119,
+    "h": 0.108,
+    "spread": 0.267,
+    "amount": 0.025693049654364586
+   }
+  },
+  {
+   "name": "Highways after dark",
+   "parent": null,
+   "settings": {
+    "fx_type": "sky",
+    "screen_space": 1,
+    "near": 22.116,
+    "fall": 29.12,
+    "w": 0.396,
+    "h": 0.915,
+    "hot": 0.253,
+    "cold": 0.021,
+    "bokeh": 0.00039,
+    "height": 0.276,
+    "spread": 0.196,
+    "amount": 0.763
+   }
+  },
+  {
+   "name": "Hub",
+   "parent": "Umbrella • track",
+   "settings": {
+    "fx_type": "monitor",
+    "ink": 2,
+    "width": 0.018,
+    "seed": 12,
+    "amount": 0.864
+   }
+  },
+  {
+   "name": "Telemetry credit",
+   "parent": "Umbrella • track",
+   "settings": {
+    "fx_type": "credit",
+    "name_a": "RACHEL",
+    "name_b": "BRICKEL",
+    "font_h": 0.021254483610391617,
+    "tracking": 0.231,
+    "aspect": 0.719,
+    "amount": 0.9375095367431641,
+    "glitch": 0.0,
+    "register": 0.0
+   }
+  },
+  {
+   "name": "LEF.LG   LF",
+   "parent": "LF  03 • Shoulder",
+   "settings": {
+    "fx_type": "leg_label",
+    "label": "LEF.LG",
+    "subtitle": "FRONT",
+    "ink": 2,
+    "width": 0.023,
+    "seed": 0,
+    "amount": 0.9293531179428101
+   }
+  },
+  {
+   "name": "Track • LF",
+   "parent": "Umbrella • track",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "ink": 2,
+    "amount": 1.0,
+    "gain": 1.31,
+    "arrow": 0,
+    "pip": 2,
+    "travel": 1.0
+   }
+  },
+  {
+   "name": "Gauge",
+   "parent": "LF   06 • Knee",
+   "settings": {
+    "fx_type": "micro",
+    "label": "0.4",
+    "seed": 0,
+    "ink": 2,
+    "amount": 0.677
+   }
+  },
+  {
+   "name": "RIG.LG   RF",
+   "parent": "RF  03 • Shoulder",
+   "settings": {
+    "fx_type": "leg_label",
+    "label": "RIG.LG",
+    "subtitle": "FRONT",
+    "ink": 2,
+    "width": 0.023,
+    "seed": 13,
+    "amount": 0.934552013874054
+   }
+  },
+  {
+   "name": "Track • RF",
+   "parent": "Umbrella • track",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "ink": 2,
+    "amount": 1.0,
+    "gain": 1.31,
+    "arrow": 0,
+    "pip": 2,
+    "travel": 1.0
+   }
+  },
+  {
+   "name": "LEF.LG   LR",
+   "parent": "LR  03 • Shoulder",
+   "settings": {
+    "fx_type": "leg_label",
+    "label": "LEF.LG",
+    "subtitle": "BACK",
+    "ink": 2,
+    "width": 0.023,
+    "seed": 26,
+    "amount": 0.9411179423332214
+   }
+  },
+  {
+   "name": "Track • LR",
+   "parent": "Umbrella • track",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "ink": 2,
+    "amount": 1.0,
+    "gain": 1.31,
+    "arrow": 0,
+    "pip": 2,
+    "travel": 1.0
+   }
+  },
+  {
+   "name": "Gauge.001",
+   "parent": "LR   06 • Knee",
+   "settings": {
+    "fx_type": "micro",
+    "label": "0.4",
+    "seed": 2,
+    "ink": 2,
+    "amount": 0.677
+   }
+  },
+  {
+   "name": "RIG.LG   RR",
+   "parent": "RR  03 • Shoulder",
+   "settings": {
+    "fx_type": "leg_label",
+    "label": "RIG.LG",
+    "subtitle": "BACK",
+    "ink": 2,
+    "width": 0.023,
+    "seed": 39,
+    "amount": 0.9495000243186951
+   }
+  },
+  {
+   "name": "Track • RR",
+   "parent": "Umbrella • track",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "ink": 2,
+    "amount": 1.0,
+    "gain": 1.31,
+    "arrow": 0,
+    "pip": 2,
+    "travel": 1.0
+   }
+  },
+  {
+   "name": "Pointer",
+   "parent": "Umbrella • track",
+   "settings": {
+    "fx_type": "micro",
+    "ink": 2,
+    "amount": 0.934
+   }
+  },
+  {
+   "name": "Marker",
+   "parent": "00   •   Chassis / 整车",
+   "settings": {
+    "fx_type": "micro",
+    "ink": 2,
+    "amount": 0.827
+   }
+  },
+  {
+   "name": "Line",
+   "parent": "Umbrella • track",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.1,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "ink": 2,
+    "amount": 0.917,
+    "gain": 1.219,
+    "arrow": 0,
+    "pip": 2,
+    "travel": 1.0
+   }
+  },
+  {
+   "name": "Marker.001",
+   "parent": "00   •   Chassis / 整车",
+   "settings": {
+    "fx_type": "micro",
+    "ink": 2,
+    "amount": 0.827
+   }
+  },
+  {
+   "name": "Line.001",
+   "parent": "Umbrella • track",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.1,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "ink": 2,
+    "amount": 0.917,
+    "gain": 1.219,
+    "arrow": 0,
+    "pip": 2,
+    "travel": 1.0
+   }
+  },
+  {
+   "name": "Marker.002",
+   "parent": "Western pylon",
+   "settings": {
+    "fx_type": "micro",
+    "ink": 2,
+    "amount": 0.827
+   }
+  },
+  {
+   "name": "Line.002",
+   "parent": "Umbrella • track",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.1,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "ink": 2,
+    "amount": 0.917,
+    "gain": 1.219,
+    "arrow": 0,
+    "pip": 2,
+    "travel": 1.0
+   }
+  },
+  {
+   "name": "Work pillar",
+   "parent": "Western pylon",
+   "settings": {
+    "fx_type": "monitor",
+    "ink": 1,
+    "seed": 6,
+    "width": 0.024,
+    "amount": 0.556
+   }
+  },
+  {
+   "name": "Pillar ID",
+   "parent": "Western pylon",
+   "settings": {
+    "fx_type": "readout",
+    "label": "STR.",
+    "size": 10.0,
+    "ink": 0,
+    "amount": 0.7368148565292358
+   }
+  },
+  {
+   "name": "Pillar ID II",
+   "parent": "Western pylon",
+   "settings": {
+    "fx_type": "readout",
+    "label": "PILLAR",
+    "size": 10.0,
+    "ink": 0,
+    "amount": 0.7368148565292358
+   }
+  },
+  {
+   "name": "Pulse",
+   "parent": "Western pylon",
+   "settings": {
+    "fx_type": "meter",
+    "ink": 1,
+    "amount": 0.7368148565292358,
+    "speed": 0.161
+   }
+  },
+  {
+   "name": "Work pillar.001",
+   "parent": "Eastern pylon",
+   "settings": {
+    "fx_type": "monitor",
+    "ink": 2,
+    "seed": 7,
+    "width": 0.024,
+    "amount": 0.556
+   }
+  },
+  {
+   "name": "Pillar ID.001",
+   "parent": "Eastern pylon",
+   "settings": {
+    "fx_type": "readout",
+    "label": "STR.",
+    "size": 10.0,
+    "ink": 0,
+    "amount": 0.7368148565292358
+   }
+  },
+  {
+   "name": "Pillar ID II.001",
+   "parent": "Eastern pylon",
+   "settings": {
+    "fx_type": "readout",
+    "label": "PILLAR",
+    "size": 10.0,
+    "ink": 0,
+    "amount": 0.7368148565292358
+   }
+  },
+  {
+   "name": "Pulse.001",
+   "parent": "Eastern pylon",
+   "settings": {
+    "fx_type": "meter",
+    "ink": 2,
+    "amount": 0.7368148565292358,
+    "speed": 0.18
+   }
+  },
+  {
+   "name": "Switch",
+   "parent": "Curb schedule",
+   "settings": {
+    "fx_type": "monitor",
+    "ink": 1,
+    "width": 0.024,
+    "amount": 0.654,
+    "seed": 99
+   }
+  },
+  {
+   "name": "Street light",
+   "parent": "Traffic on right",
+   "settings": {
+    "fx_type": "monitor",
+    "ink": 1,
+    "width": 0.025,
+    "amount": 0.78,
+    "seed": 72
+   }
+  },
+  {
+   "name": "Spine.001",
+   "parent": "Traffic on right",
+   "settings": {
+    "fx_type": "route",
+    "b_x": 0.0,
+    "b_y": 0.0,
+    "b_z": 0.0,
+    "ink": 1,
+    "amount": 0.634,
+    "arrow": 0
+   }
+  },
+  {
+   "name": "Hang tag",
+   "parent": null,
+   "settings": {
+    "fx_type": "cross",
+    "width": 0.0041,
+    "amount": 0.83,
+    "ink": 1
+   }
+  },
+  {
+   "name": "Hang tag.001",
+   "parent": null,
+   "settings": {
+    "fx_type": "cross",
+    "width": 0.0041,
+    "amount": 0.83,
+    "ink": 1
+   }
+  },
+  {
+   "name": "Hang tag.002",
+   "parent": null,
+   "settings": {
+    "fx_type": "cross",
+    "width": 0.0041,
+    "amount": 0.83,
+    "ink": 1
+   }
+  },
+  {
+   "name": "Dust volume",
+   "parent": null,
+   "settings": {
+    "fx_type": "steam_settings",
+    "density": 0.733,
+    "detail": 0.846,
+    "advect": -0.471,
+    "light": 0.561,
+    "amount": 0.7550981640815735
+   }
+  },
+  {
+   "name": "Curb burst",
+   "parent": null,
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.381,
+    "vx": 0.856,
+    "vy": 0.7,
+    "vz": 0.99,
+    "chaos": 1.926,
+    "amount": 0.9395594000816345
+   }
+  },
+  {
+   "name": "Underpass",
+   "parent": null,
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.46,
+    "vx": 0.471,
+    "vy": 0.823,
+    "vz": 1.367,
+    "chaos": 1.121,
+    "amount": 0.0787964016199112
+   }
+  },
+  {
+   "name": "Dust mat",
+   "parent": null,
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.227,
+    "vx": -0.427,
+    "vy": -0.51,
+    "vz": 1.526,
+    "chaos": 1.536,
+    "amount": 0.01387755200266838
+   }
+  },
+  {
+   "name": "Dust LF",
+   "parent": "LF   04 • Toe",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.196,
+    "vx": -0.29,
+    "vy": 0.432,
+    "vz": 0.637,
+    "chaos": 1.383,
+    "amount": 0.6420000195503235
+   }
+  },
+  {
+   "name": "Dust RF",
+   "parent": "RF   04 • Toe",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.196,
+    "vx": 0.46,
+    "vy": 0.432,
+    "vz": 0.637,
+    "chaos": 1.383,
+    "amount": 1.149999976158142
+   }
+  },
+  {
+   "name": "Dust LR",
+   "parent": "LR   04 • Toe",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.196,
+    "vx": -0.29,
+    "vy": 0.432,
+    "vz": 0.637,
+    "chaos": 1.383,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Dust RR",
+   "parent": "RR   04 • Toe",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.196,
+    "vx": 0.46,
+    "vy": 0.432,
+    "vz": 0.637,
+    "chaos": 1.383,
+    "amount": 1.149999976158142
+   }
+  },
+  {
+   "name": "High right",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 2.531,
+    "h": 2.327,
+    "seed": 394,
+    "spread": 0.247,
+    "speed": 0.131,
+    "amount": 0.209
+   }
+  },
+  {
+   "name": "Left underpass",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 2.662,
+    "h": 1.636,
+    "seed": 798,
+    "speed": 0.641,
+    "amount": 0.10330904275178909
+   }
+  },
+  {
+   "name": "Dust in the lights",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 4.11,
+    "h": 1.483,
+    "seed": 185,
+    "speed": 0.13,
+    "amount": 0.042
+   }
+  },
+  {
+   "name": "Dust on pavement",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 3.771,
+    "h": 0.463,
+    "seed": 253,
+    "speed": 0.681,
+    "amount": 0.053
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 736,
+  "source_last": 813,
+  "timeline_info": "首帧为样片第 736 帧（从零计）。时长 78 帧。",
+  "exposure": -0.3710371255874634,
+  "haze": 0.0,
+  "grain": 0.677,
+  "glare": 1.224,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.177,
+  "vignette": 0.276,
+  "streaks": 0.406
+ },
+ "view_frame": 23,
+ "markers": [
+  {
+   "f": 1,
+   "name": "右行"
+  },
+  {
+   "f": 17,
+   "name": "转向"
+  },
+  {
+   "f": 41,
+   "name": "抬升"
+  },
+  {
+   "f": 60,
+   "name": "双脚落定"
+  }
+ ]
+}

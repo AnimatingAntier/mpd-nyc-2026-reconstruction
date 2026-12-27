@@ -1,0 +1,485 @@
+{
+ "shot": "29",
+ "file": "scenes/29.blend",
+ "size": 893345,
+ "scene": "29  •  屋顶探头与车窗",
+ "timeline": [
+  1,
+  31
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 52,
+ "camera": "CAM  •  29  •  屋顶探头与车窗",
+ "objects": 994,
+ "by_type": {
+  "CAMERA": 1,
+  "EMPTY": 132,
+  "LIGHT": 17,
+  "MESH": 687,
+  "CURVE": 150,
+  "FONT": 7
+ },
+ "parented": 975,
+ "actions": 56,
+ "curves": 118,
+ "keyframes": 1116,
+ "mesh_data": 199,
+ "shape_keys": 0,
+ "vertices": 47936,
+ "polygons": 33224,
+ "placed_polygons": 58728,
+ "materials": [
+  "Alloy",
+  "Alternate scan",
+  "Anodised visor",
+  "Base silver",
+  "Black paint",
+  "Cab seat",
+  "Cast iron",
+  "Dark glass",
+  "Depth in glass",
+  "Dim dot",
+  "Dimmed row in the roundel",
+  "Dull",
+  "Front LEDs",
+  "Highlight 0.-1.-1",
+  "Highlight 0.-1.1",
+  "Highlight 0.1.-1",
+  "Highlight 0.1.1",
+  "Highlight 1.-1.-1",
+  "Highlight 1.-1.1",
+  "Highlight 1.1.-1",
+  "Highlight 1.1.1",
+  "Inner frost",
+  "Inside light",
+  "Iris outer reflection",
+  "Lens elec",
+  "Moulding",
+  "Optical coating",
+  "Pitch",
+  "Reflection  Along the roof",
+  "Reflection  Cloud strip",
+  "Reflection  Roof bevel",
+  "Roof wire",
+  "Running plate",
+  "Simulated reflection",
+  "Steel",
+  "Stencil paint",
+  "Train indicators",
+  "Tube white",
+  "Varnish",
+  "Warm white",
+  "Wire",
+  "密封条",
+  "暗条",
+  "纵肋压花板",
+  "荧光面板",
+  "车厢 · 烤漆",
+  "车厢灯",
+  "钢窗框",
+  "雾面乳玻璃"
+ ],
+ "assets": [
+  {
+   "name": "Fira Mono Bold",
+   "kind": "font",
+   "file": "FiraMono-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Bold",
+   "kind": "font",
+   "file": "FiraSans-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Heavy",
+   "kind": "font",
+   "file": "FiraSans-Heavy.otf",
+   "packed": true,
+   "ok": true
+  }
+ ],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 2
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 23
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 17
+  },
+  {
+   "name": "11    ·    车身与滑动门   MTA 0427   /   升降车厢",
+   "count": 609
+  },
+  {
+   "name": "12    ·    顶棚与天线   MTA 0427   /   升降车厢",
+   "count": 213
+  },
+  {
+   "name": "16    ·   反射中的第二节车厢与失锁信号",
+   "count": 49
+  },
+  {
+   "name": "17    ·    点阵牌",
+   "count": 11
+  },
+  {
+   "name": "18    ·    车顶、溅水与分色贴纸",
+   "count": 70
+  }
+ ],
+ "anchors": [
+  "MTA 0427   /   升降车厢",
+  "Platform side   /   车侧",
+  "Sliding double doors   /   对开门",
+  "Sliding double doors   /   对开门.001",
+  "Lost signal  /  信号失效",
+  "Handrail reflection",
+  "Sliding double doors   /   对开门.002",
+  "Sliding double doors   /   对开门.003",
+  "Lost signal  /  信号失效.001",
+  "Handrail reflection.001",
+  "404   /   拆分霓虹字",
+  "Barrel vault · 拱顶",
+  "CCTV  /  云台",
+  "Pan axis",
+  "Tilt axis",
+  "CCTV  /  云台.001",
+  "Pan axis.001",
+  "Tilt axis.001",
+  "Station roundel   /   点阵牌",
+  "Reflection / second window",
+  "Distant sill",
+  "Distant sill.001",
+  "Distant sill.002",
+  "Distant sill.003",
+  "LED column 0",
+  "LED column 1",
+  "LED column 2",
+  "LED column 3",
+  "LED column 4",
+  "LED column 5",
+  "LED column 6",
+  "LED column 7",
+  "LED column 8",
+  "LED column 9",
+  "LED column 10"
+ ],
+ "fx": [
+  {
+   "name": "Catchlight diffusion",
+   "parent": null,
+   "settings": {
+    "fx_type": "diffusion",
+    "screen_space": 1,
+    "radius": 0.00107,
+    "soft": 0.267,
+    "threshold": 0.489,
+    "halo": 0.182,
+    "flare": 0.036,
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "White noise",
+   "parent": "Lost signal  /  信号失效",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 0.471,
+    "h": 0.936,
+    "seed": 107,
+    "cell": 1.611,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Second roll",
+   "parent": "Tilt axis",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 0.311,
+    "h": 0.449,
+    "seed": 21,
+    "amount": 0.04306911677122116
+   }
+  },
+  {
+   "name": "Cable strain",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 0.147,
+    "h": 0.269,
+    "seed": 3,
+    "amount": 0.01
+   }
+  },
+  {
+   "name": "Letter slip",
+   "parent": "Station roundel   /   点阵牌",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 0.361,
+    "h": 0.076,
+    "seed": 88,
+    "cell": 2.41,
+    "amount": 0.4699999988079071
+   }
+  },
+  {
+   "name": "Noise on pane",
+   "parent": "Lost signal  /  信号失效",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 0.214,
+    "h": 0.871,
+    "seed": 1317,
+    "cell": 2.013,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Noise on leading edge",
+   "parent": "Lost signal  /  信号失效",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 0.201,
+    "h": 0.924,
+    "seed": 317,
+    "cell": 2.47,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Head drop-out",
+   "parent": "Tilt axis",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 0.189,
+    "h": 0.223,
+    "seed": 1,
+    "amount": 0.11131606251001358
+   }
+  },
+  {
+   "name": "Head drop-out.001",
+   "parent": "Tilt axis",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 0.189,
+    "h": 0.223,
+    "seed": 174,
+    "amount": 0.11131606251001358
+   }
+  },
+  {
+   "name": "Head drop-out.002",
+   "parent": "Tilt axis",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 0.189,
+    "h": 0.223,
+    "seed": 347,
+    "amount": 0.11131606251001358
+   }
+  },
+  {
+   "name": "Short blind",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 0.237,
+    "h": 0.162,
+    "seed": 71,
+    "amount": 0.38507455587387085
+   }
+  },
+  {
+   "name": "Short blind.001",
+   "parent": "MTA 0427   /   升降车厢",
+   "settings": {
+    "fx_type": "breakup",
+    "w": 0.237,
+    "h": 0.162,
+    "seed": 72,
+    "amount": 0.38507455587387085
+   }
+  },
+  {
+   "name": "Cinders",
+   "parent": null,
+   "settings": {
+    "fx_type": "sky",
+    "screen_space": 1,
+    "w": 0.486,
+    "h": 1.211,
+    "near": 9.818,
+    "fall": 11.14,
+    "cold": 0.014,
+    "hot": 0.168,
+    "height": 0.157,
+    "spread": 0.271,
+    "amount": 0.972,
+    "speed": 0.39,
+    "bokeh": 0.0056
+   }
+  },
+  {
+   "name": "Cut feed",
+   "parent": "Tilt axis",
+   "settings": {
+    "fx_type": "shred",
+    "w": 0.317,
+    "h": 0.61,
+    "amount": 0.0,
+    "seed": 719
+   }
+  },
+  {
+   "name": "Check",
+   "parent": "Lost signal  /  信号失效",
+   "settings": {
+    "fx_type": "shred",
+    "w": 0.676,
+    "h": 1.081,
+    "amount": 0.0,
+    "seed": 61
+   }
+  },
+  {
+   "name": "Signal loss",
+   "parent": "Station roundel   /   点阵牌",
+   "settings": {
+    "fx_type": "shred",
+    "w": 0.568,
+    "h": 0.124,
+    "amount": 0.07000000029802322,
+    "seed": 322
+   }
+  },
+  {
+   "name": "Camera housing",
+   "parent": "Tilt axis",
+   "settings": {
+    "fx_type": "micro",
+    "ink": 0,
+    "amount": 0.859
+   }
+  },
+  {
+   "name": "Luma",
+   "parent": "Tilt axis",
+   "settings": {
+    "fx_type": "monitor",
+    "ink": 0,
+    "width": 0.014,
+    "seed": 71,
+    "alert": 0,
+    "amount": 0.991,
+    "fill_state": 0.518
+   }
+  },
+  {
+   "name": "Scan diagonal",
+   "parent": "Tilt axis",
+   "settings": {
+    "fx_type": "route",
+    "amount": 0.947,
+    "gain": 1.393,
+    "arrow": 0,
+    "b_x": -6.731,
+    "b_y": -1.716,
+    "b_z": 4.713
+   }
+  },
+  {
+   "name": "Fox",
+   "parent": "Tilt axis",
+   "settings": {
+    "fx_type": "monitor",
+    "ink": 2,
+    "width": 0.039,
+    "seed": 61,
+    "amount": 0.8967421054840088,
+    "alert": 0,
+    "fill_state": 0.6867145299911499
+   }
+  },
+  {
+   "name": "Device code",
+   "parent": "Tilt axis",
+   "settings": {
+    "fx_type": "readout",
+    "ink": 0,
+    "label": "INSTANCE.02",
+    "size": 9.541,
+    "amount": 0.8967421054840088
+   }
+  },
+  {
+   "name": "Square",
+   "parent": "Station roundel   /   点阵牌",
+   "settings": {
+    "fx_type": "monitor",
+    "width": 0.053,
+    "seed": 316,
+    "ink": 0,
+    "amount": 0.827,
+    "alert": 0,
+    "fill_state": 0.997
+   }
+  },
+  {
+   "name": "TRFC",
+   "parent": "Station roundel   /   点阵牌",
+   "settings": {
+    "fx_type": "readout",
+    "ink": 0,
+    "label": "TRFC_LIGHTS.02",
+    "size": 11.937,
+    "amount": 0.967
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 975,
+  "source_last": 1005,
+  "timeline_info": "首帧为样片第 975 帧（从零计）。时长 31 帧。",
+  "exposure": -1.1512399911880493,
+  "haze": 0.0,
+  "grain": 0.873,
+  "glare": 1.113,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.327,
+  "vignette": 0.217
+ },
+ "view_frame": 13,
+ "markers": [
+  {
+   "f": 1,
+   "name": "探头"
+  },
+  {
+   "f": 12,
+   "name": "下摇"
+  },
+  {
+   "f": 21,
+   "name": "信号丢失"
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "shot": "19",
+ "file": "scenes/19.blend",
+ "size": 547732,
+ "scene": "19  •  机械落地",
+ "timeline": [
+  1,
+  28
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 62,
+ "camera": "CAM  •  19  •  机械落地",
+ "objects": 2444,
+ "by_type": {
+  "CAMERA": 1,
+  "EMPTY": 13,
+  "LIGHT": 16,
+  "MESH": 2414
+ },
+ "parented": 2365,
+ "actions": 71,
+ "curves": 343,
+ "keyframes": 8192,
+ "mesh_data": 95,
+ "shape_keys": 0,
+ "vertices": 5004,
+ "polygons": 5055,
+ "placed_polygons": 70459,
+ "materials": [
+  "Aggregate",
+  "Alloy",
+  "Basalt",
+  "Black oxidation",
+  "Black paint",
+  "Bluestone",
+  "Cast iron",
+  "Chipped black",
+  "Crushed stone",
+  "Fractured asphalt",
+  "Pitted steel",
+  "Plated rods",
+  "Rotary disk",
+  "Rubber",
+  "Steel",
+  "Struck edge",
+  "Valve seal",
+  "Wet rubble bed"
+ ],
+ "assets": [],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 1
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 3
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 16
+  },
+  {
+   "name": "01    ·    下压与滚转",
+   "count": 63
+  },
+  {
+   "name": "02    ·    沥青与石粒",
+   "count": 2308
+  },
+  {
+   "name": "03    ·    落地冲量",
+   "count": 53
+  }
+ ],
+ "anchors": [
+  "Landing path / 足底",
+  "Swivel / 踝关节",
+  "Housing / 调整上壳",
+  "Grit",
+  "Break",
+  "Mound",
+  "Broken masonry"
+ ],
+ "fx": [
+  {
+   "name": "Spray one",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 0.476,
+    "h": 0.336,
+    "seed": 343,
+    "amount": 0.12395259737968445,
+    "speed": 1.57,
+    "angle": 31.0
+   }
+  },
+  {
+   "name": "Spray two",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 0.241,
+    "h": 0.121,
+    "seed": 8,
+    "amount": 0.09792592376470566,
+    "speed": 1.109,
+    "angle": -41.0
+   }
+  },
+  {
+   "name": "Soft negative",
+   "parent": null,
+   "settings": {
+    "fx_type": "diffusion",
+    "screen_space": 1,
+    "radius": 0.0019,
+    "soft": 0.317,
+    "threshold": 0.491,
+    "halo": 0.317,
+    "flare": 0.143,
+    "amount": 1.0
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 666,
+  "source_last": 693,
+  "timeline_info": "首帧为样片第 666 帧（从零计）。时长 28 帧。",
+  "exposure": -0.6563467979431152,
+  "haze": 0.0,
+  "grain": 0.643,
+  "glare": 1.407,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.343,
+  "vignette": 0.706
+ },
+ "view_frame": 9,
+ "markers": [
+  {
+   "f": 5,
+   "name": "触地"
+  },
+  {
+   "f": 23,
+   "name": "第二步"
+  }
+ ]
+}

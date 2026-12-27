@@ -1,0 +1,172 @@
+{
+ "shot": "00",
+ "file": "opening/01_Bell_Array.blend",
+ "size": 1785431,
+ "scene": "Astra 6.3   /   01   ·   Bell array",
+ "timeline": [
+  1,
+  96
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 88,
+ "camera": "Camera   |   45 mm",
+ "objects": 155,
+ "by_type": {
+  "EMPTY": 28,
+  "CAMERA": 1,
+  "LIGHT": 8,
+  "MESH": 118
+ },
+ "parented": 143,
+ "actions": 91,
+ "curves": 319,
+ "keyframes": 2593,
+ "mesh_data": 56,
+ "shape_keys": 0,
+ "vertices": 81065,
+ "polygons": 75200,
+ "placed_polygons": 364474,
+ "materials": [
+  "01  /  Cast graphite",
+  "02  /  Black lacquer",
+  "03  /  Turned steel",
+  "04  /  Tarnished chrome",
+  "05  /  Machined iron",
+  "06  /  Cable rubber",
+  "07  /  Black enamel",
+  "08  /  Satin black",
+  "11  /  Satin return vane",
+  "12  /  Blued counterweight",
+  "13  /  Matte flag",
+  "Folded bounce    /    West shell",
+  "Lacquered bed / low strip   /   NE",
+  "Lacquered bed / low strip   /   NW",
+  "Lacquered bed / low strip   /   SE",
+  "Lacquered bed / low strip   /   SW",
+  "Latch strip light   /   NE",
+  "Latch strip light   /   NW",
+  "Latch strip light   /   SE",
+  "Latch strip light   /   SW",
+  "Reflected arc    /    NE",
+  "Reflected arc    /    NW",
+  "Reflected arc    /    SE",
+  "Reflected arc    /    SW"
+ ],
+ "assets": [],
+ "collections": [
+  {
+   "name": "01     /     Dolly & controls",
+   "count": 13
+  },
+  {
+   "name": "02     /     Travelling light rig",
+   "count": 8
+  },
+  {
+   "name": "03     /     Split spindles",
+   "count": 4
+  },
+  {
+   "name": "04     /     Bell housings",
+   "count": 4
+  },
+  {
+   "name": "05     /     Echo rack",
+   "count": 20
+  },
+  {
+   "name": "06     /     四叶折板   ·   Pressure plates",
+   "count": 20
+  },
+  {
+   "name": "07     /     连杆、拉簧与销钉   ·   Draw gear",
+   "count": 32
+  },
+  {
+   "name": "08     /     环架与撑杆  ·  Cage",
+   "count": 12
+  },
+  {
+   "name": "09     /     高光翼与光楔  ·  Return",
+   "count": 9
+  },
+  {
+   "name": "10     /     跟随杠杆  ·  Traction",
+   "count": 32
+  },
+  {
+   "name": "11     /     暗房与控光板   ·   Flags",
+   "count": 1
+  }
+ ],
+ "anchors": [
+  "MASTER   |   Switchyard",
+  "Axial drive   /   W",
+  "Radial strut   /   NW",
+  "Flywheel   /   NW",
+  "Radial strut   /   SW",
+  "Flywheel   /   SW",
+  "Axial drive   /   E",
+  "Radial strut   /   NE",
+  "Flywheel   /   NE",
+  "Radial strut   /   SE",
+  "Flywheel   /   SE",
+  "Focus  |  Axis",
+  "Gate    /    SW",
+  "Knife    /    SW",
+  "Gate    /    NW",
+  "Knife    /    NW",
+  "Gate    /    SE",
+  "Knife    /    SE",
+  "Gate    /    NE",
+  "Knife    /    NE",
+  "Tensioner    /    SW",
+  "Tensioner    /    NW",
+  "Tensioner    /    SE",
+  "Tensioner    /    NE",
+  "内托圈   /   NW",
+  "内托圈   /   SW",
+  "内托圈   /   NE",
+  "内托圈   /   SE"
+ ],
+ "fx": [],
+ "settings": {
+  "mechanical_gate": 1,
+  "design_aperture": "1920 x 867"
+ },
+ "view_frame": 16,
+ "markers": [
+  {
+   "f": 1,
+   "name": "Preroll"
+  },
+  {
+   "f": 6,
+   "name": "Scan"
+  },
+  {
+   "f": 16,
+   "name": "Contact"
+  },
+  {
+   "f": 25,
+   "name": "Lock"
+  },
+  {
+   "f": 74,
+   "name": "Release"
+  },
+  {
+   "f": 84,
+   "name": "Throw"
+  },
+  {
+   "f": 93,
+   "name": "Lamp cue"
+  }
+ ]
+}

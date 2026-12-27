@@ -1,0 +1,206 @@
+{
+ "shot": "18",
+ "file": "scenes/18.blend",
+ "size": 262301,
+ "scene": "18  •  液压连杆",
+ "timeline": [
+  1,
+  44
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 56,
+ "camera": "CAM  •  18  •  液压连杆",
+ "objects": 287,
+ "by_type": {
+  "CAMERA": 1,
+  "EMPTY": 34,
+  "LIGHT": 8,
+  "MESH": 244
+ },
+ "parented": 219,
+ "actions": 12,
+ "curves": 38,
+ "keyframes": 223,
+ "mesh_data": 131,
+ "shape_keys": 0,
+ "vertices": 16240,
+ "polygons": 14516,
+ "placed_polygons": 22796,
+ "materials": [
+  "Alloy",
+  "Aluminium",
+  "Black oxidation",
+  "Black paint",
+  "Cast iron",
+  "Chipped black",
+  "Chrome",
+  "Dull",
+  "Horizon",
+  "Ink",
+  "Paint flake",
+  "Pitted steel",
+  "Plated rods",
+  "Rotary disk",
+  "Rubber",
+  "Set floor",
+  "Steel",
+  "Valve seal",
+  "White"
+ ],
+ "assets": [],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 1
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 5
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 8
+  },
+  {
+   "name": "01    ·    联动支点与主轴",
+   "count": 53
+  },
+  {
+   "name": "02    ·    液压筒与连杆",
+   "count": 171
+  },
+  {
+   "name": "03    ·    背光与反射",
+   "count": 49
+  }
+ ],
+ "anchors": [
+  "01    •    Hip / 车底",
+  "02    •    Damper / 斜撑",
+  "03    •    Bell crank / 弯臂",
+  "04    •    Upper pivot / 肘",
+  "05    •    Toe / 远端",
+  "Trim / Barrel",
+  "Trim / Piston",
+  "Trim / stroke",
+  "Trim / stroke  •  datum",
+  "Main / Barrel",
+  "Main / Piston",
+  "Main / stroke",
+  "Main / stroke  •  datum",
+  "Lower leg / Barrel",
+  "Lower leg / Piston",
+  "Lower leg / stroke",
+  "Lower leg / stroke  •  datum",
+  "Cheek   /   护板",
+  "Cheek   /   护板.001"
+ ],
+ "fx": [
+  {
+   "name": "Distant atmosphere",
+   "parent": null,
+   "settings": {
+    "fx_type": "sky",
+    "screen_space": 1,
+    "near": 2.81,
+    "fall": 1.12,
+    "w": 0.491,
+    "h": 0.734,
+    "hot": 0.987,
+    "cold": 0.079,
+    "bokeh": 0.0269,
+    "height": 0.781,
+    "spread": 0.739,
+    "amount": 0.861
+   }
+  },
+  {
+   "name": "Camera flare",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "screen_space": 1,
+    "w": 0.423,
+    "h": 0.407,
+    "spread": 0.133,
+    "seed": 19,
+    "speed": 0.191,
+    "amount": 0.018042072653770447
+   }
+  },
+  {
+   "name": "Dust",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "screen_space": 1,
+    "w": 0.691,
+    "h": 0.434,
+    "seed": 92,
+    "speed": 0.317,
+    "amount": 0.028
+   }
+  },
+  {
+   "name": "Lens • rolled highlights",
+   "parent": null,
+   "settings": {
+    "fx_type": "diffusion",
+    "screen_space": 1,
+    "radius": 0.00233,
+    "soft": 0.473,
+    "threshold": 0.371,
+    "flare": 0.063,
+    "halo": 0.317,
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "Light through rafters",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "screen_space": 1,
+    "w": 0.461,
+    "h": 0.501,
+    "amount": 0.018,
+    "spread": 0.132,
+    "seed": 372,
+    "speed": 0.186
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 622,
+  "source_last": 665,
+  "timeline_info": "首帧为样片第 622 帧（从零计）。时长 44 帧。",
+  "exposure": -0.233381450176239,
+  "haze": 0.0,
+  "grain": 0.584,
+  "glare": 1.267,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.191,
+  "vignette": 0.253
+ },
+ "view_frame": 20,
+ "markers": [
+  {
+   "f": 1,
+   "name": "机械连杆"
+  },
+  {
+   "f": 27,
+   "name": "重心下降"
+  },
+  {
+   "f": 37,
+   "name": "轮廓光"
+  }
+ ]
+}

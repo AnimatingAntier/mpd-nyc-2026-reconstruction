@@ -1,0 +1,986 @@
+{
+ "shot": "41",
+ "file": "scenes/41.blend",
+ "size": 33657649,
+ "scene": "41  •  自由女神局部",
+ "timeline": [
+  1,
+  26
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 112,
+ "camera": "CAM  •  41  •  自由女神局部",
+ "objects": 2392,
+ "by_type": {
+  "CAMERA": 1,
+  "EMPTY": 191,
+  "LIGHT": 85,
+  "MESH": 1690,
+  "CURVE": 424,
+  "FONT": 1
+ },
+ "parented": 2283,
+ "actions": 40,
+ "curves": 59,
+ "keyframes": 229,
+ "mesh_data": 580,
+ "shape_keys": 25,
+ "vertices": 740750,
+ "polygons": 796817,
+ "placed_polygons": 842043,
+ "materials": [
+  "Aged bronze • right hand",
+  "Aggregate",
+  "Alloy",
+  "Basalt",
+  "Black façades",
+  "Black paint",
+  "Blackened recess",
+  "Bluestone",
+  "Cast iron",
+  "Cast recess",
+  "Clamp highlight",
+  "Coin slit reflection",
+  "Copper  /  hair",
+  "Copper  /  shadow",
+  "Crest",
+  "Crushed stone",
+  "Diadem bulb  01",
+  "Diadem bulb  02",
+  "Diadem bulb  03",
+  "Diadem bulb  04",
+  "Diadem bulb  05",
+  "Diadem bulb  06",
+  "Diadem bulb  07",
+  "Diadem bulb  08",
+  "Diadem bulb  09",
+  "Diadem bulb  10",
+  "Diadem bulb  11",
+  "Diadem bulb  12",
+  "Diadem bulb  13",
+  "Diadem bulb  14",
+  "Diadem bulb  15",
+  "Diadem bulb  16",
+  "Diadem bulb  17",
+  "Diadem bulb  18",
+  "Diadem bulb  19",
+  "Diadem bulb  20",
+  "Diadem bulb  21",
+  "Diadem bulb  22",
+  "Diadem bulb  23",
+  "Diadem bulb  24",
+  "Diadem bulb  25",
+  "Dull",
+  "Eye cup inset   /   L",
+  "Eye cup inset   /   R",
+  "Finned casting",
+  "Flame • blackened copper",
+  "Fluted tube",
+  "Forged iron",
+  "Fracture",
+  "Fractured asphalt",
+  "Galvanised tube",
+  "Glancing edge  /  L",
+  "Glancing edge  /  R",
+  "Mantle inner flute 1",
+  "Mantle inner flute 2",
+  "Mantle inner flute 3",
+  "Mantle inner flute 4",
+  "Oxidised strand",
+  "Pendant • glancing silver",
+  "Plank ends",
+  "Polished • Brow   /   Brow",
+  "Polished • Brow   /   Brow.001",
+  "Polished • Glove   /   Arm",
+  "Polished • Lid   /   Lids",
+  "Polished • Lid   /   Lids.001",
+  "Polished • Plaits   /   Rolled",
+  "Polished • Plaits   /   Rolled.001",
+  "Polished • Portrait   /   Face",
+  "Polished • Robe   /   Diagonal",
+  "Pooled water",
+  "Rain droplets",
+  "Rain on copper 90 • 00",
+  "Rain on copper 90 • 01",
+  "Rain on copper 90 • 02",
+  "Rain on copper 90 • 03",
+  "Rain on copper 90 • 04",
+  "Rain on copper 90 • 05",
+  "Rain on copper 90 • 06",
+  "Rain on copper 90 • 07",
+  "Rain on copper 92 • 00",
+  "Rain on copper 92 • 01",
+  "Rain on copper 92 • 02",
+  "Rain on copper 92 • 03",
+  "Rain on copper 92 • 04",
+  "Rain on copper 92 • 05",
+  "Rain on copper 92 • 06",
+  "Rain on copper 92 • 07",
+  "Rain screen",
+  "Reflection  Reflected mist",
+  "Reflection  Slit one",
+  "Reflection  Slit two",
+  "Reflective asphalt",
+  "Repoussé  /  copper",
+  "Retroreflective",
+  "Rubber",
+  "Sleeve • windward return",
+  "Solder",
+  "Split top",
+  "Stainless edge",
+  "Steel",
+  "Steel bars",
+  "Tower lights 0",
+  "Tower lights 1",
+  "Tower lights 2",
+  "Tower lights 3",
+  "Tower lights 4",
+  "Underhang",
+  "West blade / reflection",
+  "Wet arris",
+  "Wet cast stone",
+  "Wet lead • glint",
+  "Wet mantle",
+  "Wet mantle • return",
+  "Wet specular 0",
+  "Wet specular 1",
+  "Wet specular 2",
+  "White",
+  "Window • past the hoist",
+  "Wire",
+  "传印磨损 00  /  11_Twelve",
+  "传印磨损 01  /  08_Proof",
+  "传印磨损 02  /  07_Lady",
+  "传印磨损 03  /  09_Supra",
+  "传印磨损 04  /  10_Store",
+  "传印磨损 05  /  05_Atlas",
+  "传印磨损 06  /  12_Pollen",
+  "传印磨损 07  /  06_Peace",
+  "传印磨损 08  /  10_Store.001",
+  "传印磨损 09  /  05_Atlas.001",
+  "传印磨损 10  /  08_Proof.001"
+ ],
+ "assets": [
+  {
+   "name": "Fira Sans Heavy",
+   "kind": "font",
+   "file": "FiraSans-Heavy.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "05_Atlas.png",
+   "kind": "image",
+   "file": "05_Atlas.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "06_Peace.png",
+   "kind": "image",
+   "file": "06_Peace.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "07_Lady.png",
+   "kind": "image",
+   "file": "07_Lady.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "08_Proof.png",
+   "kind": "image",
+   "file": "08_Proof.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "09_Supra.png",
+   "kind": "image",
+   "file": "09_Supra.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "10_Store.png",
+   "kind": "image",
+   "file": "10_Store.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "11_Twelve.png",
+   "kind": "image",
+   "file": "11_Twelve.png",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "12_Pollen.png",
+   "kind": "image",
+   "file": "12_Pollen.png",
+   "packed": true,
+   "ok": true
+  }
+ ],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 1
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 43
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 85
+  },
+  {
+   "name": "21    ·    自由女神  /  LIBERTY",
+   "count": 2
+  },
+  {
+   "name": "22    ·    铜像轮廓与形态键",
+   "count": 1
+  },
+  {
+   "name": "23    ·    眼球、眼睑、眉骨",
+   "count": 24
+  },
+  {
+   "name": "24    ·    唇及鼻翼",
+   "count": 5
+  },
+  {
+   "name": "25    ·    分缝、发髻与铜片接缝",
+   "count": 109
+  },
+  {
+   "name": "26    ·    弧形冠冕与独立拱窗",
+   "count": 182
+  },
+  {
+   "name": "27    ·    七道铜质光芒",
+   "count": 62
+  },
+  {
+   "name": "28    ·    曲面贴纸与丝网印刷",
+   "count": 12
+  },
+  {
+   "name": "31    ·    火炬手柄、灯座与环廊",
+   "count": 390
+  },
+  {
+   "name": "32    ·    四层铜焰",
+   "count": 9
+  },
+  {
+   "name": "33    ·    手掌、指节与握姿",
+   "count": 25
+  },
+  {
+   "name": "34    ·    抬起的前臂与衣褶",
+   "count": 41
+  },
+  {
+   "name": "40    ·    路口",
+   "count": 1
+  },
+  {
+   "name": "41    ·    检修架、钢梯与围挡",
+   "count": 416
+  },
+  {
+   "name": "43    ·    路面断块与排气口",
+   "count": 72
+  },
+  {
+   "name": "42    ·    积水与柏油街面",
+   "count": 415
+  },
+  {
+   "name": "44    ·    横跨雕像的缆线、索具",
+   "count": 13
+  },
+  {
+   "name": "45    ·    街灯、围栏与计时器",
+   "count": 175
+  },
+  {
+   "name": "46    ·    天际线",
+   "count": 62
+  },
+  {
+   "name": "51    ·    近景反光板",
+   "count": 0
+  },
+  {
+   "name": "58    ·    铜雕    /    轮廓与反光片",
+   "count": 0
+  },
+  {
+   "name": "59    ·    空中索具与风化石沿",
+   "count": 163
+  },
+  {
+   "name": "61   ·   工地幔布、侧梯与远处的指示灯",
+   "count": 84
+  }
+ ],
+ "anchors": [
+  "Lady Liberty   /   总控",
+  "Portrait   /   头部转向",
+  "Coiffure  /  束发",
+  "Diadem   /   冠冕",
+  "Bay  01   /   拱窗",
+  "Bay  02   /   拱窗",
+  "Bay  03   /   拱窗",
+  "Bay  04   /   拱窗",
+  "Bay  05   /   拱窗",
+  "Bay  06   /   拱窗",
+  "Bay  07   /   拱窗",
+  "Bay  08   /   拱窗",
+  "Bay  09   /   拱窗",
+  "Bay  10   /   拱窗",
+  "Bay  11   /   拱窗",
+  "Bay  12   /   拱窗",
+  "Bay  13   /   拱窗",
+  "Bay  14   /   拱窗",
+  "Bay  15   /   拱窗",
+  "Bay  16   /   拱窗",
+  "Bay  17   /   拱窗",
+  "Bay  18   /   拱窗",
+  "Bay  19   /   拱窗",
+  "Bay  20   /   拱窗",
+  "Bay  21   /   拱窗",
+  "Bay  22   /   拱窗",
+  "Bay  23   /   拱窗",
+  "Bay  24   /   拱窗",
+  "Bay  25   /   拱窗",
+  "Ray 01   /   独立光芒",
+  "Ray 02   /   独立光芒",
+  "Ray 03   /   独立光芒",
+  "Ray 04   /   独立光芒",
+  "Ray 05   /   独立光芒",
+  "Ray 06   /   独立光芒",
+  "Ray 07   /   独立光芒",
+  "Stickers  /  贴纸组",
+  "Torch   /   火炬",
+  "Lantern grille   /   环廊",
+  "Flame   /   造型铜焰",
+  "Fist   /   包握角度",
+  "Arm   /   右臂",
+  "铜衣表层  /  drapery edge",
+  "Intersection   /   城市场景",
+  "Maintenance   /   脚手架",
+  "Pay point  /  计时器",
+  "Lowering lines  /  吊索与回路",
+  "Poured stone   /   崩角与裸露砂砾",
+  "Far shoulder   /   远肩与火炬",
+  "Fabric shutter  /  遮雨帘"
+ ],
+ "fx": [
+  {
+   "name": "Street mist 41",
+   "parent": null,
+   "settings": {
+    "fx_type": "steam_settings",
+    "density": 1.281,
+    "detail": 0.631,
+    "advect": 0.981,
+    "light": 0.797,
+    "dissipation": 1.193,
+    "amount": 0.5807064771652222
+   }
+  },
+  {
+   "name": "Steam  00",
+   "parent": "Intersection   /   城市场景",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.414,
+    "vx": 0.47895,
+    "vy": 0.0,
+    "vz": 0.322326,
+    "chaos": 1.067,
+    "amount": 1.6515583992004395
+   }
+  },
+  {
+   "name": "Steam  01",
+   "parent": "Intersection   /   城市场景",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.297,
+    "vx": 0.5576550114253015,
+    "vy": -0.03504357219162348,
+    "vz": 0.34671,
+    "chaos": 1.067,
+    "amount": 1.8095072507858276
+   }
+  },
+  {
+   "name": "Steam  02",
+   "parent": "Intersection   /   城市场景",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.147,
+    "vx": 0.3396634141297069,
+    "vy": 0.06931673436587912,
+    "vz": 0.17526,
+    "chaos": 1.067,
+    "amount": 0.5872918963432312
+   }
+  },
+  {
+   "name": "Steam  03",
+   "parent": "Intersection   /   城市场景",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.11,
+    "vx": 0.6467445780171788,
+    "vy": -0.10206601346580997,
+    "vz": 0.167259,
+    "chaos": 1.067,
+    "amount": 0.20254313945770264
+   }
+  },
+  {
+   "name": "Steam  04",
+   "parent": "Intersection   /   城市场景",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.177,
+    "vx": 0.3212855598007377,
+    "vy": 0.1325714380072814,
+    "vz": 0.157353,
+    "chaos": 1.067,
+    "amount": 0.44799530506134033
+   }
+  },
+  {
+   "name": "Steam  05",
+   "parent": "Intersection   /   城市场景",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.178,
+    "vx": 0.5901788436279458,
+    "vy": -0.16016236618122545,
+    "vz": 0.245364,
+    "chaos": 1.067,
+    "amount": 1.5451045036315918
+   }
+  },
+  {
+   "name": "Steam  06",
+   "parent": "Intersection   /   城市场景",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.211,
+    "vx": 0.43976946681479995,
+    "vy": 0.18423222947523613,
+    "vz": 0.242697,
+    "chaos": 1.067,
+    "amount": 1.7243849039077759
+   }
+  },
+  {
+   "name": "Steam  07",
+   "parent": "Intersection   /   城市场景",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.267,
+    "vx": 0.43706010444048504,
+    "vy": -0.2042518676856384,
+    "vz": 0.286893,
+    "chaos": 1.067,
+    "amount": 1.1129915714263916
+   }
+  },
+  {
+   "name": "Steam  08",
+   "parent": "Intersection   /   城市场景",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.183,
+    "vx": 0.5922643199579225,
+    "vy": 0.21978116215851717,
+    "vz": 0.17564100000000002,
+    "chaos": 1.067,
+    "amount": 0.4308120608329773
+   }
+  },
+  {
+   "name": "Steam  09",
+   "parent": "Intersection   /   城市场景",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.174,
+    "vx": 0.32030419305049784,
+    "vy": -0.23047871151049923,
+    "vz": 0.253746,
+    "chaos": 1.067,
+    "amount": 1.2176015377044678
+   }
+  },
+  {
+   "name": "Steam  10",
+   "parent": "Intersection   /   城市场景",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.187,
+    "vx": 0.6463958554421679,
+    "vy": 0.23610933711490267,
+    "vz": 0.33909,
+    "chaos": 1.067,
+    "amount": 1.4927117824554443
+   }
+  },
+  {
+   "name": "Steam  11",
+   "parent": "Intersection   /   城市场景",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.151,
+    "vx": 0.3412619255319776,
+    "vy": -0.23654925335004598,
+    "vz": 0.124587,
+    "chaos": 1.067,
+    "amount": 0.6084032654762268
+   }
+  },
+  {
+   "name": "Steam  12",
+   "parent": "Intersection   /   城市场景",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.113,
+    "vx": 0.5551748011069051,
+    "vy": 0.23178878894518895,
+    "vz": 0.118872,
+    "chaos": 1.067,
+    "amount": 0.4088229537010193
+   }
+  },
+  {
+   "name": "Steam  13",
+   "parent": "Intersection   /   城市场景",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.088,
+    "vx": 0.4817407901330911,
+    "vy": -0.22193259959709635,
+    "vz": 0.158496,
+    "chaos": 1.067,
+    "amount": 0.22519510984420776
+   }
+  },
+  {
+   "name": "Steam  14",
+   "parent": "Intersection   /   城市场景",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.181,
+    "vx": 0.39778625507644083,
+    "vy": 0.20719736718298432,
+    "vz": 0.31127699999999997,
+    "chaos": 1.067,
+    "amount": 1.9914593696594238
+   }
+  },
+  {
+   "name": "Steam  15",
+   "parent": "Intersection   /   城市场景",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.189,
+    "vx": 0.6197970891089373,
+    "vy": -0.1879070361511529,
+    "vz": 0.27813,
+    "chaos": 1.067,
+    "amount": 1.7390167713165283
+   }
+  },
+  {
+   "name": "Steam  16",
+   "parent": "Intersection   /   城市场景",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.174,
+    "vx": 0.31085248675866717,
+    "vy": 0.16448569181413808,
+    "vz": 0.303657,
+    "chaos": 1.067,
+    "amount": 0.6449076533317566
+   }
+  },
+  {
+   "name": "Steam  17",
+   "parent": "Intersection   /   城市场景",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.212,
+    "vx": 0.6355900503839964,
+    "vy": -0.13744823711045287,
+    "vz": 0.268986,
+    "chaos": 1.067,
+    "amount": 0.6393656730651855
+   }
+  },
+  {
+   "name": "Steam  18",
+   "parent": "Intersection   /   城市场景",
+   "settings": {
+    "fx_type": "steam",
+    "radius": 0.177,
+    "vx": 0.36983698454145725,
+    "vy": 0.1073890728002123,
+    "vz": 0.313563,
+    "chaos": 1.067,
+    "amount": 1.0375652313232422
+   }
+  },
+  {
+   "name": "Crossing gust",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 1.911,
+    "h": 0.52,
+    "amount": 0.19030167162418365,
+    "spread": 0.497,
+    "seed": 616,
+    "speed": 0.42,
+    "white": 0.671
+   }
+  },
+  {
+   "name": "Haze near ground",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 3.11,
+    "h": 1.25,
+    "spread": 0.276,
+    "amount": 0.261,
+    "seed": 169,
+    "speed": 0.39,
+    "white": 0.906
+   }
+  },
+  {
+   "name": "Air across the trench",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 2.729,
+    "h": 0.577,
+    "seed": 796,
+    "amount": 0.13987499475479126,
+    "white": 0.784,
+    "spread": 0.517,
+    "speed": 0.416
+   }
+  },
+  {
+   "name": "Portrait • windward haze",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 1.493,
+    "h": 3.493,
+    "amount": 0.083,
+    "seed": 791,
+    "occlusion": 0.916,
+    "spread": 0.261,
+    "white": 0.694,
+    "speed": 0.181
+   }
+  },
+  {
+   "name": "Portrait • left banking",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 2.307,
+    "h": 0.763,
+    "amount": 0.190474733710289,
+    "seed": 796,
+    "occlusion": 0.979,
+    "spread": 0.623,
+    "white": 0.611,
+    "speed": 0.61
+   }
+  },
+  {
+   "name": "Spindrift over road",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 1.314,
+    "h": 0.741,
+    "spread": 0.654,
+    "amount": 0.36502087116241455,
+    "seed": 4715,
+    "white": 0.637,
+    "speed": 0.593
+   }
+  },
+  {
+   "name": "Left street mist",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 1.24,
+    "h": 1.116,
+    "spread": 0.416,
+    "amount": 0.7014803886413574,
+    "seed": 1786,
+    "white": 0.827,
+    "speed": 0.461
+   }
+  },
+  {
+   "name": "Low ground cloud",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 1.571,
+    "h": 0.56,
+    "amount": 0.22689776122570038,
+    "seed": 1937,
+    "white": 0.747,
+    "spread": 0.442,
+    "speed": 0.76
+   }
+  },
+  {
+   "name": "Pavement • back scattering",
+   "parent": null,
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.083,
+    "amount": 0.247
+   }
+  },
+  {
+   "name": "Crown • bloom",
+   "parent": null,
+   "settings": {
+    "fx_type": "halation",
+    "width": 0.056,
+    "amount": 0.196
+   }
+  },
+  {
+   "name": "Meter node",
+   "parent": null,
+   "settings": {
+    "fx_type": "survey",
+    "width": 0.026,
+    "mode": 14,
+    "ink": 0,
+    "amount": 1.0,
+    "cue": 1438,
+    "weight": 0.956
+   }
+  },
+  {
+   "name": "Intake",
+   "parent": null,
+   "settings": {
+    "fx_type": "survey",
+    "width": 0.013,
+    "mode": 15,
+    "ink": 1,
+    "amount": 0.926,
+    "cue": 1438,
+    "extend": 1.0,
+    "reach": 0.9966650009155273
+   }
+  },
+  {
+   "name": "Call point",
+   "parent": null,
+   "settings": {
+    "fx_type": "survey",
+    "width": 0.011,
+    "mode": 16,
+    "ink": 2,
+    "amount": 0.913,
+    "cue": 1438
+   }
+  },
+  {
+   "name": "Liberty",
+   "parent": "Maintenance   /   脚手架",
+   "settings": {
+    "fx_type": "survey",
+    "width": 0.038,
+    "mode": 6,
+    "ink": 1,
+    "amount": 0.89,
+    "cue": 1437,
+    "label": "LIBERTY\nSTATUE.",
+    "aux": "STRCT\nLIBR_"
+   }
+  },
+  {
+   "name": "Cable detail",
+   "parent": null,
+   "settings": {
+    "fx_type": "survey",
+    "width": 0.012,
+    "mode": 8,
+    "ink": 1,
+    "amount": 0.776
+   }
+  },
+  {
+   "name": "Lift position",
+   "parent": "Maintenance   /   脚手架",
+   "settings": {
+    "fx_type": "survey",
+    "width": 0.02,
+    "mode": 9,
+    "ink": 1,
+    "amount": 0.776,
+    "label": "",
+    "font_px": 9.1
+   }
+  },
+  {
+   "name": "Survey marks",
+   "parent": "Maintenance   /   脚手架",
+   "settings": {
+    "fx_type": "survey",
+    "width": 0.113,
+    "mode": 7,
+    "ink": 0,
+    "amount": 0.776,
+    "cue": 1444,
+    "label": "LO",
+    "aux": "LOCL.\nSTRS.33/"
+   }
+  },
+  {
+   "name": "Footing",
+   "parent": "Maintenance   /   脚手架",
+   "settings": {
+    "fx_type": "survey",
+    "width": 0.032,
+    "mode": 0,
+    "ink": 2,
+    "amount": 0.1212499737739563,
+    "flash": 0.0
+   }
+  },
+  {
+   "name": "Equipment.003",
+   "parent": "Maintenance   /   脚手架",
+   "settings": {
+    "fx_type": "survey",
+    "width": 0.019,
+    "mode": 1,
+    "ink": 2,
+    "amount": 0.0,
+    "triangle": 1
+   }
+  },
+  {
+   "name": "Post",
+   "parent": "Maintenance   /   脚手架",
+   "settings": {
+    "fx_type": "survey",
+    "width": 0.0081,
+    "mode": 4,
+    "ink": 1,
+    "amount": 0.0
+   }
+  },
+  {
+   "name": "Trace stop",
+   "parent": null,
+   "settings": {
+    "fx_type": "survey",
+    "width": 0.014,
+    "mode": 17,
+    "ink": 0,
+    "amount": 0.881,
+    "cue": 1441
+   }
+  },
+  {
+   "name": "Night",
+   "parent": null,
+   "settings": {
+    "fx_type": "sky",
+    "screen_space": 1,
+    "near": 19.146,
+    "fall": 7.537,
+    "hot": 0.786,
+    "cold": 0.041,
+    "w": 0.336,
+    "h": 0.991,
+    "spread": 0.247,
+    "speed": 0.278,
+    "seed": 311,
+    "bokeh": 0.000758,
+    "use_coverage": 1,
+    "edge": 0.000217,
+    "amount": 1.0
+   }
+  },
+  {
+   "name": "Copper  /  反光微粒与层次",
+   "parent": null,
+   "settings": {
+    "fx_type": "chased_alloy",
+    "screen_space": 1,
+    "grain_metal": 0.473,
+    "tonal": 0.351,
+    "grind": 0.367,
+    "grain_air": 0.413,
+    "amount": 1.0,
+    "radial": 0.0
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 1434,
+  "source_last": 1459,
+  "timeline_info": "首帧为样片第 1434 帧（从零计）。时长 26 帧。",
+  "exposure": -0.06,
+  "haze": 0.0,
+  "grain": 1.048,
+  "glare": 0.834,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.343,
+  "vignette": 0.272
+ },
+ "view_frame": 18,
+ "markers": [
+  {
+   "f": 1,
+   "name": "Through the concrete"
+  },
+  {
+   "f": 9,
+   "name": "Locator"
+  },
+  {
+   "f": 21,
+   "name": "Searchlight"
+  }
+ ]
+}

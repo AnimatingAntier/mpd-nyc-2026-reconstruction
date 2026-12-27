@@ -1,0 +1,92 @@
+#version 430
+// Cell-centred Eulerian flow. Velocity xyz in m/s, dye in w. The pressure
+// projection is done in grid coordinates and uses no audio or footage inputs.
+layout(local_size_x=8,local_size_y=8,local_size_z=4) in;
+layout(binding=0) uniform sampler3D state;
+layout(binding=1) uniform sampler3D turbul;
+layout(binding=2) uniform sampler3D pres;
+layout(binding=3) uniform sampler3D divg;
+layout(binding=4) uniform sampler3D curls;
+layout(rgba16f,binding=0) uniform writeonly image3D dest;
+layout(r16f,binding=1) uniform writeonly image3D scalarout;
+uniform int stage, count;
+uniform float dt, dx, time;
+uniform vec3 corner,wind,shift;
+uniform float fade_extra;
+uniform vec4 jets[96];
+const ivec3 X=ivec3(1,0,0),Y=ivec3(0,1,0),Z=ivec3(0,0,1);
+ivec3 N;
+ivec3 coords(ivec3 i){return clamp(i,ivec3(0),N-1);}
+vec4 vel(ivec3 i){return texelFetch(state,coords(i),0);}
+float readp(ivec3 i){return texelFetch(pres,coords(i),0).x;}
+vec4 readc(ivec3 i){return texelFetch(curls,coords(i),0);}
+vec4 getv(vec3 f){return textureLod(state,clamp(f,vec3(0.),vec3(1.)),0.);}
+vec4 seednoise(vec3 f){return textureLod(turbul,f,0.);}
+void main(){
+    N=textureSize(state,0);
+    ivec3 id=ivec3(gl_GlobalInvocationID);
+    if(any(greaterThanEqual(id,N)))return;
+    vec3 loc=vec3(id)+.5;
+    vec3 uv=loc/vec3(N);
+    vec3 pos=corner+loc*dx;
+    vec4 now=vel(id);
+    if(stage==0){ // Semi-Lagrangian RK2 advection with limited forward correction.
+        vec3 ds=vec3(1.)/(vec3(N)*dx);
+        vec3 v=getv(uv-.5*now.xyz*dt*ds).xyz;
+        vec3 back=uv+(shift-v*dt)*ds;
+        vec4 a=getv(back);
+        vec3 stepdir=sign(v)*ds*dx;
+        vec4 prev=getv(back-stepdir);
+        vec4 nv=mix(a,now,.013);
+        nv.w=max(0.,min(max(max(now.w,a.w),prev.w),a.w+.146*(2.*a.w-prev.w-now.w)));
+        vec3 flow=nv.xyz;
+        // Lift, drag, and a divergence-free component of small-scale motion.
+        float dye=clamp(nv.w,0.,1.);
+        vec4 b=seednoise(pos*.189-vec3(.037,-.029,.103)*time);
+        vec4 c=seednoise(pos*.448+vec3(.022,.014,-.091)*time+.052*b.xyz);
+        vec3 force=(b.xyz*.818+c.xyz*.52)*(.21+1.362*dye)+wind;
+        force.z+=2.311*min(dye*1.44,1.);
+        nv.xyz+=(force-.732*flow)*dt;
+        nv.w*=exp(-dt*(1.11+fade_extra+.303*smoothstep(1.1,2.78,pos.z)));
+        for(int j=0;j<count;j++){
+            vec4 src=jets[j*3];vec4 u=jets[j*3+1];vec4 p=jets[j*3+2];
+            vec3 diff=(pos-src.xyz)/src.w;
+            float d=dot(diff,diff);
+            if(d>6.76)continue;
+            float e=exp(-1.339*d);
+            float noise=clamp(1.+p.x*(.356*b.w+.267*c.y),.052,2.);
+            float m=dt*u.w*e*noise;
+            nv.w+=9.287*m;
+            nv.xyz=mix(nv.xyz,u.xyz+p.x*(.818*b.yxz+.659*c.xzy),clamp(21.*m,0.,.923));
+        }
+        float fade=min(min(min(loc.x,loc.y),loc.z),min(min(N.x-loc.x,N.y-loc.y),N.z-loc.z));
+        nv.w*=smoothstep(.134,3.1,fade);
+        nv.w=clamp(nv.w,0.,3.716);
+        nv.xyz=clamp(nv.xyz,vec3(-7.2),vec3(7.2));
+        // Pavement at z=0; open steam shafts at either end.
+        bool street=(pos.x<-3.167 && pos.x>-9.114)||abs(pos.y)>1.881;
+        if(street && pos.z<0.)nv=vec4(0.);
+        if(street && pos.z<.092)nv.z=max(.0,nv.z);
+        imageStore(dest,id,nv);
+    }else if(stage==1){ // divergence and curl of the advected velocity
+        vec3 L=vel(id-X).xyz,R=vel(id+X).xyz,B=vel(id-Y).xyz,T=vel(id+Y).xyz,A=vel(id-Z).xyz,F=vel(id+Z).xyz;
+        float dv=.5*((R.x-L.x)+(T.y-B.y)+(F.z-A.z));
+        vec3 c=.5*vec3(T.z-B.z-F.y+A.y,F.x-A.x-R.z+L.z,R.y-L.y-T.x+B.x);
+        imageStore(scalarout,id,vec4(dv));
+        imageStore(dest,id,vec4(c,length(c)));
+    }else if(stage==2){ // Jacobi relaxation for pressure
+        float v=readp(id-X)+readp(id+X)+readp(id-Y)+readp(id+Y)+readp(id-Z)+readp(id+Z);
+        float p=(v-texelFetch(divg,id,0).x)/6.;
+        imageStore(scalarout,id,vec4(p));
+    }else if(stage==3){
+        vec3 gradient=.5*vec3(readp(id+X)-readp(id-X),readp(id+Y)-readp(id-Y),readp(id+Z)-readp(id-Z));
+        vec3 w=.5*vec3(readc(id+X).w-readc(id-X).w,readc(id+Y).w-readc(id-Y).w,readc(id+Z).w-readc(id-Z).w);
+        vec3 curl=readc(id).xyz;
+        now.xyz-=gradient;
+        now.xyz+=dt*12.5*cross(w/(length(w)+.003),curl);
+        now.xyz=clamp(now.xyz,vec3(-6.7),vec3(6.7));
+        imageStore(dest,id,now);
+    }else if(stage==4){
+        imageStore(scalarout,id,vec4(now.w));
+    }
+}

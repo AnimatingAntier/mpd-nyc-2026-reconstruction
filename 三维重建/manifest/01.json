@@ -1,0 +1,380 @@
+{
+ "shot": "01",
+ "file": "scenes/01.blend",
+ "size": 1093120,
+ "scene": "01  •  地铁入口亮灯",
+ "timeline": [
+  1,
+  72
+ ],
+ "fps": 24.0,
+ "engine": "CYCLES",
+ "width": 3840,
+ "height": 1734,
+ "percent": 100,
+ "samples": 30,
+ "camera": "CAM  •  01  •  地铁入口亮灯",
+ "objects": 1582,
+ "by_type": {
+  "CAMERA": 1,
+  "EMPTY": 78,
+  "LIGHT": 14,
+  "MESH": 1442,
+  "FONT": 22,
+  "CURVE": 25
+ },
+ "parented": 1515,
+ "actions": 72,
+ "curves": 1786,
+ "keyframes": 23340,
+ "mesh_data": 477,
+ "shape_keys": 0,
+ "vertices": 40661,
+ "polygons": 23545,
+ "placed_polygons": 50637,
+ "materials": [
+  "Alloy",
+  "Aluminium",
+  "Bin liner",
+  "Black paint",
+  "Cast iron",
+  "Concrete",
+  "Damp",
+  "Dry lead",
+  "Flash paper",
+  "Gas",
+  "Ink",
+  "Old print",
+  "Opal • north",
+  "Opal • south",
+  "Paper",
+  "Pitch",
+  "Plaster",
+  "Poster ink",
+  "Puddle",
+  "Steel",
+  "White from below",
+  "Wire"
+ ],
+ "assets": [
+  {
+   "name": "Fira Sans Bold",
+   "kind": "font",
+   "file": "FiraSans-Bold.otf",
+   "packed": true,
+   "ok": true
+  },
+  {
+   "name": "Fira Sans Heavy",
+   "kind": "font",
+   "file": "FiraSans-Heavy.otf",
+   "packed": true,
+   "ok": true
+  }
+ ],
+ "collections": [
+  {
+   "name": "00    ·    总控与机位   /   RIG",
+   "count": 1
+  },
+  {
+   "name": "80    ·    特效锚点   /   FX",
+   "count": 14
+  },
+  {
+   "name": "90    ·    灯光   /   LIGHTS",
+   "count": 14
+  },
+  {
+   "name": "01    ·    砖地与雨水   /   STREET",
+   "count": 716
+  },
+  {
+   "name": "02    ·    地铁入口   /   SUBWAY",
+   "count": 379
+  },
+  {
+   "name": "03    ·    活字招贴   /   POSTERS",
+   "count": 219
+  },
+  {
+   "name": "04    ·    西侧灯笼   /   LANTERNS",
+   "count": 36
+  },
+  {
+   "name": "05    ·    可伸缩路灯   /   TELESCOPES",
+   "count": 16
+  },
+  {
+   "name": "06    ·    受力悬线   /   WIRES",
+   "count": 25
+  },
+  {
+   "name": "07    ·    栓与街角   /   HYDRANT",
+   "count": 114
+  },
+  {
+   "name": "08    ·    纸片   /   LOOSE LEAVES",
+   "count": 47
+  },
+  {
+   "name": "09    ·    地下室透光   /   LIGHTWELL",
+   "count": 1
+  }
+ ],
+ "anchors": [
+  "Station island   /   路面",
+  "Paving   /   独立地砖",
+  "Paving   /   独立地砖.001",
+  "Paving   /   独立地砖.002",
+  "Paving   /   独立地砖.003",
+  "Manhole / 铸铁井盖",
+  "Manhole / 铸铁井盖.001",
+  "Subway    /    地铁围栏与楼梯",
+  "South    /    栏杆",
+  "North    /    栏杆",
+  "Station panel  /  可编辑站名",
+  "Station panel  /  可编辑站名.001",
+  "Advertising board    /    地铁海报",
+  "Lantern post 0",
+  "West lamp 0",
+  "Lantern post 1",
+  "West lamp 1",
+  "NE    /    telescopic post",
+  "Globe 0",
+  "SE    /    telescopic post",
+  "Globe 1",
+  "Hydrant  /  消防栓",
+  "Waste basket / 路边垃圾筒",
+  "Refuse bag / 皱褶袋",
+  "Refuse bag / 皱褶袋.001",
+  "Refuse bag / 皱褶袋.002",
+  "Wind    /    新闻纸与传单",
+  "Leaf 01",
+  "Leaf 02",
+  "Leaf 03",
+  "Leaf 04",
+  "Leaf 05",
+  "Leaf 06",
+  "Leaf 07",
+  "Leaf 08",
+  "Leaf 09",
+  "Leaf 10",
+  "Leaf 11",
+  "Leaf 12",
+  "Leaf 13",
+  "Leaf 14",
+  "Leaf 15",
+  "Leaf 16",
+  "Leaf 17",
+  "Leaf 18",
+  "Leaf 19",
+  "Leaf 20",
+  "Leaf 21",
+  "Windblown / corner",
+  "Flyer in the light"
+ ],
+ "fx": [
+  {
+   "name": "Marker • west 0",
+   "parent": "West lamp 0",
+   "settings": {
+    "fx_type": "target",
+    "width": 0.031,
+    "ink": 0,
+    "label": "ID.OBJ  YY",
+    "amount": 0.8176769018173218
+   }
+  },
+  {
+   "name": "Marker • west 1",
+   "parent": "West lamp 1",
+   "settings": {
+    "fx_type": "target",
+    "width": 0.031,
+    "ink": 0,
+    "label": "ID.OBJ",
+    "amount": 0.8176769018173218
+   }
+  },
+  {
+   "name": "Marker • EAST 0",
+   "parent": "Globe 0",
+   "settings": {
+    "fx_type": "target",
+    "width": 0.01,
+    "ink": 1,
+    "label": "",
+    "amount": 0.9622393846511841
+   }
+  },
+  {
+   "name": "Marker • EAST 1",
+   "parent": "Globe 1",
+   "settings": {
+    "fx_type": "target",
+    "width": 0.01,
+    "ink": 1,
+    "label": "",
+    "amount": 0.949355959892273
+   }
+  },
+  {
+   "name": "Vault diffusion",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 3.04,
+    "h": 1.308,
+    "seed": 35,
+    "amount": 1.4390040636062622,
+    "spread": 0.18,
+    "speed": 0.29,
+    "occlusion": 1.0,
+    "softness": 0.18
+   }
+  },
+  {
+   "name": "Steam • grate",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 1.38,
+    "h": 0.675,
+    "seed": 39,
+    "amount": 0.35459673404693604,
+    "spread": 0.57,
+    "speed": 1.13,
+    "occlusion": 0.98
+   }
+  },
+  {
+   "name": "Steam • drift",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 2.054,
+    "h": 1.33,
+    "seed": 367,
+    "amount": 0.08309461176395416,
+    "spread": 0.56,
+    "speed": 0.73,
+    "occlusion": 0.7
+   }
+  },
+  {
+   "name": "Hydrant scan",
+   "parent": "Hydrant  /  消防栓",
+   "settings": {
+    "fx_type": "target",
+    "width": 0.033,
+    "ink": 2,
+    "label": "ID.OBJ",
+    "amount": 0.8492000102996826
+   }
+  },
+  {
+   "name": "Kerb scan",
+   "parent": "Waste basket / 路边垃圾筒",
+   "settings": {
+    "fx_type": "target",
+    "width": 0.031,
+    "ink": 1,
+    "label": "ID OBJ",
+    "amount": 0.935660183429718
+   }
+  },
+  {
+   "name": "Link",
+   "parent": null,
+   "settings": {
+    "fx_type": "link",
+    "b_x": 4.75,
+    "b_y": -6.0,
+    "b_z": 0.668,
+    "amount": 0.71
+   }
+  },
+  {
+   "name": "Survey pin",
+   "parent": null,
+   "settings": {
+    "fx_type": "pin",
+    "width": 0.005,
+    "ink": 1,
+    "amount": 0.98
+   }
+  },
+  {
+   "name": "Survey pin.001",
+   "parent": null,
+   "settings": {
+    "fx_type": "pin",
+    "width": 0.005,
+    "ink": 1,
+    "amount": 0.98
+   }
+  },
+  {
+   "name": "Survey pin.002",
+   "parent": null,
+   "settings": {
+    "fx_type": "pin",
+    "width": 0.005,
+    "ink": 1,
+    "amount": 0.98
+   }
+  },
+  {
+   "name": "Shaft air",
+   "parent": null,
+   "settings": {
+    "fx_type": "vapor",
+    "w": 4.01,
+    "h": 2.59,
+    "seed": 455,
+    "amount": 0.08785189688205719,
+    "spread": 0.34,
+    "speed": 0.29,
+    "occlusion": 0.95
+   }
+  }
+ ],
+ "settings": {
+  "source_first": 0,
+  "source_last": 71,
+  "timeline_info": "首帧为样片第 0 帧（从零计）。时长 72 帧。",
+  "exposure": 0.0,
+  "haze": 0.0,
+  "grain": 1.0,
+  "glare": 1.33,
+  "negative": 0.0,
+  "shutter_flash": 0.0,
+  "lift": 0.0,
+  "contrast": 1.0,
+  "vignette": 0.365
+ },
+ "view_frame": 63,
+ "markers": [
+  {
+   "f": 1,
+   "name": "Trickle"
+  },
+  {
+   "f": 13,
+   "name": "Raise"
+  },
+  {
+   "f": 32,
+   "name": "Underground"
+  },
+  {
+   "f": 43,
+   "name": "Contact"
+  },
+  {
+   "f": 56,
+   "name": "Pair"
+  }
+ ]
+}
