@@ -2,7 +2,24 @@
 
 **50 个 Blender 工程**　·　48 个正片镜头　·　1,677 帧动画参数　·　4 组可直接合成的 4K 样例
 
-[27 条提示词与反馈](docs/PROMPTS.md) · [完整制作对话](docs/DIALOGUE.md) · [分层图集](docs/BREAKDOWN.md) · [重建教程](docs/BUILD.md)
+[提示词目录 · 27 条](docs/PROMPTS.md#提示词目录) · [完整制作对话](docs/DIALOGUE.md) · [分层图集](docs/BREAKDOWN.md) · [重建教程](docs/BUILD.md)
+
+<details>
+<summary><strong>展开 27 条提示词，直接跳到对应对话</strong></summary>
+
+| 阶段 | 选择一条，跳到原话和后续回复 |
+|---|---|
+| 最初委托 | [01 整片临摹与片头声明](docs/DIALOGUE.md#创作者-001) · [02 询问首版做法](docs/DIALOGUE.md#创作者-024) |
+| 重建与交付 | [03 改成可编辑三维重建](docs/DIALOGUE.md#创作者-028) · [04 只交付一个 4K 版](docs/DIALOGUE.md#创作者-031) · [05 全程静音](docs/DIALOGUE.md#创作者-036) · [06 询问精修进度](docs/DIALOGUE.md#创作者-152) |
+| 第 3 镜 | [07 悬桥钢架](docs/DIALOGUE.md#创作者-217) |
+| 第 22–28 镜 | [08 鱼眼透视与车阵旋转](docs/DIALOGUE.md#创作者-283) · [09 两次突然放大](docs/DIALOGUE.md#创作者-286) · [10 破案了](docs/DIALOGUE.md#创作者-287) · [11 暂停车阵修订](docs/DIALOGUE.md#创作者-307) · [12 继续第 24 至 28 镜](docs/DIALOGUE.md#创作者-310) |
+| 第 33–37 镜 | [13 灯阵生长与路牌流动纹理](docs/DIALOGUE.md#创作者-377) |
+| 第 5、46 镜 | [14 闪烁辅助线与回拉速度](docs/DIALOGUE.md#创作者-502) · [15 以原片为准](docs/DIALOGUE.md#创作者-511) |
+| 第 46–48 镜 | [16 连看三个镜头](docs/DIALOGUE.md#创作者-574) · [17 重影收起](docs/DIALOGUE.md#创作者-577) · [18 追问重影特效](docs/DIALOGUE.md#创作者-580) |
+| 雕像与片头 | [19 信号灯与雕像等三处调整](docs/DIALOGUE.md#创作者-583) · [20 继续雕像与信号灯](docs/DIALOGUE.md#创作者-615) · [21 手臂粗细](docs/DIALOGUE.md#创作者-620) · [22 暂停雕像精修](docs/DIALOGUE.md#创作者-651) · [23 继续第 45 镜与片头](docs/DIALOGUE.md#创作者-653) |
+| 流程长片 | [24 同步对比与分层演示](docs/DIALOGUE.md#创作者-769) · [25 确认创作署名](docs/DIALOGUE.md#创作者-772) · [26 黑幕排版](docs/DIALOGUE.md#创作者-774) · [27 工具 Logo](docs/DIALOGUE.md#创作者-776) |
+
+</details>
 
 ![自行车阵的最终合成画面](三维重建/review/28_0947.jpg)
 
