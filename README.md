@@ -2,13 +2,15 @@
 
 **50 个 Blender 工程**　·　48 个正片镜头　·　1,677 帧动画参数　·　4 组可直接合成的 4K 样例
 
+[27 条提示词与反馈](docs/PROMPTS.md) · [完整制作对话](docs/DIALOGUE.md) · [分层图集](docs/BREAKDOWN.md) · [重建教程](docs/BUILD.md)
+
 ![自行车阵的最终合成画面](三维重建/review/28_0947.jpg)
 
 这是对 Motion Plus Design NYC 2026 预告片的非官方临摹研究。镜头中的钢架、自行车、交通灯、路牌、雕像和机械标题都可以在 Blender 里拆开编辑。Python 脚本负责场景生成、动画、投影和合成，GLSL 着色器处理体积光和蒸汽。
 
 An unofficial study of the Motion Plus Design NYC 2026 trailer. Open any of the 50 Blender files directly, or composite one of the four included 4K examples. The original trailer and soundtrack are not distributed.
 
-[镜头清单](三维重建/studio/shots.csv) · [分层图集](docs/BREAKDOWN.md) · [完整重建流程](docs/BUILD.md) · [授权与署名](NOTICE.md)
+[镜头清单](三维重建/studio/shots.csv) · [授权与署名](NOTICE.md)
 
 ## 先看一个镜头
 
